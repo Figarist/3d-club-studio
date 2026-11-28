@@ -1188,11 +1188,21 @@
     }
 
     bindLanguageSwitcher() {
-      document.querySelectorAll('.lang-btn[data-lang]').forEach((btn) => {
+      const langMenuBtn = document.getElementById('btn-lang-menu');
+      const langMenu = document.getElementById('lang-dropdown-menu');
+      document.querySelectorAll('.lang-option[data-lang], .lang-btn[data-lang]').forEach((btn) => {
         btn.addEventListener('click', () => {
           const lang = btn.getAttribute('data-lang');
           if (window.StudioI18n && window.StudioI18n.setLang(lang)) {
             if (window.StudioSound) window.StudioSound.playPop(520);
+          }
+          if (langMenu && langMenu.classList.contains('show')) {
+            langMenu.classList.remove('show');
+            if (langMenuBtn) {
+              langMenuBtn.setAttribute('aria-expanded', 'false');
+              langMenuBtn.classList.remove('active');
+              langMenuBtn.focus();
+            }
           }
         });
       });
@@ -1480,8 +1490,9 @@
         });
       }
 
-      // Керування випадними меню шапки: «Опції» і «Друк» (одночасно відкрите лише одне)
+      // Керування випадними меню шапки: «Мова», «Опції» і «Друк» (одночасно відкрите лише одне)
       const dropdowns = [
+        [document.getElementById('btn-lang-menu'), document.getElementById('lang-dropdown-menu')],
         [document.getElementById('btn-top-menu'), document.getElementById('top-dropdown-menu')],
         [document.getElementById('btn-print-menu'), document.getElementById('print-dropdown-menu')]
       ].filter(([btn, menu]) => btn && menu);

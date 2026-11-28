@@ -16,6 +16,7 @@
   <link rel="alternate" hreflang="en" href="https://sivochka.com/3d-club-studio/?lang=en" />
   <link rel="alternate" hreflang="pl" href="https://sivochka.com/3d-club-studio/?lang=pl" />
   <link rel="alternate" hreflang="ru" href="https://sivochka.com/3d-club-studio/?lang=ru" />
+  <link rel="alternate" hreflang="ko" href="https://sivochka.com/3d-club-studio/?lang=ko" />
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website" />
@@ -211,11 +212,19 @@
     <!-- ДІЇ: ГРУПОВАНІ ЗА ПРИЗНАЧЕННЯМ -->
     <div class="top-actions">
       <!-- Language Switcher -->
-      <div class="top-action-group lang-switcher" role="group" aria-label="Мова інтерфейсу" data-i18n-aria="lang.switcher_aria">
-        <button type="button" class="lang-btn active" data-lang="uk" aria-pressed="true" title="Українська" data-i18n-title="lang.uk_title">UK</button>
-        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" title="English" data-i18n-title="lang.en_title">EN</button>
-        <button type="button" class="lang-btn" data-lang="pl" aria-pressed="false" title="Polski" data-i18n-title="lang.pl_title">PL</button>
-        <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false" title="Русский" data-i18n-title="lang.ru_title">RU</button>
+      <div class="top-action-group menu-dropdown-wrapper lang-dropdown-wrapper">
+        <button id="btn-lang-menu" type="button" class="btn-action btn-menu-toggle lang-toggle-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-dropdown-menu" aria-label="Мова інтерфейсу" data-i18n-aria="lang.switcher_aria">
+          <span class="btn-ico" aria-hidden="true">🌐</span>
+          <span id="lang-active-code" class="lang-active-code">UK</span>
+          <span class="btn-caret" aria-hidden="true">▾</span>
+        </button>
+        <div id="lang-dropdown-menu" class="top-dropdown-menu lang-dropdown-menu" role="menu" aria-label="Мова інтерфейсу" data-i18n-aria="lang.switcher_aria">
+          <button type="button" class="dropdown-item btn-action lang-option active" data-lang="uk" role="menuitemradio" aria-checked="true" title="Українська" data-i18n-title="lang.uk_title">UK · Українська</button>
+          <button type="button" class="dropdown-item btn-action lang-option" data-lang="en" role="menuitemradio" aria-checked="false" title="English" data-i18n-title="lang.en_title">EN · English</button>
+          <button type="button" class="dropdown-item btn-action lang-option" data-lang="pl" role="menuitemradio" aria-checked="false" title="Polski" data-i18n-title="lang.pl_title">PL · Polski</button>
+          <button type="button" class="dropdown-item btn-action lang-option" data-lang="ru" role="menuitemradio" aria-checked="false" title="Русский" data-i18n-title="lang.ru_title">RU · Русский</button>
+          <button type="button" class="dropdown-item btn-action lang-option" data-lang="ko" role="menuitemradio" aria-checked="false" title="한국어" data-i18n-title="lang.ko_title">KO · 한국어</button>
+        </div>
       </div>
 
       <!-- Група: Історія дій -->
