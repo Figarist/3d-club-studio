@@ -589,7 +589,11 @@
       this.stopSlicerSimulation();
       this.physicsUpdateFn = null;
       const demoResult = document.getElementById('physics-demo-result');
-      if (demoResult) demoResult.textContent = 'Екранна демонстрація — не прогноз сили або міцності.';
+      if (demoResult) {
+        demoResult.textContent = (typeof window !== 'undefined' && typeof window.t === 'function')
+          ? window.t('js.ph.demo_idle')
+          : 'Екранна демонстрація — не прогноз сили або міцності.';
+      }
       this.finishPopAnimation();
 
       const disposedGeoms = new Set();

@@ -320,7 +320,10 @@
     if (!isRecord(snapshot)) fail('v1Snapshot', 'must be an object or null');
     const dimensions = snapshot.dimensions === undefined ? {} : snapshot.dimensions;
     if (!isRecord(dimensions)) fail('v1Snapshot.dimensions', 'must be an object');
-    const missionTitle = snapshot.missionTitle === undefined ? 'Вільне моделювання' : snapshot.missionTitle;
+    const defaultFreeTitle = (typeof root !== 'undefined' && typeof root.t === 'function')
+      ? root.t('js.free_modeling')
+      : 'Вільне моделювання';
+    const missionTitle = snapshot.missionTitle === undefined ? defaultFreeTitle : snapshot.missionTitle;
     const displayTime = snapshot.displayTime === undefined ? '' : snapshot.displayTime;
     const capturedAt = snapshot.capturedAt === undefined ? '' : snapshot.capturedAt;
     if (typeof missionTitle !== 'string' || missionTitle.length > 160) fail('v1Snapshot.missionTitle', 'must be text up to 160 characters');

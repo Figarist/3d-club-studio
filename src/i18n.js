@@ -714,7 +714,12 @@
     'js.mm.c_step_4': '4. Вдосконалення →',
     'js.mm.c_step_5': '5. Результат →',
     'js.mm.chk_lbl': '✅ Чек-лист:',
-    'js.mm.choose_btn': '🚀 Обрати цю місію'
+    'js.mm.choose_btn': '🚀 Обрати цю місію',
+    'compare.v1_img_alt': 'Прев\'ю моделі V1',
+    'compare.v2_img_alt': 'Прев\'ю моделі V2',
+    'passport.img_alt': '3D-модель',
+    'js.mv.empty_obj': 'Об\'єкт порожній',
+    'js.mv.no_geometry': 'Геометрія відсутня'
   };
 
   const en = {
@@ -1411,7 +1416,12 @@
     'js.mm.c_step_4': '4. Improve →',
     'js.mm.c_step_5': '5. Result →',
     'js.mm.chk_lbl': '✅ Checklist:',
-    'js.mm.choose_btn': '🚀 Choose This Mission'
+    'js.mm.choose_btn': '🚀 Choose This Mission',
+    'compare.v1_img_alt': 'Model V1 preview',
+    'compare.v2_img_alt': 'Model V2 preview',
+    'passport.img_alt': '3D model',
+    'js.mv.empty_obj': 'Object is empty',
+    'js.mv.no_geometry': 'No geometry'
   };
 
   const pl = {
@@ -2108,7 +2118,12 @@
     'js.mm.c_step_4': '4. Ulepszenie →',
     'js.mm.c_step_5': '5. Wynik →',
     'js.mm.chk_lbl': '✅ Lista kontrolna:',
-    'js.mm.choose_btn': '🚀 Wybierz tę misję'
+    'js.mm.choose_btn': '🚀 Wybierz tę misję',
+    'compare.v1_img_alt': 'Podgląd modelu V1',
+    'compare.v2_img_alt': 'Podgląd modelu V2',
+    'passport.img_alt': 'Model 3D',
+    'js.mv.empty_obj': 'Obiekt jest pusty',
+    'js.mv.no_geometry': 'Brak geometrii'
   };
 
   const ru = {
@@ -2805,7 +2820,12 @@
     'js.mm.c_step_4': '4. Улучшение →',
     'js.mm.c_step_5': '5. Результат →',
     'js.mm.chk_lbl': '✅ Чек-лист:',
-    'js.mm.choose_btn': '🚀 Выбрать эту миссию'
+    'js.mm.choose_btn': '🚀 Выбрать эту миссию',
+    'compare.v1_img_alt': 'Превью модели V1',
+    'compare.v2_img_alt': 'Превью модели V2',
+    'passport.img_alt': '3D-модель',
+    'js.mv.empty_obj': 'Объект пустой',
+    'js.mv.no_geometry': 'Геометрия отсутствует'
   };
 
   const ko = {
@@ -3502,7 +3522,12 @@
     'js.mm.c_step_4': '4. 개선하기 →',
     'js.mm.c_step_5': '5. 결과 →',
     'js.mm.chk_lbl': '✅ 체크리스트:',
-    'js.mm.choose_btn': '🚀 이 미션 선택'
+    'js.mm.choose_btn': '🚀 이 미션 선택',
+    'compare.v1_img_alt': 'V1 모델 미리보기',
+    'compare.v2_img_alt': 'V2 모델 미리보기',
+    'passport.img_alt': '3D 모델',
+    'js.mv.empty_obj': '오브젝트가 비어 있습니다',
+    'js.mv.no_geometry': '지오메트리가 없습니다'
   };
 
   // Mission category, generator, and theme lookup tables for content packs
@@ -4038,16 +4063,4927 @@
     }
   };
 
+  // Mission body translations keyed by mission.key (riddle, grade23, grade46, steps, checklist)
+  const MISSION_BODIES = {
+    en: {
+      'studio-core:mission-01': {
+        riddle: '"Your team is heading to an unknown planet with no color screens. Create a raised superpower badge so everyone recognizes you by touch and shadow — without a name or color!"',
+        grade23: 'Choose the "Hero Badge" preset, change the central superpower symbol, and use at least 2 height levels (Layer 1 — base, Layers 3–4 — tall symbol).',
+        grade46: 'Build your own profession or superpower emblem with 3 height levels (frame, background, main symbol) within 35×35 mm so that no part breaks off.',
+        steps: {
+          riddle: 'What is your superpower on the expedition? Pick a simple symbol (lightning bolt, star, key).',
+          design: 'Paint the background on Layer 1, a protective border on Layers 2–3, and the main icon on Layer 4.',
+          mono: 'Turn on "🪨 1-Filament" and check whether the relief reads clearly through shadow alone.',
+          improve: 'Remove isolated single pixels and make sure the keychain loop is firmly attached.',
+          result: 'Save the project as .json, show the 3D model to friends, and explain your height levels!'
+        },
+        checklist: [
+          'Are all parts of the badge joined into 1 solid piece?',
+          'Is the superpower silhouette recognizable in 1 color (🪨 1-Filament)?',
+          'Does the model fit within 35×35 mm?'
+        ]
+      },
+      'studio-core:mission-02': {
+        riddle: '"Above the gates of an ancient base, only the outline of a shield survived. Restore its raised crest so guards can recognize the emblem from afar in side lantern light!"',
+        grade23: 'Draw a large symmetrical symbol (cross, wings, or tower) inside the shield outline using tall blocks (Layer 3 or 4).',
+        grade46: 'Design a 3-level crest on a shield up to 35×35 mm so a readable recessed background (Layers 1–2) remains between the rim (Layer 3) and the central icon, or prepare a blank for Tinkercad.',
+        steps: {
+          riddle: 'Why did ancient shields and seals use tall rims and a deep background?',
+          design: 'Keep a sturdy shield rim (Layer 3) and build a raised crest inside (Layer 4).',
+          mono: 'Switch to "🪨 1-Filament" and orbit the camera — does the symbol merge with the frame?',
+          improve: 'Make symbol lines at least 2 cells thick so the printer nozzle traces them cleanly.',
+          result: 'Present your crest\'s legend or export .STL to Tinkercad to add a mount!'
+        },
+        checklist: [
+          'Are all parts of the crest connected to the shield?',
+          'Is the crest silhouette recognizable in 1 color without paint?',
+          'Does the shield fit within 35×35 mm?'
+        ]
+      },
+      'studio-core:mission-03': {
+        riddle: '"In a dark cave every object looks gray. How can you make a mini-artifact look 3D and expressive when the printer uses only one filament?"',
+        grade23: 'Turn on "🪨 1-Filament" and raise the center cells of the blade or crystal to Layer 4 so a tall ridge appears down the middle.',
+        grade46: 'Build a stepped height transition from the edges (Layer 1) to the center (Layer 4) within 35×35 mm while removing narrow diagonal connections.',
+        steps: {
+          riddle: 'How can 4 height steps create the feel of a sharp blade or faceted crystal?',
+          design: 'Use Layer 1 for the hilt base, Layers 2–3 for slopes, and Layer 4 for the central ridge.',
+          mono: 'Check in "🪨 1-Filament" mode and turn on "🔥 Simulate" to watch the layer order.',
+          improve: 'Make sure no cells touch only at a diagonal corner.',
+          result: 'Explain to your partner how each height step changes the shadow on the model!'
+        },
+        checklist: [
+          'Are all parts joined into 1 sturdy piece?',
+          'Is the stepped relief readable in 1 color?',
+          'Does the artifact fit within 35×35 mm?'
+        ]
+      },
+      'studio-core:mission-04': {
+        riddle: '"Version 1 (V1) of the artifact turned out too bulky or had weak spots. Your mission is to create an improved V2: more compact, stronger, and clearer!"',
+        grade23: 'Save the starting model ("📥 Save"), remove extra corner blocks, and raise the totem\'s eyes/core to Layer 4.',
+        grade46: 'Save V1 to .json, trim the silhouette to ≤32×32 mm, check the connectivity badge, and compare V1 and V2 dimensions and volume.',
+        steps: {
+          riddle: 'Find places on V1 where details blur together or waste extra plastic.',
+          design: 'Save V1 ("📥 Save"), then edit the shape into a crisp V2.',
+          mono: 'Turn on "🪨 1-Filament" and check if the eyes and outline stand out better.',
+          improve: 'Check the top badge to see how much size and draft volume (cm³) dropped.',
+          result: 'Show classmates the difference between V1 and V2 and explain why V2 prints better!'
+        },
+        checklist: [
+          'Are all V2 parts connected without gaps?',
+          'Is the V2 silhouette clearer in 1 color than V1?',
+          'Does the updated model fit within 32×32 mm?'
+        ]
+      },
+      'studio-core:mission-05': {
+        riddle: '"Near the explorers\' camp, a mysterious paw print was found in hardened clay! Recreate a track tile so the pad and claw relief reveals who left it."',
+        grade23: 'Change the pad shape and toe count on the tile, using a low layer for the ground (Layer 1) and tall layers for the print and claws (Layers 3–4).',
+        grade46: 'Create a stamp tile up to 32×32 mm with two height types (rim, deep base, raised pads and claws) and challenge your partner to guess the creature.',
+        steps: {
+          riddle: 'How many toes, claws, or webs does your fantasy or forest creature have?',
+          design: 'Draw the paw pad (Layer 3) and sharp claw tips (Layer 4) on a Layer 1 tile.',
+          mono: 'Turn on "🪨 1-Filament" and look from above ("⬇️ Top") — is every toe clearly visible?',
+          improve: 'Leave a 1-cell Layer 1 gap between pads so they do not fuse during printing.',
+          result: 'Play "Guess the creature from its 3D track" on screen with a partner!'
+        },
+        checklist: [
+          'Do all track elements sit on a shared solid tile?',
+          'Is the paw print recognizable in 1 color (🪨 1-Filament)?',
+          'Does the tile fit within 32×32 mm?'
+        ]
+      },
+      'studio-core:mission-06': {
+        riddle: '"Excavators uncovered rock holding the imprint of an ancient ammonite shell or prehistoric leaf. Bring out the spiral or veins using height steps!"',
+        grade23: 'Trace the shell spiral or leaf veins with tall blocks (Layers 3–4) on top of the stone tile (Layer 1).',
+        grade46: 'Build a multi-layer fossil (rock Layer 1, slope Layer 2, spiral ridges Layers 3–4) within 32×32 mm and watch how side light reveals texture without paint.',
+        steps: {
+          riddle: 'How do archaeologists spot faint shell and plant imprints in gray stone?',
+          design: 'Create an ammonite spiral, trilobite shell, or fern frond with 1→2→3→4 height steps.',
+          mono: 'Switch to "🪨 1-Filament" and rotate the model to watch light and shadow.',
+          improve: 'Highlight the center line or spiral turns with the tallest Layer 4.',
+          result: 'Fill out a passport for your fossil find (age, layer depth, size in mm)!'
+        },
+        checklist: [
+          'Are all fossil ridges connected to the stone tile?',
+          'Does the shell/leaf texture show in 1 color?',
+          'Does the find fit within 32×32 mm?'
+        ]
+      },
+      'studio-core:mission-07': {
+        riddle: '"Paper money vanished in our imaginary city. Mint a coin with a protective rim, emblem, and value marks without tiny text so it is recognizable even by touch!"',
+        grade23: 'Keep the round coin rim (Layer 3) and draw a bold city symbol or tally marks (I, II, V, ★) in the center on Layer 4.',
+        grade46: 'Design a coin up to 32×32 mm with a raised rim (Layer 3), recessed field (Layer 1), and central value mark (Layer 4) without tiny letters; invent exchange rules with a partner.',
+        steps: {
+          riddle: 'Why do real coins have a raised edge rim while tiny letters blur on a 3D printer?',
+          design: 'Keep the ring rim (Layer 3) and stamp a large crest or value mark in the center (Layer 4).',
+          mono: 'Turn on "🪨 1-Filament" and check if your coin stands out from your neighbor\'s by silhouette.',
+          improve: 'Remove overly tiny details — keep a crisp geometric sign and tally marks.',
+          result: 'Present your currency\'s name and exchange rate for the club\'s economy game!'
+        },
+        checklist: [
+          'Does the coin form 1 solid round token?',
+          'Are the value and symbol readable in 1 color without tiny text?',
+          'Does the coin fit within 32×32 mm?'
+        ]
+      },
+      'studio-core:mission-08': {
+        riddle: '"Our club is building a shared board game on a giant cardboard map! Since every piece prints in one plastic, each player class needs a distinct shape and relief."',
+        grade23: 'Create a token for your class (Mage, Builder, Explorer, Defender) with a clear silhouette and invent how it moves across squares.',
+        grade46: 'In pairs, design 2 different token classes (up to 32×32 mm) with contrasting outlines so they cannot be confused in one color, and test rule balance.',
+        steps: {
+          riddle: 'How do players recognize their piece on the board when all pieces are gray or white?',
+          design: 'Change the outer token outline (round, diamond, toothed) and add a class icon on Layer 4.',
+          mono: 'Turn on "🪨 1-Filament" and compare your token with your partner\'s at arm\'s length.',
+          improve: 'Boost contrast between the base (Layers 1–2) and central class emblem (Layer 4).',
+          result: 'Draw a grid board on paper and play a test match!'
+        },
+        checklist: [
+          'Are all parts of the token joined into 1 piece?',
+          'Is this player class easy to tell apart from others in 1 color?',
+          'Does the token fit inside a board square (up to 32×32 mm)?'
+        ]
+      },
+      'studio-core:mission-09': {
+        riddle: '"Parts boxes and plant pots got mixed up in the school workshop. Make a durable waterproof plastic tag with a clear pictogram!"',
+        grade23: 'Draw a simple icon (sprout, drop, gear, or lightning) on Layers 3–4 over a sturdy base (Layers 1–2).',
+        grade46: 'Design a compact marker tag up to 35×35 mm with a protective border (Layer 2) and icon (Layer 4), pick a mount type (loop or flat tile), and explain its use.',
+        steps: {
+          riddle: 'What item in class or at home needs a clear sign without words?',
+          design: 'Use the "Mini Tag" preset: keep the Layer 2 frame and draw a bold Layer 4 icon inside.',
+          mono: 'Check in "🪨 1-Filament" mode whether the icon is clear at a glance.',
+          improve: 'If it hangs on a cord, pick "🔑 Sturdy loop"; if it glues onto a box, pick "🧱 Flat tile".',
+          result: 'Show your finished 3D tag and explain where it will be used!'
+        },
+        checklist: [
+          'Are the frame, background, and icon joined into 1 piece?',
+          'Is the icon understandable in 1 color without labels?',
+          'Does the tag fit within 35×35 mm?'
+        ]
+      },
+      'studio-core:mission-10': {
+        riddle: '"Ten identical black backpacks sit in the locker room after class. Build a compact relief keychain with a strong loop so you spot yours in 1 second!"',
+        grade23: 'Pick your favorite symbol or emblem, enable "🔑 Sturdy keychain loop", and check that the top edge holds the ring firmly.',
+        grade46: 'Build a personal tag (2.0 mm voxel) with a raised superpower sign or initial in the center, check neck strength near the loop (6 mm hole), and remove fragile corners.',
+        steps: {
+          riddle: 'Why can thin, long protrusions on a keychain snap in a pocket or on a backpack?',
+          design: 'Make a compact rounded or shield shape (Layers 1–2) and raise your sign on top (Layers 3–4).',
+          mono: 'Turn on "🪨 1-Filament" and check how well your sign stands out above the base.',
+          improve: 'Make sure the top row of the drawing is wide enough for a strong loop connection.',
+          result: 'Save your personal .json and .STL files for the print queue!'
+        },
+        checklist: [
+          'Is the keychain loop firmly connected to the main shape?',
+          'Is your sign recognizable in 1 color (🪨 1-Filament)?',
+          'Does the keychain fit within a compact 35×35 mm?'
+        ]
+      },
+      'studio-core:mission-11': {
+        riddle: '"3D-printing a whole building takes 5 hours, while cutting cardboard takes 5 minutes! But cardboard walls fall over. Design a tiny 3D slot stand to hold a tall cardboard tower or hero!"',
+        grade23: 'Inspect the "Cardboard Slot" preset or test cardboard on the "Slot Calibrator". Set slot width (1.5–3.0 mm) and reinforce the sides with buttresses (Layers 2–3).',
+        grade46: 'Test cardboard on the "Club Slot Calibrator", pick the exact slot width (1.5, 2.0, 2.5, or 3.0 mm with +0.2 mm tolerance & chamfer), and build a stand up to 32×32 mm.',
+        steps: {
+          riddle: 'How can fast cardboard prototyping combine with 3D-printing precision in one shared city?',
+          design: 'Pick the slot width for your cardboard, check the entry chamfer, and strengthen side supports with Layers 2–3.',
+          mono: 'Turn on "🪨 1-Filament" and view from the side ("🔄 Side 90°") to inspect the cardboard groove depth!',
+          improve: 'Build wide side steps (Layers 2 and 3) so the stand does not tip under a tall cardboard cutout.',
+          result: 'Cut a building or character silhouette out of cardboard and present your structure!'
+        },
+        checklist: [
+          'Is the exact slot width chosen for the cardboard using the calibrator?',
+          'Are both holder walls joined by a shared sole and chamfer?',
+          'Does the stand fit within 32×32 mm?'
+        ]
+      },
+      'studio-core:mission-12': {
+        riddle: '"Can one solid unmoving piece of plastic show one letter from the front (0°) and a completely different secret symbol when turned 90°? Test the magic of intersecting two projections!"',
+        grade23: 'Enter 1 or 2 characters (e.g. "OK" in Word 1 and "⚔👑" or "★!" in Word 2) and click "View 0°" and "View 90°" in turn.',
+        grade46: 'Design a compact 2-char cipher (1–2 chars, 2.2 mm voxel, ~28–32 mm), enable internal supports under overhangs, and verify both views in "🪨 1-Filament" mode.',
+        steps: {
+          riddle: 'How does intersecting two shapes hide two different silhouettes inside one object?',
+          design: 'Enter a short 1–2 char code in "Word 1" and "Word 2" (long words take too long to print!).',
+          mono: 'Turn on "🪨 1-Filament" and check "👁️ Front (0°)" and "🔄 Side (90°)".',
+          improve: 'Enable "Internal support pillars under overhanging letter voxels" and lower voxel size to 2.2 mm.',
+          result: 'Give friends a riddle: show the model at 45° and see if they can guess both hidden symbols!'
+        },
+        checklist: [
+          'Are the letters joined by a shared pedestal and internal pillars?',
+          'Do both symbols read clearly at 0° and 90° in 1 color?',
+          'Does the short illusion (1–2 chars) fit within 32×32 mm?'
+        ]
+      },
+      'studio-adventure-pack:adv_space_rocket': {
+        riddle: 'Which rocket will leave a clear sign for the team on a distant planet?',
+        grade23: 'Change the porthole shape and at least three hull cells. You must modify the starter template yourself.',
+        grade46: 'Redesign the outline and check whether the nose, wings, and hull remain one connected relief. Justify one engineering choice.',
+        steps: {
+          riddle: 'Which rocket will leave a clear sign for the team on a distant planet?',
+          design: 'Change the porthole shape and at least three hull cells. Paint your own answer with the brush.',
+          mono: 'Turn on 1-color mode and check if the rocket reads clearly by silhouette.',
+          improve: 'Redesign the outline and check whether the nose, wings, and hull remain one connected relief.',
+          result: 'Show how the wide hull and short wings hold together in the grid.'
+        },
+        checklist: [
+          'Are all active cells connected into a single piece?',
+          'Is your own edit readable in 1 color?',
+          'Does the shape fit within 28.8 × 28.8 × 7.2 mm?'
+        ]
+      },
+      'studio-adventure-pack:adv_space_rover': {
+        riddle: 'How can a moon rover stay steady on the uneven lunar surface?',
+        grade23: 'Move one sensor and change the position of at least three wheel cells. You must modify the starter template yourself.',
+        grade46: 'Change the wheelbase distance while keeping the connection to the body. Justify one engineering choice.',
+        steps: {
+          riddle: 'How can a moon rover stay steady on the uneven lunar surface?',
+          design: 'Move one sensor and change the position of at least three wheel cells. Paint your own answer with the brush.',
+          mono: 'In monochrome, verify that the wheels do not blur into one blob with the body.',
+          improve: 'Change the wheelbase distance while keeping the connection to the body.',
+          result: 'Compare the stance width and sensor position between the starter and your version.'
+        },
+        checklist: [
+          'Are all active cells connected into a single piece?',
+          'Is your own edit readable in 1 color?',
+          'Does the shape fit within 28.8 × 28.8 × 7.2 mm?'
+        ]
+      },
+      'studio-adventure-pack:adv_space_satellite': {
+        riddle: 'Which parts of a satellite collect energy, and which transmit the signal?',
+        grade23: 'Change the pattern on both solar wings and mark the central dish. You must modify the starter template yourself.',
+        grade46: 'Give the wings symmetry or break it on purpose, then explain your choice. Justify one engineering choice.',
+        steps: {
+          riddle: 'Which parts of a satellite collect energy, and which transmit the signal?',
+          design: 'Change the pattern on both solar wings and mark the central dish. Paint your own answer with the brush.',
+          mono: 'Check in 1 color that the body and both wings stay connected.',
+          improve: 'Give the wings symmetry or break it on purpose, then explain your choice.',
+          result: 'Point out the panels, body, and dish on your model and show how they touch.'
+        },
+        checklist: [
+          'Are all active cells connected into a single piece?',
+          'Is your own edit readable in 1 color?',
+          'Does the shape fit within 28.8 × 28.8 × 7.2 mm?'
+        ]
+      },
+      'studio-adventure-pack:adv_space_comet': {
+        riddle: 'What helps tell the comet\'s core apart from its long tail?',
+        grade23: 'Rebuild at least three tail cells and add your own core highlight. You must modify the starter template yourself.',
+        grade46: 'Create two tail streaks of different lengths without detaching them from the core. Justify one engineering choice.',
+        steps: {
+          riddle: 'What helps tell the comet\'s core apart from its long tail?',
+          design: 'Rebuild at least three tail cells and add your own core highlight. Paint your own answer with the brush.',
+          mono: 'Look at the silhouette in 1 color and trace the direction of the tail.',
+          improve: 'Create two tail streaks of different lengths without detaching them from the core.',
+          result: 'Explain which streak or texture conveys motion and which highlights the core.'
+        },
+        checklist: [
+          'Are all active cells connected into a single piece?',
+          'Is your own edit readable in 1 color?',
+          'Does the shape fit within 28.8 × 28.8 × 7.2 mm?'
+        ]
+      },
+      'studio-adventure-pack:adv_nature_leaf': {
+        riddle: 'How do a leaf\'s veins branch out from the middle to the edge?',
+        grade23: 'Change the central vein and draw at least two side branches. You must modify the starter template yourself.',
+        grade46: 'Route the veins so each touches the central vein without cutting off the edge. Justify one engineering choice.',
+        steps: {
+          riddle: 'How do a leaf\'s veins branch out from the middle to the edge?',
+          design: 'Change the central vein and draw at least two side branches. Paint your own answer with the brush.',
+          mono: 'Check whether the branches show up both in 1 color and by height difference.',
+          improve: 'Route the veins so each touches the central vein without cutting off the edge.',
+          result: 'Show the central vein and two spots where it supports the pattern.'
+        },
+        checklist: [
+          'Are all active cells connected into a single piece?',
+          'Is your own edit readable in 1 color?',
+          'Does the shape fit within 28.8 × 28.8 × 7.2 mm?'
+        ]
+      },
+      'studio-adventure-pack:adv_nature_bee': {
+        riddle: 'Which markings help identify a pollinator on a flower route?',
+        grade23: 'Change the stripe order and wing height/color in at least three cells. You must modify the starter template yourself.',
+        grade46: 'Make the wings stand out while keeping the body and antennae joined to the main shape. Justify one engineering choice.',
+        steps: {
+          riddle: 'Which markings help identify a pollinator on a flower route?',
+          design: 'Change the stripe order and wing height/color in at least three cells. Paint your own answer with the brush.',
+          mono: 'Check that the wings did not become separate islands and the silhouette stays recognizable.',
+          improve: 'Make the wings stand out while keeping the body and antennae joined to the main shape.',
+          result: 'Name the pollinator traits you showed through shape or relief.'
+        },
+        checklist: [
+          'Are all active cells connected into a single piece?',
+          'Is your own edit readable in 1 color?',
+          'Does the shape fit within 28.8 × 28.8 × 7.2 mm?'
+        ]
+      },
+      'studio-adventure-pack:adv_nature_mountain': {
+        riddle: 'How do you mark a snowy peak and a safe trail on a tabletop map?',
+        grade23: 'Move the snow cap and mark at least three trail cells. You must modify the starter template yourself.',
+        grade46: 'Change the slope profile while keeping a wide base and one connected map relief. Justify one engineering choice.',
+        steps: {
+          riddle: 'How do you mark a snowy peak and a safe trail on a tabletop map?',
+          design: 'Move the snow cap and mark at least three trail cells. Paint your own answer with the brush.',
+          mono: 'Trace an imaginary route from the base to the peak and show it on the silhouette.',
+          improve: 'Change the slope profile while keeping a wide base and one connected map relief.',
+          result: 'Show how height and slope shape separate the peak from the valley.'
+        },
+        checklist: [
+          'Are all active cells connected into a single piece?',
+          'Is your own edit readable in 1 color?',
+          'Does the shape fit within 28.8 × 28.8 × 7.2 mm?'
+        ]
+      },
+      'studio-adventure-pack:adv_nature_mushroom': {
+        riddle: 'What feature helps players spot a mushroom on a forest map?',
+        grade23: 'Redesign the cap spots and change at least three cells. You must modify the starter template yourself.',
+        grade46: 'Create your own cap pattern while keeping its connection to the stem. Justify one engineering choice.',
+        steps: {
+          riddle: 'What feature helps players spot a mushroom on a forest map?',
+          design: 'Redesign the cap spots and change at least three cells. Paint your own answer with the brush.',
+          mono: 'Ask a partner to find the cap, stem, and base while viewing the model from the side.',
+          improve: 'Create your own cap pattern while keeping its connection to the stem.',
+          result: 'Explain how the pattern helps spot the mushroom on the game map.'
+        },
+        checklist: [
+          'Are all active cells connected into a single piece?',
+          'Is your own edit readable in 1 color?',
+          'Does the shape fit within 28.8 × 28.8 × 7.2 mm?'
+        ]
+      },
+      'studio-adventure-pack:adv_city_house': {
+        riddle: 'Which sign on a house is easy to spot and read at a glance?',
+        grade23: 'Change the windows, door, and at least one part of the roof. You must modify the starter template yourself.',
+        grade46: 'Rebuild the facade so the windows do not break the solid base. Justify one engineering choice.',
+        steps: {
+          riddle: 'Which sign on a house is easy to spot and read at a glance?',
+          design: 'Change the windows, door, and at least one part of the roof. Paint your own answer with the brush.',
+          mono: 'Check in 1 color whether the roof, door, and walls are still recognizable.',
+          improve: 'Rebuild the facade so the windows do not break the solid base.',
+          result: 'Point out the helpful clue on the facade and explain what it means.'
+        },
+        checklist: [
+          'Are all active cells connected into a single piece?',
+          'Is your own edit readable in 1 color?',
+          'Does the shape fit within 28.8 × 28.8 × 7.2 mm?'
+        ]
+      },
+      'studio-adventure-pack:adv_city_bridge': {
+        riddle: 'Where are supports needed so the bridge deck reaches both banks?',
+        grade23: 'Change the arch and at least one bridge support. You must modify the starter template yourself.',
+        grade46: 'Rebuild the span while keeping the deck connected to the supports. Justify one engineering choice.',
+        steps: {
+          riddle: 'Where are supports needed so the bridge deck reaches both banks?',
+          design: 'Change the arch and at least one bridge support. Paint your own answer with the brush.',
+          mono: 'Trace with your finger from the middle of the deck to both banks.',
+          improve: 'Rebuild the span while keeping the deck connected to the supports.',
+          result: 'Explain how the supports carry the load from the deck down to the ground.'
+        },
+        checklist: [
+          'Are all active cells connected into a single piece?',
+          'Is your own edit readable in 1 color?',
+          'Does the shape fit within 28.8 × 28.8 × 7.2 mm?'
+        ]
+      },
+      'studio-adventure-pack:adv_city_turbine': {
+        riddle: 'How can three blades touch the hub and remain one connected model?',
+        grade23: 'Move one blade and change at least three cells around the hub. You must modify the starter template yourself.',
+        grade46: 'Change the blade direction while checking every connection to the hub. Justify one engineering choice.',
+        steps: {
+          riddle: 'How can three blades touch the hub and remain one connected model?',
+          design: 'Move one blade and change at least three cells around the hub. Paint your own answer with the brush.',
+          mono: 'In monochrome, trace all three blades from tip to center.',
+          improve: 'Change the blade direction while checking every connection to the hub.',
+          result: 'Point out the hub, blades, and tower support and name their roles.'
+        },
+        checklist: [
+          'Are all active cells connected into a single piece?',
+          'Is your own edit readable in 1 color?',
+          'Does the shape fit within 28.8 × 28.8 × 7.2 mm?'
+        ]
+      },
+      'studio-adventure-pack:adv_city_sundial': {
+        riddle: 'Where will the shadow fall if sunlight comes from the other side?',
+        grade23: 'Change the shadow direction and at least three dial scale cells. You must modify the starter template yourself.',
+        grade46: 'Redraw the scale around the gnomon and show a different light direction. Justify one engineering choice.',
+        steps: {
+          riddle: 'Where will the shadow fall if sunlight comes from the other side?',
+          design: 'Change the shadow direction and at least three dial scale cells. Paint your own answer with the brush.',
+          mono: 'Rotate the model and check whether the shadow differs in height from the scale.',
+          improve: 'Redraw the scale around the gnomon and show a different light direction.',
+          result: 'Show the gnomon and shadow and explain how a flashlight would change their direction.'
+        },
+        checklist: [
+          'Are all active cells connected into a single piece?',
+          'Is your own edit readable in 1 color?',
+          'Does the shape fit within 28.8 × 28.8 × 7.2 mm?'
+        ]
+      },
+      'studio-fun-engineering:ballista-bow': {
+        riddle: 'Will the on-screen projectile land in a different spot if you make the rail shorter or longer?',
+        grade23: 'Choose a rail length, press "Launch", and watch whether the ball lands in the target rings.',
+        grade46: 'Predict the result for two rail lengths. Compare on-screen landings and explain why this is a demo, not a real range measurement.',
+        steps: {
+          riddle: 'Find the V-shaped bow, bowstring, rail, and sliding carriage.',
+          design: 'Change the rail length and first say where you think the on-screen ball will stop.',
+          mono: 'Turn on 1-filament mode. Do the bow, string, and center channel stay clear?',
+          improve: 'Compare short and long rails. Check how the on-screen landing shifts relative to the rings.',
+          result: 'Show two versions to the team and explain why the animation does not prove real force, range, or strength.'
+        },
+        checklist: [
+          'Are the base, bow, and rail joined by visible supports or solid parts?',
+          'Is the silhouette recognizable in 1-filament mode?',
+          'Do the dimensions match approx. 91 × 47 × 20 mm, including base and moving parts?'
+        ]
+      },
+      'studio-fun-engineering:frog-launcher': {
+        riddle: 'How will the on-screen ball shift if you lengthen the tongue lever?',
+        grade23: 'Find the frog\'s eyes and tongue. Launch the ball and follow its path to the target rings.',
+        grade46: 'Predict and compare on-screen results for a short and long lever. Explain why this is not a real jump measurement.',
+        steps: {
+          riddle: 'Inspect the low body, eyes, hind legs, and moving tongue.',
+          design: 'Change the lever length and name the expected landing spot before launching.',
+          mono: 'Switch to 1 filament. Does the frog silhouette read clearly without color?',
+          improve: 'Compare two length values and check if the on-screen landing changes.',
+          result: 'Explain why the frog-launcher animation does not prove force, range, or strength of a printed model.'
+        },
+        checklist: [
+          'Are the base, body, pivot, and lever joined by visible supports or solid parts?',
+          'Is the silhouette recognizable in 1-filament mode?',
+          'Do the dimensions match approx. 92 × 38 × 28 mm, including base and moving parts?'
+        ]
+      },
+      'studio-fun-engineering:trebuchet': {
+        riddle: 'Which part of the arm is longer — the side holding the sling cup or the side holding the counterweight?',
+        grade23: 'Find the frame, long arm, cup, and counterweight. Follow the ball\'s on-screen flight.',
+        grade46: 'Predict the result for two arm lengths. Explain why the animation does not measure a real trebuchet\'s energy.',
+        steps: {
+          riddle: 'Compare the long throwing arm with the short counterweight arm.',
+          design: 'Change the arm length and describe how you expect the cup to move before launching.',
+          mono: 'Turn on 1 filament. Can you tell apart the triangular frame, axle, and counterweight?',
+          improve: 'Run the on-screen model twice with different arm lengths and compare landings.',
+          result: 'Draw a conclusion only about the on-screen model: it does not prove real range, force, or strength.'
+        },
+        checklist: [
+          'Are the base, triangular frame, axle, and arm joined by visible supports or solid parts?',
+          'Is the silhouette recognizable in 1-filament mode?',
+          'Do the dimensions match approx. 102 × 32 × 52 mm, including base and moving parts?'
+        ]
+      },
+      'studio-fun-engineering:truss-bridge': {
+        riddle: 'Which beams form triangles along the sides of the bridge?',
+        grade23: 'Find the road deck and side triangles. Press "Run Probe" and watch its route.',
+        grade46: 'Change the span length and compare the trusses and on-screen route. The probe does not measure bridge load capacity.',
+        steps: {
+          riddle: 'Locate the deck, vertical posts, and diagonals joined into triangles.',
+          design: 'Change the span length and predict how the probe\'s route distance will change.',
+          mono: 'Switch to 1 filament. Do both trusses and supports stay clearly visible?',
+          improve: 'Run the probe and check if it travels along the deck to the opposite edge.',
+          result: 'Explain why the on-screen route is not a load or strength test of a printed bridge.'
+        },
+        checklist: [
+          'Are the deck, posts, and truss diagonals joined by visible supports or solid parts?',
+          'Is the silhouette recognizable in 1-filament mode?',
+          'Do the dimensions match approx. 74 × 24 × 33 mm, including base and moving parts?'
+        ]
+      },
+      'studio-fun-engineering:arch-bridge': {
+        riddle: 'How do the hangers connect the arch to the flat deck?',
+        grade23: 'Find both arches, hangers, and deck. Follow the on-screen probe.',
+        grade46: 'Compare the arch shape with the truss bridge. Change the span and check the route, remembering it does not measure strength.',
+        steps: {
+          riddle: 'Inspect the arch under the deck and the short vertical hangers.',
+          design: 'Change the span length and predict how much longer the probe\'s route will be.',
+          mono: 'In 1-filament mode, check if the two arches, hangers, and deck read clearly.',
+          improve: 'Run the probe along the deck. Compare this bridge\'s shape with triangular trusses.',
+          result: 'Explain that this animation only shows a route, not structural load capacity or strength.'
+        },
+        checklist: [
+          'Are the deck, supports, arches, and hangers joined by visible supports or solid parts?',
+          'Is the silhouette recognizable in 1-filament mode?',
+          'Do the dimensions match approx. 74 × 25 × 33 mm, including base and moving parts?'
+        ]
+      },
+      'studio-fun-engineering:balance-dragon': {
+        riddle: 'How will tip weight and wing length change the dragon\'s reaction to a test nudge?',
+        grade23: 'Find the pivot point and wingtips. Run the on-screen test and watch which way the dragon tilts.',
+        grade46: 'Predict the reaction for two weight and span combinations. Compare the on-screen tilt without treating it as real stability.',
+        steps: {
+          riddle: 'Find the nose pivot point, body, and two weighted wingtips.',
+          design: 'Change weight or span and predict the amount of on-screen tilt before running.',
+          mono: 'Switch to 1 filament. Do the head, body, wings, and pivot point read clearly?',
+          improve: 'Run the test nudge for two parameter sets and compare how fast and at what angle it settles.',
+          result: 'Explain that the reaction is an educational animation, not proof of stability, force, or strength.'
+        },
+        checklist: [
+          'Are the body, wings, and central pivot point joined by visible supports or solid parts?',
+          'Is the silhouette recognizable in 1-filament mode?',
+          'Do the dimensions match approx. 84 × 88 × 27 mm, including base and moving parts?'
+        ]
+      },
+      'studio-fun-engineering:balance-owl': {
+        riddle: 'Will the owl\'s on-screen reaction change if you add weight to the tips of longer wings?',
+        grade23: 'Find the ears, wings, and center peg. Run the on-screen check and watch the owl.',
+        grade46: 'Compare the owl\'s reaction to two weight and span sets. This is a model tilt, not a real balance measurement.',
+        steps: {
+          riddle: 'Locate the ear tufts, wide head, wings, and feet.',
+          design: 'Change tip weight or span and predict the reaction before running.',
+          mono: 'Switch to 1 filament. Is the owl recognizable by its wide wings and ears?',
+          improve: 'Compare two runs with different weight or span and name how the settled tilt changed.',
+          result: 'Explain why a test nudge does not prove real stability or strength of a printed owl.'
+        },
+        checklist: [
+          'Are the body, wings, and central pivot point joined by visible supports or solid parts?',
+          'Is the silhouette recognizable in 1-filament mode?',
+          'Do the dimensions match approx. 84 × 88 × 27 mm, including base and moving parts?'
+        ]
+      },
+      'studio-fun-engineering:balance-turtle': {
+        riddle: 'How will wide-set flipper tips and extra weight change the turtle\'s model reaction?',
+        grade23: 'Find the shell, flippers, and pivot point. Run the on-screen check and watch the tilt.',
+        grade46: 'Predict and compare the reaction for two weight and span combinations. This does not measure real stability.',
+        steps: {
+          riddle: 'Inspect the low shell, four flippers, and central pivot point.',
+          design: 'Change tip weight or span and predict the tilt before running.',
+          mono: 'Turn on 1 filament. Do the shell, flippers, and peg read clearly without color?',
+          improve: 'Run two parameter sets and compare how the model\'s tilt changes after a nudge.',
+          result: 'Draw a conclusion about the on-screen animation without claiming it proves real strength or stability.'
+        },
+        checklist: [
+          'Are the shell, flippers, and central pivot point joined by visible supports or solid parts?',
+          'Is the silhouette recognizable in 1-filament mode?',
+          'Do the dimensions match approx. 84 × 88 × 27 mm, including base and moving parts?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_compass_treasure_map': {
+        riddle: 'The team found an old map with a compass, a fork, and a treasure. Which path will you guide the traveler along?',
+        grade23: 'Use the brush to change at least three route cells. Keep the compass at the top and the path connected to the X treasure.',
+        grade46: 'Create a main path and a short false branch. Compare their lengths and prove that all relief parts touch neighboring cells.',
+        steps: {
+          riddle: 'Where might the traveler turn the wrong way? Find the compass, fork, and treasure on the map.',
+          design: 'Draw a route from the compass to X; add one branch that loops back or leads to a dead end.',
+          mono: 'Turn on "🪨 1-Filament": can you tell the compass, route, and X apart by relief alone?',
+          improve: 'Remove isolated cells and make path turns wide enough to read from above.',
+          result: 'Hand the map to your partner: let them trace the right path and explain how they found the treasure.'
+        },
+        checklist: [
+          'Are the compass and treasure X recognizable in 1 color?',
+          'Does the main path lead from the compass to the treasure?',
+          'Are the path, fork, and all relief details connected?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_fossil_fern': {
+        riddle: 'What pattern reveals that this fossil was once a plant?',
+        grade23: 'Add or remove three leaflets so the fern looks like your own discovery.',
+        grade46: 'Change the rhythm of paired leaflets and compare how it affects the fern\'s growth direction.',
+        steps: {
+          riddle: 'Find the main vein and side branches on the imprint.',
+          design: 'Draw your own leaflets on both sides of the vein.',
+          mono: 'Check whether the fan and vein are visible in 1 color.',
+          improve: 'Connect the leaflets to the vein and trim extra bumps.',
+          result: 'Show your partner where the fern grew and which feature helped identify it.'
+        },
+        checklist: [
+          'Are all visible parts of the model joined to a solid base?',
+          'Is "🌿 Ancient Fern Imprint" recognizable in 1 color?',
+          'Does the model fit within 28.8 × 28.8 × 7.2 mm with all details and mount?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_dinosaur_track': {
+        riddle: 'Which kind of dinosaur left this track: a fast one or a heavy one?',
+        grade23: 'Lengthen one toe and change three cells of the footprint.',
+        grade46: 'Make two versions of the foot and compare how toe proportions change the sense of motion.',
+        steps: {
+          riddle: 'Find the three toes and the foot pad.',
+          design: 'Rebuild the imprint for a fast or heavy stride.',
+          mono: 'Check if you can count the toes in 1 color.',
+          improve: 'Connect each toe to the foot pad.',
+          result: 'Compare two tracks and explain which looks like a wider stride.'
+        },
+        checklist: [
+          'Are all visible parts of the model joined to a solid base?',
+          'Is "🦖 Three-Toed Dino Track" recognizable in 1 color?',
+          'Does the model fit within 28.8 × 28.8 × 7.2 mm with all details and mount?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_ammonite_spiral': {
+        riddle: 'How do you trace the shell from its oldest chamber to the outer ridge?',
+        grade23: 'Add three cells to the curl and show which way it grows.',
+        grade46: 'Rebuild the spiral and compare the number of turns and chamber widths.',
+        steps: {
+          riddle: 'Find the center and outer edge of the shell.',
+          design: 'Continue the chamber path from the inside outward.',
+          mono: 'Make sure the spiral is visible without color.',
+          improve: 'Keep gaps between turns readable and do not break the ridge.',
+          result: 'Trace the path from the center with your finger and explain where the shell widens.'
+        },
+        checklist: [
+          'Are all visible parts of the model joined to a solid base?',
+          'Is "🐚 Ammonite Spiral" recognizable in 1 color?',
+          'Does the model fit within 28.8 × 28.8 × 7.2 mm with all details and mount?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_crystal_cave': {
+        riddle: 'Which turn leads the seeker to the crystals, and which forces them to turn back?',
+        grade23: 'Move one crystal and change three route cells.',
+        grade46: 'Create a main tunnel and a short false branch, then compare path lengths.',
+        steps: {
+          riddle: 'Find the entrance, turn, and crystals.',
+          design: 'Draw a route from the entrance to the tallest crystal peak.',
+          mono: 'Check whether the passage and crystals differ in height.',
+          improve: 'Remove isolated cells and make the path turn wide.',
+          result: 'Hand the cave to your partner so they can find the main crystal using your clues.'
+        },
+        checklist: [
+          'Are all visible parts of the model joined to a solid base?',
+          'Is "💎 Secret Crystal Cave" recognizable in 1 color?',
+          'Does the model fit within 28.8 × 28.8 × 7.2 mm with all details and mount?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_cardboard_house': {
+        riddle: 'Which details help recognize a house even without a different-colored roof?',
+        grade23: 'Change the door and one window, adding your own clue to the house.',
+        grade46: 'Rebuild the facade so the openings do not split the wall into separate pieces.',
+        steps: {
+          riddle: 'Find the roof, windows, and door.',
+          design: 'Change the facade and add one clear clue about who lives inside.',
+          mono: 'Check whether the facade reads clearly in 1 color.',
+          improve: 'Join the roof and walls while keeping the windows distinct.',
+          result: 'Show how a friend can recognize your house by its silhouette.'
+        },
+        checklist: [
+          'Are all visible parts of the model joined to a solid base?',
+          'Is "🏠 House with Secret Windows" recognizable in 1 color?',
+          'Does the model fit within 28.8 × 28.8 × 7.2 mm with all details and mount?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_river_bridge': {
+        riddle: 'Where should you place supports so the deck connects both banks and leaves a clear span?',
+        grade23: 'Move one support and change the shape of the deck.',
+        grade46: 'Create two spans with different spacing between supports and compare their silhouettes.',
+        steps: {
+          riddle: 'Find the deck, span, and two supports.',
+          design: 'Rebuild one span and show the path from bank to bank.',
+          mono: 'Check whether the supports are visible in 1 color.',
+          improve: 'Connect the deck to both supports.',
+          result: 'Compare bridge versions and explain how the support placement changed.'
+        },
+        checklist: [
+          'Are all visible parts of the model joined to a solid base?',
+          'Is "🌉 River Bridge" recognizable in 1 color?',
+          'Does the model fit within 28.8 × 28.8 × 7.2 mm with all details and mount?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_lighthouse_island': {
+        riddle: 'Which way should the lighthouse shine to guide a ship between the rocks?',
+        grade23: 'Move the beam to the other side and change the island shore.',
+        grade46: 'Make two signal directions and explain which tower turn shows them.',
+        steps: {
+          riddle: 'Find the tower, beam, and island edge.',
+          design: 'Rebuild the beam so it points to a new passage.',
+          mono: 'Check whether the beam reads clearly through relief.',
+          improve: 'Connect the tower to the island and do not block the window.',
+          result: 'Show the new signal to your partner and explain where it guides the ship.'
+        },
+        checklist: [
+          'Are all visible parts of the model joined to a solid base?',
+          'Is "🗼 Rocky Island Lighthouse" recognizable in 1 color?',
+          'Does the model fit within 28.8 × 28.8 × 7.2 mm with all details and mount?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_owl_mask': {
+        riddle: 'Which eye change makes the owl look alert, and which makes it look surprised?',
+        grade23: 'Move one eye and change the beak to draw a new mood.',
+        grade46: 'Make two owl expressions and compare which relief features convey emotion.',
+        steps: {
+          riddle: 'Find the eyes, ear tufts, and beak of the mask.',
+          design: 'Rebuild the eyes or beak to change the mood.',
+          mono: 'Check whether the difference between expressions is visible in 1 color.',
+          improve: 'Connect the beak to the mask and leave a gap between the eyes.',
+          result: 'Ask your partner to guess the mood without naming the model.'
+        },
+        checklist: [
+          'Are all visible parts of the model joined to a solid base?',
+          'Is "🦉 Watcher Owl Mask" recognizable in 1 color?',
+          'Does the model fit within 28.8 × 28.8 × 7.2 mm with all details and mount?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_fox_mask': {
+        riddle: 'How do the shape of the cheeks and eyes change the fox mask\'s mood?',
+        grade23: 'Change three cells around the eyes and draw a different expression.',
+        grade46: 'Compare a wide and narrow snout and explain how it affects the silhouette.',
+        steps: {
+          riddle: 'Find the triangular ears, eyes, and narrow snout.',
+          design: 'Redraw the eyes or cheeks for a different mood.',
+          mono: 'Check whether the fox is recognizable without orange color.',
+          improve: 'Keep a continuous outline from ears to nose.',
+          result: 'Show two versions and ask your partner to describe their personalities.'
+        },
+        checklist: [
+          'Are all visible parts of the model joined to a solid base?',
+          'Is "🦊 Clever Fox Mask" recognizable in 1 color?',
+          'Does the model fit within 28.8 × 28.8 × 7.2 mm with all details and mount?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_cat_whiskers': {
+        riddle: 'How do whiskers show whether a cat is alert or happy?',
+        grade23: 'Change the angle of three whiskers and give the cat your own mood.',
+        grade46: 'Create paired expressions comparing symmetrical and asymmetrical whiskers.',
+        steps: {
+          riddle: 'Find the ears, eyes, and three whiskers on each side.',
+          design: 'Rebuild the whiskers and cheeks for a new mood.',
+          mono: 'Check whether the whiskers remain visible in 1 color.',
+          improve: 'Connect the whiskers to the cheeks and keep the eyes crisp.',
+          result: 'Compare the symmetrical and asymmetrical expressions.'
+        },
+        checklist: [
+          'Are all visible parts of the model joined to a solid base?',
+          'Is "🐱 Whiskered Cat Mask" recognizable in 1 color?',
+          'Does the model fit within 28.8 × 28.8 × 7.2 mm with all details and mount?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_robot_face': {
+        riddle: 'Which details show whether this robot is a scout, helper, or jokester?',
+        grade23: 'Move a button or change the smile to invent a role for the robot.',
+        grade46: 'Make two roles with different indicator layouts and compare their silhouettes.',
+        steps: {
+          riddle: 'Find the antenna, indicators, and robot mouth.',
+          design: 'Rebuild the buttons and expression for a new role.',
+          mono: 'Check whether the buttons and smile read clearly in 1 color.',
+          improve: 'Connect the antenna to the head and align the panel.',
+          result: 'Show the robot to your partner and ask them to guess its new role.'
+        },
+        checklist: [
+          'Are all visible parts of the model joined to a solid base?',
+          'Is "🤖 Button-Smile Robot" recognizable in 1 color?',
+          'Does the model fit within 28.8 × 28.8 × 7.2 mm with all details and mount?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_octopus_face': {
+        riddle: 'Which tentacle curve shows the octopus swimming, and which shows it waving?',
+        grade23: 'Bend two tentacles and give the octopus a cheerful look.',
+        grade46: 'Create two poses with different curves and compare where the silhouette moves.',
+        steps: {
+          riddle: 'Find the head, eyes, and tentacles.',
+          design: 'Rebuild the tentacles for a swimming or waving pose.',
+          mono: 'Check whether the tentacles separate from the head in relief.',
+          improve: 'Connect every tentacle to the head.',
+          result: 'Show two poses to your partner and ask them to guess the motion.'
+        },
+        checklist: [
+          'Are all visible parts of the model joined to a solid base?',
+          'Is "🐙 Wavy-Arm Octopus" recognizable in 1 color?',
+          'Does the model fit within 28.8 × 28.8 × 7.2 mm with all details and mount?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_big_dipper': {
+        riddle: 'How does moving one star change the familiar constellation pattern?',
+        grade23: 'Move one star and draw a new line to it.',
+        grade46: 'Keep seven stars, but change the links and compare the resulting constellations.',
+        steps: {
+          riddle: 'Find the dipper bowl and the long handle.',
+          design: 'Rebuild the link between stars or move one of them.',
+          mono: 'Check whether each star differs in height from the line.',
+          improve: 'Connect the stars without gaps and keep readable spaces.',
+          result: 'Ask your partner to spot the old or new constellation shape.'
+        },
+        checklist: [
+          'Are all visible parts of the model joined to a solid base?',
+          'Is "✨ Big Dipper Constellation" recognizable in 1 color?',
+          'Does the model fit within 28.8 × 28.8 × 7.2 mm with all details and mount?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_classroom_rocket': {
+        riddle: 'Which wing shape helps tell an explorer rocket apart from a rescue rocket?',
+        grade23: 'Change the wing shape and move the engine trail.',
+        grade46: 'Create two rocket profiles and compare how their silhouettes show different missions.',
+        steps: {
+          riddle: 'Find the nose, porthole, wings, and engine.',
+          design: 'Change the wings for a new invented mission.',
+          mono: 'Check whether the window and wings read clearly without color.',
+          improve: 'Connect the wings to the hull and engine.',
+          result: 'Explain how the silhouettes of the two missions differ.'
+        },
+        checklist: [
+          'Are all visible parts of the model joined to a solid base?',
+          'Is "🚀 Explorer Rocket" recognizable in 1 color?',
+          'Does the model fit within 28.8 × 28.8 × 7.2 mm with all details and mount?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_comet_trail': {
+        riddle: 'How does the tail reveal which way the comet is flying?',
+        grade23: 'Turn the tail to the other side and change a few cells.',
+        grade46: 'Compare a long straight tail and a short curved tail and explain the difference in direction.',
+        steps: {
+          riddle: 'Find the star head and the two tail strands.',
+          design: 'Rebuild the tail so the comet flies the other way.',
+          mono: 'Check whether the direction is clear without color hints.',
+          improve: 'Connect the tail to the head and separate the two strands.',
+          result: 'Show the comet to your partner and ask them to tell its flight direction.'
+        },
+        checklist: [
+          'Are all visible parts of the model joined to a solid base?',
+          'Is "☄️ Wavy-Tail Comet" recognizable in 1 color?',
+          'Does the model fit within 28.8 × 28.8 × 7.2 mm with all details and mount?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_crescent_sky': {
+        riddle: 'How can you make the crescent thin or wide without losing the moon shape?',
+        grade23: 'Change the crescent width and move one star.',
+        grade46: 'Compare two phases and explain which part of the moon became visible.',
+        steps: {
+          riddle: 'Find the outer arc of the moon and the stars.',
+          design: 'Rebuild the crescent for a different phase.',
+          mono: 'Check whether the moon differs in height from the stars.',
+          improve: 'Keep the arc continuous and make the stars distinct.',
+          result: 'Compare two phases and point out where the crescent grew wider.'
+        },
+        checklist: [
+          'Are all visible parts of the model joined to a solid base?',
+          'Is "🌙 Crescent & Star Windows" recognizable in 1 color?',
+          'Does the model fit within 28.8 × 28.8 × 7.2 mm with all details and mount?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_switchback_mountain': {
+        riddle: 'Which route is longer: a straight slope or a switchback trail?',
+        grade23: 'Move one switchback turn and add a marker near the peak.',
+        grade46: 'Build a short and a winding route and compare the number of turns.',
+        steps: {
+          riddle: 'Find the base, switchback turns, and peak.',
+          design: 'Draw a trail from the base up to the mountain pass.',
+          mono: 'Check whether the trail separates from the slope by height.',
+          improve: 'Connect all trail segments and keep the peak crisp.',
+          result: 'Compare the two paths and name the route with more turns.'
+        },
+        checklist: [
+          'Are all visible parts of the model joined to a solid base?',
+          'Is "⛰️ Switchback Mountain Pass" recognizable in 1 color?',
+          'Does the model fit within 28.8 × 28.8 × 7.2 mm with all details and mount?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_bee_flower': {
+        riddle: 'How should you place the bee so it is clear which flower it is visiting for nectar?',
+        grade23: 'Move the bee to another petal and redraw its wings.',
+        grade46: 'Create two bee poses near the flower and compare their connections and silhouettes.',
+        steps: {
+          riddle: 'Find the bee, petals, center, and stem.',
+          design: 'Move the bee to another part of the flower.',
+          mono: 'Make sure the wings and petals read clearly without color.',
+          improve: 'Connect the petals to the center and the stem to the flower.',
+          result: 'Show where the bee touches the flower in both versions.'
+        },
+        checklist: [
+          'Are all visible parts of the model joined to a solid base?',
+          'Is "🐝 Bee on Six-Petal Flower" recognizable in 1 color?',
+          'Does the model fit within 28.8 × 28.8 × 7.2 mm with all details and mount?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_dragon_shield': {
+        riddle: 'Which sign shows that this shield belongs to a dragon guardian?',
+        grade23: 'Change the central emblem and give the shield your own symbol.',
+        grade46: 'Create an emblem with symmetrical horns and explain which parts must stay paired.',
+        steps: {
+          riddle: 'Find the shield rim, horns, and central emblem.',
+          design: 'Rebuild the emblem and scales for a new guardian.',
+          mono: 'Check whether the symbol and horns stand out in 1 color.',
+          improve: 'Keep a solid shield rim and connect the horns to the top.',
+          result: 'Show the emblem to your partner and explain its new character.'
+        },
+        checklist: [
+          'Are all visible parts of the model joined to a solid base?',
+          'Is "🐉 Dragon Guardian Shield" recognizable in 1 color?',
+          'Does the model fit within 28.8 × 28.8 × 7.2 mm with all details and mount?'
+        ]
+      },
+      'studio-fun-discoveries:character-iron-mole': {
+        riddle: 'The mole needs to dig a tunnel to reach a pebble. What snout shape and wide front paws will help it dig?',
+        grade23: 'Change body bulk and head scale. Show a wider front and longer snout.',
+        grade46: 'Make two versions with different body bulk and head scale. Compare how an elongated body, snout, and front paws change the silhouette for a narrow or wide tunnel.',
+        steps: {
+          riddle: 'Find the four paws, wide shovel snout, and flat tail on the model.',
+          design: 'Change body bulk, then pick a head scale for your tunnel.',
+          mono: 'Turn on "🪨 1-Filament": is the mole recognizable by its long body, snout, and big front paws?',
+          improve: 'Compare two slider values and check how the snout changes relative to the body.',
+          result: 'Show both versions to your partner. Let them choose the mole for a narrow or wide tunnel and explain why.'
+        },
+        checklist: [
+          'Are all four paws connected to the body and touching the base?',
+          'Is the mole recognizable in 1 color by its long body, snout, and tail?',
+          'Do the model dimensions with base match the target 54 × 28 × 48 mm?'
+        ]
+      },
+      'studio-fun-discoveries:optical-mountain-sailboat': {
+        riddle: 'How can one shape have two peaks from the front and a sail from the side?',
+        grade23: 'Switch between "Diagonal" and "Row", then click "Front (0°)" and "Side (90°)". Find the sail, mast, and hull.',
+        grade46: 'Predict how shifting the sail and peaks changes the two silhouettes. Check them in 1 color and explain where the shared support column runs.',
+        steps: {
+          riddle: 'Predict what you will see from the front and what from the side.',
+          design: 'Switch layout: in "Diagonal" the sail is on the left, in "Row" on the right.',
+          mono: 'Turn on "🪨 1-Filament" and check the 0° and 90° views.',
+          improve: 'Switch the layout again and check how the peaks and sail shifted.',
+          result: 'Show the model to your partner from the side without naming the shape. Let them rotate it and guess both views.'
+        },
+        checklist: [
+          'Are the voxel parts joined to each other and to the shared support on the base?',
+          'Are two peaks from the front and the sail, mast, and hull from the side recognizable in 1 color?',
+          'Do the model and base fit within approx. 29 × 33 × 29 mm?'
+        ]
+      },
+      'studio-fun-discoveries:character-owl_scout': {
+        riddle: 'How can an owl fly through a narrow cave and see the path ahead?',
+        grade23: 'Change both sliders and show how the silhouette changed. Keep all parts touching the base visible.',
+        grade46: 'Create two versions with different head scale and body bulk. Explain how each proportion strengthens the character\'s role in the story.',
+        steps: {
+          riddle: 'Find the wide wings and tall head. What shape helps the owl fly between rocks?',
+          design: 'Change body bulk, then head scale. Look at the model from the front and side.',
+          mono: 'Turn on "🪨 1-Filament" and check whether the main shape and supporting parts read clearly without color.',
+          improve: 'Compare the original and new proportions. Make sure paws, wings, or other supports touch the base.',
+          result: 'Show two versions to your partner and ask which better conveys the character\'s role.'
+        },
+        checklist: [
+          'Are all paws, wings, and lower parts connected to the body and touching the base?',
+          'Is the intended character recognizable in 1 color by its silhouette?',
+          'Do the model dimensions with base match the target size?'
+        ]
+      },
+      'studio-fun-discoveries:character-shell_turtle': {
+        riddle: 'What shape helps a turtle walk between rocks and protect its back?',
+        grade23: 'Change both sliders and show how the silhouette changed. Keep all parts touching the base visible.',
+        grade46: 'Create two versions with different head scale and body bulk. Explain how each proportion strengthens the character\'s role in the story.',
+        steps: {
+          riddle: 'Find the wide shell, four legs, and head in front. Check that the legs stand on the base.',
+          design: 'Change body bulk, then head scale. Look at the model from the front and side.',
+          mono: 'Turn on "🪨 1-Filament" and check whether the main shape and supporting parts read clearly without color.',
+          improve: 'Compare the original and new proportions. Make sure paws, wings, or other supports touch the base.',
+          result: 'Show two versions to your partner and ask which better conveys the character\'s role.'
+        },
+        checklist: [
+          'Are all paws, wings, and lower parts connected to the body and touching the base?',
+          'Is the intended character recognizable in 1 color by its silhouette?',
+          'Do the model dimensions with base match the target size?'
+        ]
+      },
+      'studio-fun-discoveries:character-longneck_helper': {
+        riddle: 'How will the character reach a flag on a high branch without losing balance?',
+        grade23: 'Change both sliders and show how the silhouette changed. Keep all parts touching the base visible.',
+        grade46: 'Create two versions with different head scale and body bulk. Explain how each proportion strengthens the character\'s role in the story.',
+        steps: {
+          riddle: 'Compare the long neck with the short legs. See how the base supports the tall figure.',
+          design: 'Change body bulk, then head scale. Look at the model from the front and side.',
+          mono: 'Turn on "🪨 1-Filament" and check whether the main shape and supporting parts read clearly without color.',
+          improve: 'Compare the original and new proportions. Make sure paws, wings, or other supports touch the base.',
+          result: 'Show two versions to your partner and ask which better conveys the character\'s role.'
+        },
+        checklist: [
+          'Are all paws, wings, and lower parts connected to the body and touching the base?',
+          'Is the intended character recognizable in 1 color by its silhouette?',
+          'Do the model dimensions with base match the target size?'
+        ]
+      },
+      'studio-fun-discoveries:character-spring_frog': {
+        riddle: 'Which wide legs will help the frog leap across the stream?',
+        grade23: 'Change both sliders and show how the silhouette changed. Keep all parts touching the base visible.',
+        grade46: 'Create two versions with different head scale and body bulk. Explain how each proportion strengthens the character\'s role in the story.',
+        steps: {
+          riddle: 'Find the wide hind thighs and spread front legs. Make sure all four touch the base.',
+          design: 'Change body bulk, then head scale. Look at the model from the front and side.',
+          mono: 'Turn on "🪨 1-Filament" and check whether the main shape and supporting parts read clearly without color.',
+          improve: 'Compare the original and new proportions. Make sure paws, wings, or other supports touch the base.',
+          result: 'Show two versions to your partner and ask which better conveys the character\'s role.'
+        },
+        checklist: [
+          'Are all paws, wings, and lower parts connected to the body and touching the base?',
+          'Is the intended character recognizable in 1 color by its silhouette?',
+          'Do the model dimensions with base match the target size?'
+        ]
+      },
+      'studio-fun-discoveries:character-antenna_crab': {
+        riddle: 'How will the crab signal friends while squeezing through a narrow gap?',
+        grade23: 'Change both sliders and show how the silhouette changed. Keep all parts touching the base visible.',
+        grade46: 'Create two versions with different head scale and body bulk. Explain how each proportion strengthens the character\'s role in the story.',
+        steps: {
+          riddle: 'Find six side legs, two claws, and a tall antenna. Trace how the legs rest on the base.',
+          design: 'Change body bulk, then head scale. Look at the model from the front and side.',
+          mono: 'Turn on "🪨 1-Filament" and check whether the main shape and supporting parts read clearly without color.',
+          improve: 'Compare the original and new proportions. Make sure paws, wings, or other supports touch the base.',
+          result: 'Show two versions to your partner and ask which better conveys the character\'s role.'
+        },
+        checklist: [
+          'Are all paws, wings, and lower parts connected to the body and touching the base?',
+          'Is the intended character recognizable in 1 color by its silhouette?',
+          'Do the model dimensions with base match the target size?'
+        ]
+      },
+      'studio-fun-discoveries:character-seed_glider': {
+        riddle: 'How will the seed glider slow its fall between tall trees?',
+        grade23: 'Change both sliders and show how the silhouette changed. Keep all parts touching the base visible.',
+        grade46: 'Create two versions with different head scale and body bulk. Explain how each proportion strengthens the character\'s role in the story.',
+        steps: {
+          riddle: 'Find the central core and wide stepped wings. Check that the lower wing edges touch the base.',
+          design: 'Change body bulk, then head scale. Look at the model from the front and side.',
+          mono: 'Turn on "🪨 1-Filament" and check whether the main shape and supporting parts read clearly without color.',
+          improve: 'Compare the original and new proportions. Make sure paws, wings, or other supports touch the base.',
+          result: 'Show two versions to your partner and ask which better conveys the character\'s role.'
+        },
+        checklist: [
+          'Are all paws, wings, and lower parts connected to the body and touching the base?',
+          'Is the intended character recognizable in 1 color by its silhouette?',
+          'Do the model dimensions with base match the target size?'
+        ]
+      },
+      'studio-fun-discoveries:character-lantern_keeper': {
+        riddle: 'How will the lantern keeper light the trail without tipping its tall lantern?',
+        grade23: 'Change both sliders and show how the silhouette changed. Keep all parts touching the base visible.',
+        grade46: 'Create two versions with different head scale and body bulk. Explain how each proportion strengthens the character\'s role in the story.',
+        steps: {
+          riddle: 'Find the vertical posts, central lantern, and wide roof. Make sure the frame rests on the base.',
+          design: 'Change body bulk, then head scale. Look at the model from the front and side.',
+          mono: 'Turn on "🪨 1-Filament" and check whether the main shape and supporting parts read clearly without color.',
+          improve: 'Compare the original and new proportions. Make sure paws, wings, or other supports touch the base.',
+          result: 'Show two versions to your partner and ask which better conveys the character\'s role.'
+        },
+        checklist: [
+          'Are all paws, wings, and lower parts connected to the body and touching the base?',
+          'Is the intended character recognizable in 1 color by its silhouette?',
+          'Do the model dimensions with base match the target size?'
+        ]
+      },
+      'studio-fun-discoveries:character-cave_bat': {
+        riddle: 'What shape helps a bat turn around inside a dark cave?',
+        grade23: 'Change both sliders and show how the silhouette changed. Keep all parts touching the base visible.',
+        grade46: 'Create two versions with different head scale and body bulk. Explain how each proportion strengthens the character\'s role in the story.',
+        steps: {
+          riddle: 'Find the wide wings, narrow body, and ears. Check their support in 1 color.',
+          design: 'Change body bulk, then head scale. Look at the model from the front and side.',
+          mono: 'Turn on "🪨 1-Filament" and check whether the main shape and supporting parts read clearly without color.',
+          improve: 'Compare the original and new proportions. Make sure paws, wings, or other supports touch the base.',
+          result: 'Show two versions to your partner and ask which better conveys the character\'s role.'
+        },
+        checklist: [
+          'Are all paws, wings, and lower parts connected to the body and touching the base?',
+          'Is the intended character recognizable in 1 color by its silhouette?',
+          'Do the model dimensions with base match the target size?'
+        ]
+      },
+      'studio-fun-discoveries:character-pebble_goat': {
+        riddle: 'How will the mountain goat stay steady on a narrow stone ledge?',
+        grade23: 'Change both sliders and show how the silhouette changed. Keep all parts touching the base visible.',
+        grade46: 'Create two versions with different head scale and body bulk. Explain how each proportion strengthens the character\'s role in the story.',
+        steps: {
+          riddle: 'Find four hooves, a raised back, and horns. Make sure the hooves connect to the body and base.',
+          design: 'Change body bulk, then head scale. Look at the model from the front and side.',
+          mono: 'Turn on "🪨 1-Filament" and check whether the main shape and supporting parts read clearly without color.',
+          improve: 'Compare the original and new proportions. Make sure paws, wings, or other supports touch the base.',
+          result: 'Show two versions to your partner and ask which better conveys the character\'s role.'
+        },
+        checklist: [
+          'Are all paws, wings, and lower parts connected to the body and touching the base?',
+          'Is the intended character recognizable in 1 color by its silhouette?',
+          'Do the model dimensions with base match the target size?'
+        ]
+      },
+      'studio-fun-discoveries:character-reef_guard': {
+        riddle: 'How will the reef guard weave between corals and turn in a narrow passage?',
+        grade23: 'Change both sliders and show how the silhouette changed. Keep all parts touching the base visible.',
+        grade46: 'Create two versions with different head scale and body bulk. Explain how each proportion strengthens the character\'s role in the story.',
+        steps: {
+          riddle: 'Find the side fins and tail. Check that every fin connects to the body and has support.',
+          design: 'Change body bulk, then head scale. Look at the model from the front and side.',
+          mono: 'Turn on "🪨 1-Filament" and check whether the main shape and supporting parts read clearly without color.',
+          improve: 'Compare the original and new proportions. Make sure paws, wings, or other supports touch the base.',
+          result: 'Show two versions to your partner and ask which better conveys the character\'s role.'
+        },
+        checklist: [
+          'Are all paws, wings, and lower parts connected to the body and touching the base?',
+          'Is the intended character recognizable in 1 color by its silhouette?',
+          'Do the model dimensions with base match the target size?'
+        ]
+      },
+      'studio-fun-discoveries:character-drillbot': {
+        riddle: 'Which front drill will help the robot bore through soft soil?',
+        grade23: 'Change both sliders and show how the silhouette changed. Keep all parts touching the base visible.',
+        grade46: 'Create two versions with different head scale and body bulk. Explain how each proportion strengthens the character\'s role in the story.',
+        steps: {
+          riddle: 'Find two treads, the cab, and the forward drill. Check that they connect to the base.',
+          design: 'Change body bulk, then head scale. Look at the model from the front and side.',
+          mono: 'Turn on "🪨 1-Filament" and check whether the main shape and supporting parts read clearly without color.',
+          improve: 'Compare the original and new proportions. Make sure paws, wings, or other supports touch the base.',
+          result: 'Show two versions to your partner and ask which better conveys the character\'s role.'
+        },
+        checklist: [
+          'Are all paws, wings, and lower parts connected to the body and touching the base?',
+          'Is the intended character recognizable in 1 color by its silhouette?',
+          'Do the model dimensions with base match the target size?'
+        ]
+      },
+      'studio-fun-discoveries:optical-pine_candle': {
+        riddle: 'Can one shape be both a pine tree and a candle?',
+        grade23: 'Switch the layout, then check both orthographic views in 1 color. Name the recognizable parts.',
+        grade46: 'Predict what changes in both views after switching layout. Inspect the shape, trace the shared support, and explain why the silhouettes differ.',
+        steps: {
+          riddle: 'Find the pine branches from the front and the candle flame from the side. Then switch layout.',
+          design: 'Switch "Diagonal" and "Row". Notice how the 3D parts shifted.',
+          mono: 'Turn on "🪨 1-Filament", then check the front and side views.',
+          improve: 'Leave the toggle in the second position and re-check both silhouettes and the shared support.',
+          result: 'Show the model to your partner from two angles. Let them name both shapes and find the base connection.'
+        },
+        checklist: [
+          'Are the shape parts and shared support connected to the base without detached islands?',
+          'Can both intended silhouettes be recognized in 1 color from the target angles?',
+          'Do the model dimensions with base match the target size?'
+        ]
+      },
+      'studio-fun-discoveries:optical-mushroom_kite': {
+        riddle: 'Where is the mushroom stem hiding in this shape, and where is the kite?',
+        grade23: 'Switch the layout, then check both orthographic views in 1 color. Name the recognizable parts.',
+        grade46: 'Predict what changes in both views after switching layout. Inspect the shape, trace the shared support, and explain why the silhouettes differ.',
+        steps: {
+          riddle: 'Find the mushroom cap and narrow stem, then check the diamond silhouette from the side.',
+          design: 'Switch "Diagonal" and "Row". Notice how the 3D parts shifted.',
+          mono: 'Turn on "🪨 1-Filament", then check the front and side views.',
+          improve: 'Leave the toggle in the second position and re-check both silhouettes and the shared support.',
+          result: 'Show the model to your partner from two angles. Let them name both shapes and find the base connection.'
+        },
+        checklist: [
+          'Are the shape parts and shared support connected to the base without detached islands?',
+          'Can both intended silhouettes be recognized in 1 color from the target angles?',
+          'Do the model dimensions with base match the target size?'
+        ]
+      },
+      'studio-fun-discoveries:optical-rocket_key': {
+        riddle: 'Which parts of the rocket turn into the bow and long shaft of a key?',
+        grade23: 'Switch the layout, then check both orthographic views in 1 color. Name the recognizable parts.',
+        grade46: 'Predict what changes in both views after switching layout. Inspect the shape, trace the shared support, and explain why the silhouettes differ.',
+        steps: {
+          riddle: 'Find the nose cone and rocket fins, then look from the side at the key bow and shaft.',
+          design: 'Switch "Diagonal" and "Row". Notice how the 3D parts shifted.',
+          mono: 'Turn on "🪨 1-Filament", then check the front and side views.',
+          improve: 'Leave the toggle in the second position and re-check both silhouettes and the shared support.',
+          result: 'Show the model to your partner from two angles. Let them name both shapes and find the base connection.'
+        },
+        checklist: [
+          'Are the shape parts and shared support connected to the base without detached islands?',
+          'Can both intended silhouettes be recognized in 1 color from the target angles?',
+          'Do the model dimensions with base match the target size?'
+        ]
+      },
+      'studio-fun-discoveries:optical-coral_lighthouse': {
+        riddle: 'How can one shape show coral branches and a watchtower?',
+        grade23: 'Switch the layout, then check both orthographic views in 1 color. Name the recognizable parts.',
+        grade46: 'Predict what changes in both views after switching layout. Inspect the shape, trace the shared support, and explain why the silhouettes differ.',
+        steps: {
+          riddle: 'Find several coral branches from the front and the narrow lighthouse top from the side.',
+          design: 'Switch "Diagonal" and "Row". Notice how the 3D parts shifted.',
+          mono: 'Turn on "🪨 1-Filament", then check the front and side views.',
+          improve: 'Leave the toggle in the second position and re-check both silhouettes and the shared support.',
+          result: 'Show the model to your partner from two angles. Let them name both shapes and find the base connection.'
+        },
+        checklist: [
+          'Are the shape parts and shared support connected to the base without detached islands?',
+          'Can both intended silhouettes be recognized in 1 color from the target angles?',
+          'Do the model dimensions with base match the target size?'
+        ]
+      },
+      'studio-fun-discoveries:optical-moon_arch': {
+        riddle: 'Where does the arch opening hide when you look at the model from the side?',
+        grade23: 'Switch the layout, then check both orthographic views in 1 color. Name the recognizable parts.',
+        grade46: 'Predict what changes in both views after switching layout. Inspect the shape, trace the shared support, and explain why the silhouettes differ.',
+        steps: {
+          riddle: 'Check the two gaps between the upper pillars from the front and the solid shape from the side.',
+          design: 'Switch "Diagonal" and "Row". Notice how the 3D parts shifted.',
+          mono: 'Turn on "🪨 1-Filament", then check the front and side views.',
+          improve: 'Leave the toggle in the second position and re-check both silhouettes and the shared support.',
+          result: 'Show the model to your partner from two angles. Let them name both shapes and find the base connection.'
+        },
+        checklist: [
+          'Are the shape parts and shared support connected to the base without detached islands?',
+          'Can both intended silhouettes be recognized in 1 color from the target angles?',
+          'Do the model dimensions with base match the target size?'
+        ]
+      },
+      'studio-fun-discoveries:optical-leaf_vane': {
+        riddle: 'How will the leaf catch the wind when turned sideways?',
+        grade23: 'Switch the layout, then check both orthographic views in 1 color. Name the recognizable parts.',
+        grade46: 'Predict what changes in both views after switching layout. Inspect the shape, trace the shared support, and explain why the silhouettes differ.',
+        steps: {
+          riddle: 'Find the offset leaf vein from the front and the tilted sail from the side.',
+          design: 'Switch "Diagonal" and "Row". Notice how the 3D parts shifted.',
+          mono: 'Turn on "🪨 1-Filament", then check the front and side views.',
+          improve: 'Leave the toggle in the second position and re-check both silhouettes and the shared support.',
+          result: 'Show the model to your partner from two angles. Let them name both shapes and find the base connection.'
+        },
+        checklist: [
+          'Are the shape parts and shared support connected to the base without detached islands?',
+          'Can both intended silhouettes be recognized in 1 color from the target angles?',
+          'Do the model dimensions with base match the target size?'
+        ]
+      },
+      'studio-fun-discoveries:optical-wave_tower': {
+        riddle: 'Why are two crests visible from the front while the side looks like a tower?',
+        grade23: 'Switch the layout, then check both orthographic views in 1 color. Name the recognizable parts.',
+        grade46: 'Predict what changes in both views after switching layout. Inspect the shape, trace the shared support, and explain why the silhouettes differ.',
+        steps: {
+          riddle: 'Find the pair of crests from the front and the stepped width of the wave tower from the side.',
+          design: 'Switch "Diagonal" and "Row". Notice how the 3D parts shifted.',
+          mono: 'Turn on "🪨 1-Filament", then check the front and side views.',
+          improve: 'Leave the toggle in the second position and re-check both silhouettes and the shared support.',
+          result: 'Show the model to your partner from two angles. Let them name both shapes and find the base connection.'
+        },
+        checklist: [
+          'Are the shape parts and shared support connected to the base without detached islands?',
+          'Can both intended silhouettes be recognized in 1 color from the target angles?',
+          'Do the model dimensions with base match the target size?'
+        ]
+      }
+    },
+    pl: {
+      'studio-core:mission-01': {
+        riddle: '„Twoja drużyna wyrusza na nieznaną planetę bez kolorowych ekranów. Stwórz wypukły znak supermocy, po którym rozpoznają cię po dotyku i cieniu — bez imienia i koloru!”',
+        grade23: 'Wybierz szablon „Paszport Bohatera”, zmień środkowy symbol supermocy i użyj co najmniej 2 poziomów wysokości (Warstwa 1 — podstawa, Warstwy 3–4 — wysoki znak).',
+        grade46: 'Zbuduj własny emblemat zawodu lub supermocy z 3 poziomami wysokości (ramka, tło, główny symbol) w wymiarze do 35×35 mm tak, aby żadna część się nie oderwała.',
+        steps: {
+          riddle: 'Jaka jest twoja supermoc na wyprawie? Wybierz prosty symbol (błyskawica, gwiazda, klucz).',
+          design: 'Namaluj tło na Warstwie 1, ochronną ramkę na Warstwach 2–3, a główny znak na Warstwie 4.',
+          mono: 'Włącz „🪨 1 plastik” i sprawdź, czy relief jest czytelny dzięki samemu cieniowi.',
+          improve: 'Usuń pojedyncze piksele i upewnij się, że oczko breloka mocno się trzyma.',
+          result: 'Zapisz projekt w .json, pokaż model 3D znajomym i wyjaśnij wybrane poziomy wysokości!'
+        },
+        checklist: [
+          'Czy wszystkie części odznaki są połączone w 1 element?',
+          'Czy sylwetka supermocy jest rozpoznawalna w 1 kolorze (🪨 1 plastik)?',
+          'Czy model mieści się w wymiarze do 35×35 mm?'
+        ]
+      },
+      'studio-core:mission-02': {
+        riddle: '„Nad bramą starożytnej bazy przetrwał tylko zarys tarczy. Odtwórz jej wypukły herb tak, aby straż widziała znak z daleka w bocznym świetle latarni!”',
+        grade23: 'Narysuj wewnątrz zarysu tarczy duży symetryczny symbol (krzyż, skrzydła lub wieżę) z wysokich bloków (Warstwa 3 lub 4).',
+        grade46: 'Zaprojektuj trzypoziomowy herb na tarczy do 35×35 mm tak, aby między krawędzią (Warstwa 3) a znakiem w środku zostało czytelne wgłębione tło (Warstwy 1–2), lub przygotuj bazę do Tinkercad.',
+        steps: {
+          riddle: 'Dlaczego na dawnych tarczach i pieczęciach robiono wysokie krawędzie i głębokie tło?',
+          design: 'Zostaw mocny zarys tarczy (Warstwa 3) i stwórz w środku wypukły herb (Warstwa 4).',
+          mono: 'Przełącz na „🪨 1 plastik” i obróć kamerę — czy symbol nie zlewa się z ramką?',
+          improve: 'Zrób linie symbolu szerokie na co najmniej 2 kratki, aby dysza drukarki wyraźnie je wydrukowała.',
+          result: 'Przedstaw legendę swojego herbu lub wyeksportuj .STL do Tinkercad, aby dodać uchwyt!'
+        },
+        checklist: [
+          'Czy wszystkie części herbu są połączone z tarczą?',
+          'Czy sylwetka herbu jest rozpoznawalna w 1 kolorze bez malowania?',
+          'Czy tarcza mieści się w wymiarze do 35×35 mm?'
+        ]
+      },
+      'studio-core:mission-03': {
+        riddle: '„W ciemnej jaskini wszystkie przedmioty wydają się szare. Jak sprawić, by mini-artefakt wyglądał przestrzennie i wyraziście, gdy drukarka drukuje tylko jednym plastikiem?”',
+        grade23: 'Włącz przycisk „🪨 1 plastik” i podnieś środkowe kratki ostrza lub kryształu na Warstwę 4, aby pośrodku powstała wysoka krawędź.',
+        grade46: 'Zbuduj schodkowe przejście wysokości od brzegów (Warstwa 1) do środka (Warstwa 4) w wymiarze do 35×35 mm, usuwając wąskie połączenia po skosie.',
+        steps: {
+          riddle: 'Jak za pomocą 4 stopni wysokości uzyskać wrażenie ostrego ostrza lub fasetowanego kryształu?',
+          design: 'Użyj Warstwy 1 na podstawę rękojeści, Warstw 2–3 na zbocza, a Warstwy 4 na środkowy grzbiet.',
+          mono: 'Sprawdź w trybie „🪨 1 plastik” i włącz „🔥 Symulacja”, aby zobaczyć kolejność druku warstw.',
+          improve: 'Sprawdź, czy żadne kratki nie stykają się tylko narożnikiem po skosie.',
+          result: 'Wyjaśnij parze, jak każdy stopień wysokości zmienia cień na modelu!'
+        },
+        checklist: [
+          'Czy wszystkie części są połączone w 1 solidny element?',
+          'Czy schodkowy relief jest czytelny w 1 kolorze?',
+          'Czy artefakt mieści się w wymiarze do 35×35 mm?'
+        ]
+      },
+      'studio-core:mission-04': {
+        riddle: '„Pierwsza wersja artefaktu (V1) okazała się zbyt masywna lub miała słabe miejsca. Twoja misja to stworzenie ulepszonej wersji V2: bardziej zwartej, mocniejszej i wyraźniejszej!”',
+        grade23: 'Zapisz model początkowy („📥 Zapisz”), usuń zbędne bloki w rogach i podnieś oczy/rdzeń totemu na Warstwę 4.',
+        grade46: 'Zapisz V1 w .json, zmniejsz sylwetkę do ≤32×32 mm, sprawdź wskaźnik spójności i porównaj V1 oraz V2 pod względem wymiarów i objętości.',
+        steps: {
+          riddle: 'Znajdź w modelu V1 miejsca, gdzie detale się zlewają lub marnują zbędny plastik.',
+          design: 'Zapisz V1 („📥 Zapisz”), a potem popraw kształt do wyraźnej wersji V2.',
+          mono: 'Włącz „🪨 1 plastik” i sprawdź, czy oczy i zarys stały się wyraźniejsze.',
+          improve: 'Sprawdź na górnym znaczniku, o ile zmniejszył się wymiar i szacowana objętość (cm³).',
+          result: 'Pokaż kolegom z klasy różnicę między V1 i V2 oraz wyjaśnij, dlaczego V2 drukuje się lepiej!'
+        },
+        checklist: [
+          'Czy wszystkie części V2 są połączone bez przerw?',
+          'Czy sylwetka V2 jest wyraźniejsza w 1 kolorze w porównaniu z V1?',
+          'Czy zaktualizowany model mieści się w wymiarze do 32×32 mm?'
+        ]
+      },
+      'studio-core:mission-05': {
+        riddle: '„Koło obozu odkrywców na stwardniałej glinie znaleziono tajemniczy odcisk łapy! Odtwórz płytkę ze śladem tak, by po reliefie poduszek i pazurów można było odgadnąć, czyj jest.”',
+        grade23: 'Zmień kształt poduszki i liczbę palców na płytce, używając niskiej warstwy na tło (Warstwa 1) i wysokiej na ślad oraz pazury (Warstwy 3–4).',
+        grade46: 'Stwórz płytkę-stempel do 32×32 mm z dwoma typami wysokości (ramka, głębokie tło, wypukłe poduszki i pazury) i zadaj sąsiadowi zagadkę, do jakiego stworzenia należy ślad.',
+        steps: {
+          riddle: 'Ile palców, pazurów lub błon ma twoje fantastyczne albo leśne stworzenie?',
+          design: 'Namaluj na płytce poduszkę łapy (Warstwa 3) i ostre końce pazurów (Warstwa 4) na tle Warstwy 1.',
+          mono: 'Włącz „🪨 1 plastik” i spójrz z góry („⬇️ Z góry”) — czy każdy palec jest wyraźnie widoczny?',
+          improve: 'Zostaw między poduszkami przerwę 1 kratki Warstwy 1, aby nie zlały się podczas druku.',
+          result: 'Zagrajcie w parze w „Zgadnij stworzenie po jego śladzie 3D” na ekranie!'
+        },
+        checklist: [
+          'Czy wszystkie elementy śladu leżą na wspólnej litej płytce?',
+          'Czy odcisk łapy jest rozpoznawalny w 1 kolorze (🪨 1 plastik)?',
+          'Czy płytka mieści się w wymiarze do 32×32 mm?'
+        ]
+      },
+      'studio-core:mission-06': {
+        riddle: '„Podczas wykopalisk znaleziono skałę z odciskiem dawnej muszli amonita lub prehistorycznego liścia. Wydobądź spiralę lub żyłki za pomocą stopni wysokości!”',
+        grade23: 'Obrysuj spiralę muszli lub żyłki liścia wysokimi blokami (Warstwy 3–4) na kamiennej płytce (Warstwa 1).',
+        grade46: 'Zbuduj wielowarstwową skamielinę (skała Warstwa 1, zbocze Warstwa 2, grzbiety spirali Warstwy 3–4) w granicach 32×32 mm i sprawdź, jak boczne światło wydobywa fakturę bez farby.',
+        steps: {
+          riddle: 'Jak archeolodzy dostrzegają ledwo widoczne odciski muszli i roślin na szarym kamieniu?',
+          design: 'Stwórz na płytce spiralę amonita, pancerz trylobita lub gałązkę paproci z przejściami wysokości 1→2→3→4.',
+          mono: 'Przełącz na „🪨 1 plastik” i obracaj model myszką, obserwując grę światła i cienia.',
+          improve: 'Podkreśl linię środkową lub zwoje spirali najwyższą Warstwą 4.',
+          result: 'Wypełnij paszport swojego znaleziska archeologicznego (wiek, głębokość warstwy, rozmiar w mm)!'
+        },
+        checklist: [
+          'Czy wszystkie grzbiety skamieliny są połączone z kamienną płytką?',
+          'Czy faktura muszli/liścia jest widoczna w 1 kolorze?',
+          'Czy znalezisko mieści się w wymiarze do 32×32 mm?'
+        ]
+      },
+      'studio-core:mission-07': {
+        riddle: '„W naszym wymyślonym mieście zniknęły papierowe pieniądze. Trzeba wybić monetę z ochronnym rantem, emblematem i nominałem bez drobnego tekstu, by można ją było rozpoznać nawet dotykiem!”',
+        grade23: 'Zachowaj okrągły brzeg monety (Warstwa 3) i namaluj w środku duży symbol miasta lub liczbę kreskami (I, II, V, ★) na Warstwie 4.',
+        grade46: 'Zaprojektuj monetę do 32×32 mm z ochronnym rantem (Warstwa 3), wgłębionym polem (Warstwa 1) i środkowym znakiem nominału (Warstwa 4) bez drobnych liter; wymyśl zasady wymiany w parze.',
+        steps: {
+          riddle: 'Dlaczego prawdziwe monety mają na brzegu wypukły rant, a drobne litery na drukarce 3D się zlewają?',
+          design: 'Zostaw pierścieniowy rant (Warstwa 3) i wybij w środku (Warstwa 4) duży herb lub nominał.',
+          mono: 'Włącz „🪨 1 plastik” i sprawdź, czy twoją monetę można odróżnić od monety sąsiada po sylwetce.',
+          improve: 'Usuń zbyt drobne detale — zostaw wyraźny znak geometryczny i kreski nominału.',
+          result: 'Przedstaw nazwę swojej waluty i kurs wymiany w grze ekonomicznej koła!'
+        },
+        checklist: [
+          'Czy moneta tworzy 1 lity okrągły żeton?',
+          'Czy nominał i symbol są czytelne w 1 kolorze bez drobnego tekstu?',
+          'Czy moneta mieści się w wymiarze do 32×32 mm?'
+        ]
+      },
+      'studio-core:mission-08': {
+        riddle: '„Nasze koło tworzy wspólną grę planszową na dużej kartonowej planszy! Ponieważ wszystkie pionki drukuje się z jednego plastiku, każda klasa gracza musi różnić się kształtem i reliefem.”',
+        grade23: 'Stwórz pionek swojej klasy (Mag, Budowniczy, Odkrywca, Obrońca) z wyraźną sylwetką i wymyśl, jak porusza się po polach.',
+        grade46: 'W parze zaprojektujcie 2 różne klasy żetonów (do 32×32 mm) o kontrastowych zarysach, by nie pomylić ich w jednym kolorze, i przetestujcie balans zasad.',
+        steps: {
+          riddle: 'Jak gracze rozpoznają swój pionek na planszy, jeśli wszystkie pionki są szare lub białe?',
+          design: 'Zmień zewnętrzny obrys żetonu (okrągły, rombowy, zębaty) i dodaj symbol klasy na Warstwie 4.',
+          mono: 'Włącz „🪨 1 plastik” i porównaj swój żeton z żetonem partnera z odległości wyciągniętej ręki.',
+          improve: 'Wzmocnij kontrast między podstawą (Warstwy 1–2) a środkowym emblematem klasy (Warstwa 4).',
+          result: 'Narysujcie na kartce planszę z kratkami i rozegrajcie partię próbną!'
+        },
+        checklist: [
+          'Czy wszystkie części żetonu są połączone w 1 element?',
+          'Czy tę klasę gracza łatwo odróżnić od innych w 1 kolorze?',
+          'Czy żeton mieści się w polu planszy (do 32×32 mm)?'
+        ]
+      },
+      'studio-core:mission-09': {
+        riddle: '„W szkolnej pracowni pomieszały się pudełka z częściami i doniczki z roślinami. Stwórz trwałą plastikową tabliczkę z czytelnym piktogramem, która nie boi się wody!”',
+        grade23: 'Namaluj na tabliczce prosty piktogram (kiełek, kroplę, koło zębate lub błyskawicę) na Warstwach 3–4 na solidnej podstawie (Warstwy 1–2).',
+        grade46: 'Zaprojektuj małą tabliczkę-znacznik do 35×35 mm z ochronną ramką (Warstwa 2) i piktogramem (Warstwa 4), wybierz mocowanie (oczko lub płaska płytka) i wyjaśnij jej zastosowanie.',
+        steps: {
+          riddle: 'Jaką rzecz w klasie lub w domu trzeba oznaczyć zrozumiałym znakiem bez słów?',
+          design: 'Użyj szablonu „Mini-tabliczka”: zostaw ramkę Warstwy 2 i namaluj w środku wyraźny piktogram Warstwy 4.',
+          mono: 'Sprawdź w trybie „🪨 1 plastik”, czy piktogram jest zrozumiały na pierwszy rzut oka.',
+          improve: 'Jeśli tabliczka wisi na sznurku — wybierz „🔑 Mocne oczko”; jeśli klei się do pudełka — „🧱 Gładka płytka”.',
+          result: 'Pokaż gotową tabliczkę 3D i opowiedz, gdzie dokładnie będzie pracować!'
+        },
+        checklist: [
+          'Czy ramka, tło i piktogram są połączone w 1 element?',
+          'Czy piktogram jest zrozumiały w 1 kolorze bez podpisów?',
+          'Czy tabliczka mieści się w wymiarze do 35×35 mm?'
+        ]
+      },
+      'studio-core:mission-10': {
+        riddle: '„Dziesięć identycznych czarnych plecaków leży w szatni po lekcjach. Stwórz mały wypukły brelok z mocnym oczkiem, po którym znajdziesz swój plecak w 1 sekundę!”',
+        grade23: 'Wybierz ulubiony symbol lub emblemat, włącz „🔑 Mocne oczko do breloka” i sprawdź, czy górna krawędź mocno trzyma kółko.',
+        grade46: 'Zbuduj osobisty żeton (woksel 2.0 mm) z wypukłym znakiem supermocy lub inicjałem w środku, sprawdź wytrzymałość łącznika przy oczku (otwór 6 mm) i usuń kruche narożniki.',
+        steps: {
+          riddle: 'Dlaczego zbyt cienkie i długie wypustki w breloku mogą się złamać w kieszeni albo na plecaku?',
+          design: 'Stwórz zwarty zaokrąglony lub tarczowy kształt (Warstwy 1–2) i umieść swój znak na górze (Warstwy 3–4).',
+          mono: 'Włącz „🪨 1 plastik” i sprawdź, czy twój znak dobrze wyróżnia się ponad podstawą.',
+          improve: 'Upewnij się, że górny rząd rysunku jest wystarczająco szeroki do mocnego połączenia z oczkiem.',
+          result: 'Zapisz swój osobisty plik .json oraz .STL do kolejki druku!'
+        },
+        checklist: [
+          'Czy oczko breloka jest mocno połączone z główną figurą?',
+          'Czy twój znak jest rozpoznawalny w 1 kolorze (🪨 1 plastik)?',
+          'Czy brelok mieści się w zwartym wymiarze do 35×35 mm?'
+        ]
+      },
+      'studio-core:mission-11': {
+        riddle: '„Drukowanie całego budynku na drukarce 3D trwa 5 godzin, a wycięcie z kartonu 5 minut! Ale kartonowe ściany się przewracają. Zaprojektuj małą podstawkę 3D ze szczeliną, która utrzyma wysoką wieżę lub bohatera z kartonu!”',
+        grade23: 'Obejrzyj szablon „Szczelina na karton” lub przetestuj karton na „Kalibratorze szczelin”. Ustaw szerokość szczeliny (1.5–3.0 mm) i wzmocnij boki przyporami (Warstwy 2–3).',
+        grade46: 'Przetestuj karton na „Szkolnym kalibratorze szczelin”, wybierz dokładną szerokość szczeliny (1.5, 2.0, 2.5 lub 3.0 mm z auto-luzem +0.2 mm i fazką) i stwórz podstawkę do 32×32 mm.',
+        steps: {
+          riddle: 'Jak połączyć szybkie modelowanie z kartonu i dokładność druku 3D w jednym wspólnym megamieście?',
+          design: 'Wybierz szerokość szczeliny pod swój karton, sprawdź fazkę wejściową i wzmocnij boczne podpory Warstwami 2–3.',
+          mono: 'Włącz „🪨 1 plastik” i obróć kamerę z boku („🔄 Z boku 90°”), aby zobaczyć głębokość rowka na karton!',
+          improve: 'Zrób szerokie boczne stopnie (Warstwy 2 i 3), aby podstawka nie przewracała się pod ciężarem kartonowej dekoracji.',
+          result: 'Wytnij z kartonu sylwetkę budynku lub postaci i zaprezentuj makietę swojej budowli!'
+        },
+        checklist: [
+          'Czy dobrano dokładną szerokość szczeliny pod karton według kalibratora?',
+          'Czy obie ścianki uchwytu są połączone wspólną stopą i fazką?',
+          'Czy podstawka mieści się w wymiarze do 32×32 mm?'
+        ]
+      },
+      'studio-core:mission-12': {
+        riddle: '„Czy jeden lity nieruchomy kawałek plastiku może pokazywać jedną literę z przodu (0°), a po obrocie o 90° zupełnie inny tajny symbol? Sprawdź magię przecięcia dwóch rzutów!”',
+        grade23: 'Wpisz 1 lub 2 znaki (np. „OK” w Słowie 1 i „⚔👑” lub „★!” w Słowie 2) i naciskaj na zmianę przyciski „Widok 0°” oraz „Widok 90°”.',
+        grade46: 'Zaprojektuj zwarty dwuznakowy szyfr (1–2 znaki, woksel 2.2 mm, ~28–32 mm), włącz wewnętrzne podpory pod nawisami i sprawdź czytelność obu rzutów w trybie „🪨 1 plastik”.',
+        steps: {
+          riddle: 'Jak przecięcie dwóch figur pozwala ukryć dwie różne sylwetki w jednym obiekcie?',
+          design: 'Wpisz krótki kod 1–2 znaków w „Słowo 1” i „Słowo 2” (długie słowa drukują się zbyt długo!).',
+          mono: 'Włącz „🪨 1 plastik” i sprawdź widoki „👁️ Z przodu (0°)” oraz „🔄 Z boku (90°)”.',
+          improve: 'Włącz opcję „Wewnętrzne słupki pod wiszącymi wokselami liter” i zmniejsz woksel do 2.2 mm.',
+          result: 'Zadaj znajomym zagadkę: pokaż model pod kątem 45°, żeby odgadli oba ukryte symbole!'
+        },
+        checklist: [
+          'Czy litery są połączone wspólną podstawą i wewnętrznymi słupkami?',
+          'Czy oba symbole są wyraźne pod kątami 0° i 90° w 1 kolorze?',
+          'Czy krótka iluzja (1–2 znaki) mieści się w wymiarze do 32×32 mm?'
+        ]
+      },
+      'studio-adventure-pack:adv_space_rocket': {
+        riddle: 'Która rakieta zostawi czytelny znak dla drużyny na dalekiej planecie?',
+        grade23: 'Zmień kształt iluminatora i co najmniej trzy kratki kadłuba. Szablon początkowy musisz zmodyfikować samodzielnie.',
+        grade46: 'Przerób zarys i sprawdź, czy dziób, skrzydła i kadłub pozostały jednym reliefem. Uzasadnij jedną decyzję inżynierską.',
+        steps: {
+          riddle: 'Która rakieta zostawi czytelny znak dla drużyny na dalekiej planecie?',
+          design: 'Zmień kształt iluminatora i co najmniej trzy kratki kadłuba. Namaluj własną odpowiedź pędzlem.',
+          mono: 'Włącz jeden kolor i sprawdź, czy rakieta jest czytelna po sylwetce.',
+          improve: 'Przerób zarys i sprawdź, czy dziób, skrzydła i kadłub pozostały jednym reliefem.',
+          result: 'Pokaż, jak szeroki kadłub i krótkie skrzydła trzymają się razem w siatce.'
+        },
+        checklist: [
+          'Czy wszystkie aktywne kratki są połączone w jeden element?',
+          'Czy twoja własna zmiana jest czytelna w jednym kolorze?',
+          'Czy kształt mieści się w rozmiarze do 28,8 × 28,8 × 7,2 mm?'
+        ]
+      },
+      'studio-adventure-pack:adv_space_rover': {
+        riddle: 'Jak łazik księżycowy może utrzymać się na nierównej powierzchni Księżyca?',
+        grade23: 'Przesuń jeden czujnik i zmień położenie co najmniej trzech kratek kół. Szablon początkowy musisz zmodyfikować samodzielnie.',
+        grade46: 'Zmień rozstaw kół, zachowując połączenie z kadłubem. Uzasadnij jedną decyzję inżynierską.',
+        steps: {
+          riddle: 'Jak łazik księżycowy może utrzymać się na nierównej powierzchni Księżyca?',
+          design: 'Przesuń jeden czujnik i zmień położenie co najmniej trzech kratek kół. Namaluj własną odpowiedź pędzlem.',
+          mono: 'W monochromie sprawdź, czy koła nie zlały się z kadłubem w jedną plamę.',
+          improve: 'Zmień rozstaw kół, zachowując połączenie z kadłubem.',
+          result: 'Porównaj szerokość podparcia i położenie czujnika w wersji początkowej oraz własnej.'
+        },
+        checklist: [
+          'Czy wszystkie aktywne kratki są połączone w jeden element?',
+          'Czy twoja własna zmiana jest czytelna w jednym kolorze?',
+          'Czy kształt mieści się w rozmiarze do 28,8 × 28,8 × 7,2 mm?'
+        ]
+      },
+      'studio-adventure-pack:adv_space_satellite': {
+        riddle: 'Które części satelity zbierają energię, a które przesyłają sygnał?',
+        grade23: 'Zmień wzór obu skrzydeł słonecznych i oznacz środkowy odbiornik. Szablon początkowy musisz zmodyfikować samodzielnie.',
+        grade46: 'Nadaj skrzydłom symetrię albo celowo ją złam, a potem wyjaśnij swój wybór. Uzasadnij jedną decyzję inżynierską.',
+        steps: {
+          riddle: 'Które części satelity zbierają energię, a które przesyłają sygnał?',
+          design: 'Zmień wzór obu skrzydeł słonecznych i oznacz środkowy odbiornik. Namaluj własną odpowiedź pędzlem.',
+          mono: 'Sprawdź jednym kolorem, czy kadłub i oba skrzydła pozostają połączone.',
+          improve: 'Nadaj skrzydłom symetrię albo celowo ją złam, a potem wyjaśnij swój wybór.',
+          result: 'Wskaż na modelu panele, kadłub i odbiornik; pokaż, jak się stykają.'
+        },
+        checklist: [
+          'Czy wszystkie aktywne kratki są połączone w jeden element?',
+          'Czy twoja własna zmiana jest czytelna w jednym kolorze?',
+          'Czy kształt mieści się w rozmiarze do 28,8 × 28,8 × 7,2 mm?'
+        ]
+      },
+      'studio-adventure-pack:adv_space_comet': {
+        riddle: 'Co pomoże odróżnić jądro komety od jej długiego ogona?',
+        grade23: 'Przebuduj co najmniej trzy kratki ogona i dodaj własny błysk jądra. Szablon początkowy musisz zmodyfikować samodzielnie.',
+        grade46: 'Stwórz dwie smugi ogona różnej długości, nie odrywając ich od jądra. Uzasadnij jedną decyzję inżynierską.',
+        steps: {
+          riddle: 'Co pomoże odróżnić jądro komety od jej długiego ogona?',
+          design: 'Przebuduj co najmniej trzy kratki ogona i dodaj własny błysk jądra. Namaluj własną odpowiedź pędzlem.',
+          mono: 'Spójrz na sylwetkę w jednym kolorze i znajdź kierunek ogona.',
+          improve: 'Stwórz dwie smugi ogona różnej długości, nie odrywając ich od jądra.',
+          result: 'Opowiedz, która smuga lub faktura oddaje ruch, a która podkreśla jądro.'
+        },
+        checklist: [
+          'Czy wszystkie aktywne kratki są połączone w jeden element?',
+          'Czy twoja własna zmiana jest czytelna w jednym kolorze?',
+          'Czy kształt mieści się w rozmiarze do 28,8 × 28,8 × 7,2 mm?'
+        ]
+      },
+      'studio-adventure-pack:adv_nature_leaf': {
+        riddle: 'Jak żyłki liścia rozchodzą się od środka ku krawędzi?',
+        grade23: 'Zmień główną żyłkę i namaluj co najmniej dwie boczne gałązki. Szablon początkowy musisz zmodyfikować samodzielnie.',
+        grade46: 'Poprowadź żyłki tak, aby każda dotykała głównej i nie oddzielała brzegu. Uzasadnij jedną decyzję inżynierską.',
+        steps: {
+          riddle: 'Jak żyłki liścia rozchodzą się od środka ku krawędzi?',
+          design: 'Zmień główną żyłkę i namaluj co najmniej dwie boczne gałązki. Namaluj własną odpowiedź pędzlem.',
+          mono: 'Sprawdź, czy gałązki widać zarówno w jednym kolorze, jak i dzięki różnicy wysokości.',
+          improve: 'Poprowadź żyłki tak, aby każda dotykała głównej i nie oddzielała brzegu.',
+          result: 'Pokaż główną żyłkę i dwa miejsca, w których podtrzymuje wzór.'
+        },
+        checklist: [
+          'Czy wszystkie aktywne kratki są połączone w jeden element?',
+          'Czy twoja własna zmiana jest czytelna w jednym kolorze?',
+          'Czy kształt mieści się w rozmiarze do 28,8 × 28,8 × 7,2 mm?'
+        ]
+      },
+      'studio-adventure-pack:adv_nature_bee': {
+        riddle: 'Jakie oznaczenia pomogą rozpoznać zapylacza na kwiatowej trasie?',
+        grade23: 'Zmień układ pasków i wysokość/kolor skrzydeł w co najmniej trzech kratkach. Szablon początkowy musisz zmodyfikować samodzielnie.',
+        grade46: 'Spraw, by skrzydła były wyraziste, a tułów i czułki połączone z głównym kształtem. Uzasadnij jedną decyzję inżynierską.',
+        steps: {
+          riddle: 'Jakie oznaczenia pomogą rozpoznać zapylacza na kwiatowej trasie?',
+          design: 'Zmień układ pasków i wysokość/kolor skrzydeł w co najmniej trzech kratkach. Namaluj własną odpowiedź pędzlem.',
+          mono: 'Sprawdź, czy skrzydła nie stały się osobnymi wyspami i czy sylwetka jest rozpoznawalna.',
+          improve: 'Spraw, by skrzydła były wyraziste, a tułów i czułki połączone z głównym kształtem.',
+          result: 'Nazwij cechy zapylacza, które oddałeś kształtem lub reliefem.'
+        },
+        checklist: [
+          'Czy wszystkie aktywne kratki są połączone w jeden element?',
+          'Czy twoja własna zmiana jest czytelna w jednym kolorze?',
+          'Czy kształt mieści się w rozmiarze do 28,8 × 28,8 × 7,2 mm?'
+        ]
+      },
+      'studio-adventure-pack:adv_nature_mountain': {
+        riddle: 'Jak oznaczyć ośnieżony szczyt i bezpieczną ścieżkę na planszowej mapie?',
+        grade23: 'Przesuń czapę śnieżną i oznacz co najmniej trzy kratki ścieżki. Szablon początkowy musisz zmodyfikować samodzielnie.',
+        grade46: 'Zmień profil zbocza, ale zachowaj szeroką podstawę i jedną mapę-relief. Uzasadnij jedną decyzję inżynierską.',
+        steps: {
+          riddle: 'Jak oznaczyć ośnieżony szczyt i bezpieczną ścieżkę na planszowej mapie?',
+          design: 'Przesuń czapę śnieżną i oznacz co najmniej trzy kratki ścieżki. Namaluj własną odpowiedź pędzlem.',
+          mono: 'Poprowadź w myślach trasę od podnóża na szczyt i wskaż ją na sylwetce.',
+          improve: 'Zmień profil zbocza, ale zachowaj szeroką podstawę i jedną mapę-relief.',
+          result: 'Pokaż, jak wysokość i kształt zbocza odróżniają szczyt od doliny.'
+        },
+        checklist: [
+          'Czy wszystkie aktywne kratki są połączone w jeden element?',
+          'Czy twoja własna zmiana jest czytelna w jednym kolorze?',
+          'Czy kształt mieści się w rozmiarze do 28,8 × 28,8 × 7,2 mm?'
+        ]
+      },
+      'studio-adventure-pack:adv_nature_mushroom': {
+        riddle: 'Jaka cecha pomoże graczom znaleźć grzyb na mapie lasu?',
+        grade23: 'Przerób plamki na kapeluszu i zmień co najmniej trzy kratki. Szablon początkowy musisz zmodyfikować samodzielnie.',
+        grade46: 'Stwórz własny wzór kapelusza, zachowując jego połączenie z trzonkiem. Uzasadnij jedną decyzję inżynierską.',
+        steps: {
+          riddle: 'Jaka cecha pomoże graczom znaleźć grzyb na mapie lasu?',
+          design: 'Przerób plamki na kapeluszu i zmień co najmniej trzy kratki. Namaluj własną odpowiedź pędzlem.',
+          mono: 'Poproś sąsiada, aby znalazł kapelusz, trzonek i podstawę, patrząc na model z boku.',
+          improve: 'Stwórz własny wzór kapelusza, zachowując jego połączenie z trzonkiem.',
+          result: 'Wyjaśnij, jak wzór pomaga wypatrzyć grzyb na planszy.'
+        },
+        checklist: [
+          'Czy wszystkie aktywne kratki są połączone w jeden element?',
+          'Czy twoja własna zmiana jest czytelna w jednym kolorze?',
+          'Czy kształt mieści się w rozmiarze do 28,8 × 28,8 × 7,2 mm?'
+        ]
+      },
+      'studio-adventure-pack:adv_city_house': {
+        riddle: 'Jaki znak na domu łatwo zauważyć i odczytać na pierwszy rzut oka?',
+        grade23: 'Zmień okna, drzwi i co najmniej jedną część dachu. Szablon początkowy musisz zmodyfikować samodzielnie.',
+        grade46: 'Przebuduj fasadę tak, by okna nie przerwały litej podstawy. Uzasadnij jedną decyzję inżynierską.',
+        steps: {
+          riddle: 'Jaki znak na domu łatwo zauważyć i odczytać na pierwszy rzut oka?',
+          design: 'Zmień okna, drzwi i co najmniej jedną część dachu. Namaluj własną odpowiedź pędzlem.',
+          mono: 'Sprawdź jednym kolorem, czy dach, drzwi i ściany nadal są rozpoznawalne.',
+          improve: 'Przebuduj fasadę tak, by okna nie przerwały litej podstawy.',
+          result: 'Pokaż przydatną wskazówkę na fasadzie i wyjaśnij jej przeznaczenie.'
+        },
+        checklist: [
+          'Czy wszystkie aktywne kratki są połączone w jeden element?',
+          'Czy twoja własna zmiana jest czytelna w jednym kolorze?',
+          'Czy kształt mieści się w rozmiarze do 28,8 × 28,8 × 7,2 mm?'
+        ]
+      },
+      'studio-adventure-pack:adv_city_bridge': {
+        riddle: 'Gdzie potrzebne są podpory, aby pomost mostu miał drogę do brzegu?',
+        grade23: 'Zmień łuk i co najmniej jedną podporę mostu. Szablon początkowy musisz zmodyfikować samodzielnie.',
+        grade46: 'Przebuduj przęsło, zachowując połączenie pomostu z podporami. Uzasadnij jedną decyzję inżynierską.',
+        steps: {
+          riddle: 'Gdzie potrzebne są podpory, aby pomost mostu miał drogę do brzegu?',
+          design: 'Zmień łuk i co najmniej jedną podporę mostu. Namaluj własną odpowiedź pędzlem.',
+          mono: 'Prześledź palcem drogę od środka pomostu do obu brzegów.',
+          improve: 'Przebuduj przęsło, zachowując połączenie pomostu z podporami.',
+          result: 'Wyjaśnij, jak podpory przenoszą obciążenie z pomostu na ziemię.'
+        },
+        checklist: [
+          'Czy wszystkie aktywne kratki są połączone w jeden element?',
+          'Czy twoja własna zmiana jest czytelna w jednym kolorze?',
+          'Czy kształt mieści się w rozmiarze do 28,8 × 28,8 × 7,2 mm?'
+        ]
+      },
+      'studio-adventure-pack:adv_city_turbine': {
+        riddle: 'Jak trzy łopaty mogą dotykać piasty i pozostawać jednym modelem?',
+        grade23: 'Przesuń jedną łopatę i zmień co najmniej trzy kratki wokół piasty. Szablon początkowy musisz zmodyfikować samodzielnie.',
+        grade46: 'Zmień kierunek łopat, sprawdzając każde połączenie z piastą. Uzasadnij jedną decyzję inżynierską.',
+        steps: {
+          riddle: 'Jak trzy łopaty mogą dotykać piasty i pozostawać jednym modelem?',
+          design: 'Przesuń jedną łopatę i zmień co najmniej trzy kratki wokół piasty. Namaluj własną odpowiedź pędzlem.',
+          mono: 'W monochromie prześledź wszystkie trzy łopaty od czubka do środka.',
+          improve: 'Zmień kierunek łopat, sprawdzając każde połączenie z piastą.',
+          result: 'Wskaż piastę, łopaty oraz podporę i nazwij ich role.'
+        },
+        checklist: [
+          'Czy wszystkie aktywne kratki są połączone w jeden element?',
+          'Czy twoja własna zmiana jest czytelna w jednym kolorze?',
+          'Czy kształt mieści się w rozmiarze do 28,8 × 28,8 × 7,2 mm?'
+        ]
+      },
+      'studio-adventure-pack:adv_city_sundial': {
+        riddle: 'Gdzie padnie cień, jeśli światło słoneczne przyjdzie z drugiej strony?',
+        grade23: 'Zmień kierunek cienia i co najmniej trzy kratki skali. Szablon początkowy musisz zmodyfikować samodzielnie.',
+        grade46: 'Przemaluj skalę wokół gnomonu i pokaż inny kierunek światła. Uzasadnij jedną decyzję inżynierską.',
+        steps: {
+          riddle: 'Gdzie padnie cień, jeśli światło słoneczne przyjdzie z drugiej strony?',
+          design: 'Zmień kierunek cienia i co najmniej trzy kratki skali. Namaluj własną odpowiedź pędzlem.',
+          mono: 'Obróć model i sprawdź, czy cień różni się wysokością od skali.',
+          improve: 'Przemaluj skalę wokół gnomonu i pokaż inny kierunek światła.',
+          result: 'Pokaż gnomon i cień oraz wyjaśnij, jak latarka zmieniłaby ich kierunek.'
+        },
+        checklist: [
+          'Czy wszystkie aktywne kratki są połączone w jeden element?',
+          'Czy twoja własna zmiana jest czytelna w jednym kolorze?',
+          'Czy kształt mieści się w rozmiarze do 28,8 × 28,8 × 7,2 mm?'
+        ]
+      },
+      'studio-fun-engineering:ballista-bow': {
+        riddle: 'Czy zmieni się miejsce lądowania ekranowego pocisku, jeśli prowadnica będzie krótsza albo dłuższa?',
+        grade23: 'Wybierz długość prowadnicy, naciśnij „Uruchom” i zobacz, czy kulka trafi w tarczę pierścieniową.',
+        grade46: 'Przewidź wynik dla dwóch długości prowadnicy. Porównaj lądowania na ekranie i wyjaśnij, dlaczego to pokaz, a nie pomiar prawdziwego zasięgu.',
+        steps: {
+          riddle: 'Znajdź łuk w kształcie V, cięciwę, prowadnicę i ruchomy wózek.',
+          design: 'Zmień długość prowadnicy i najpierw powiedz, gdzie według ciebie zatrzyma się kulka na ekranie.',
+          mono: 'Włącz tryb jednego plastiku. Czy łuk, cięciwa i środkowy kanał pozostają wyraźne?',
+          improve: 'Porównaj krótką i długą prowadnicę. Sprawdź, jak zmienia się lądowanie na ekranie względem pierścieni.',
+          result: 'Pokaż dwie wersje zespołowi i wyjaśnij, dlaczego animacja nie dowodzi siły, zasięgu ani wytrzymałości wydrukowanej balisty.'
+        },
+        checklist: [
+          'Czy podstawa, łuk i prowadnica są połączone widocznymi podporami lub litymi częściami?',
+          'Czy sylwetka jest rozpoznawalna w trybie jednego plastiku?',
+          'Czy wymiary odpowiadają ok. 91 × 47 × 20 mm razem z podstawą i ruchomymi częściami?'
+        ]
+      },
+      'studio-fun-engineering:frog-launcher': {
+        riddle: 'Jak przesunie się kulka na ekranie, jeśli wydłużysz język-dźwignię?',
+        grade23: 'Znajdź oczy i język żaby. Wystrzel kulkę i prześledź jej drogę do tarczy pierścieniowej.',
+        grade46: 'Przewidź i porównaj wyniki na ekranie dla krótkiej i długiej dźwigni. Wyjaśnij, dlaczego to nie jest pomiar prawdziwego skoku.',
+        steps: {
+          riddle: 'Przyjrzyj się niskiemu ciału, oczom, tylnym łapom i ruchomemu językowi.',
+          design: 'Zmień długość dźwigni i nazwij przewidywane miejsce lądowania przed startem.',
+          mono: 'Przełącz na jeden plastik. Czy sylwetka żaby jest czytelna bez kolorowych detali?',
+          improve: 'Porównaj dwie wartości długości i sprawdź, czy zmienia się lądowanie na ekranie.',
+          result: 'Wyjaśnij, dlaczego animacja żabiego wyrzutu nie dowodzi siły, zasięgu ani wytrzymałości wydrukowanego modelu.'
+        },
+        checklist: [
+          'Czy podstawa, ciało, podpora i dźwignia są połączone widocznymi podporami lub litymi częściami?',
+          'Czy sylwetka jest rozpoznawalna w trybie jednego plastiku?',
+          'Czy wymiary odpowiadają ok. 92 × 38 × 28 mm razem z podstawą i ruchomymi częściami?'
+        ]
+      },
+      'studio-fun-engineering:trebuchet': {
+        riddle: 'Która część dźwigni jest dłuższa — ta z łyżką czy ta z przeciwwagą?',
+        grade23: 'Znajdź ramę, długie ramię, łyżkę i przeciwwagę. Prześledź lot kulki na ekranie.',
+        grade46: 'Przewidź wynik dla dwóch długości dźwigni. Wyjaśnij, dlaczego animacja nie mierzy energii prawdziwego trebusza.',
+        steps: {
+          riddle: 'Porównaj długie ramię miotające z krótkim ramieniem przeciwwagi.',
+          design: 'Zmień długość dźwigni i przed startem opisz, jak spodziewasz się zobaczyć ruch łyżki.',
+          mono: 'Włącz jeden plastik. Czy można rozróżnić trójkątną ramę, oś i przeciwwagę?',
+          improve: 'Uruchom model na ekranie dwa razy z różną długością dźwigni i porównaj lądowania.',
+          result: 'Wyciągnij wniosek tylko o modelu na ekranie: nie potwierdza on prawdziwego zasięgu, siły ani wytrzymałości.'
+        },
+        checklist: [
+          'Czy podstawa, trójkątna rama, oś i dźwignia są połączone widocznymi podporami lub litymi częściami?',
+          'Czy sylwetka jest rozpoznawalna w trybie jednego plastiku?',
+          'Czy wymiary odpowiadają ok. 102 × 32 × 52 mm razem z podstawą i ruchomymi częściami?'
+        ]
+      },
+      'studio-fun-engineering:truss-bridge': {
+        riddle: 'Które belki tworzą trójkąty wzdłuż boków mostu?',
+        grade23: 'Znajdź jezdnię i boczne trójkąty. Naciśnij „Uruchom próbnik” i obserwuj jego trasę.',
+        grade46: 'Zmień długość przęsła, porównaj kratownice i trasę na ekranie. Próbnik nie mierzy nośności mostu.',
+        steps: {
+          riddle: 'Odszukaj jezdnię, słupki i przekątne połączone w trójkąty.',
+          design: 'Zmień długość przęsła i przewidź, jak zmieni się długość trasy próbnika.',
+          mono: 'Przełącz na jeden plastik. Czy obie kratownice i podpory pozostają widoczne?',
+          improve: 'Uruchom próbnik i sprawdź, czy przejeżdża wzdłuż jezdni do drugiego brzegu.',
+          result: 'Wyjaśnij, dlaczego trasa na ekranie nie jest testem obciążenia ani wytrzymałości wydrukowanego mostu.'
+        },
+        checklist: [
+          'Czy jezdnia, słupki i przekątne kratownicy są połączone widocznymi podporami lub litymi częściami?',
+          'Czy sylwetka jest rozpoznawalna w trybie jednego plastiku?',
+          'Czy wymiary odpowiadają ok. 74 × 24 × 33 mm razem z podstawą i ruchomymi częściami?'
+        ]
+      },
+      'studio-fun-engineering:arch-bridge': {
+        riddle: 'Jak wieszaki łączą łuk z równą jezdnią?',
+        grade23: 'Znajdź oba łuki, wieszaki i jezdnię. Śledź próbnik na ekranie.',
+        grade46: 'Porównaj kształt łukowy z mostem kratownicowym. Zmień przęsło i sprawdź trasę, pamiętając, że nie mierzy wytrzymałości.',
+        steps: {
+          riddle: 'Przyjrzyj się łukowi pod jezdnią i krótkim pionowym wieszakom.',
+          design: 'Zmień długość przęsła i przewidź, jak wydłuży się trasa próbnika.',
+          mono: 'W trybie jednego plastiku sprawdź, czy oba łuki, wieszaki i jezdnia są czytelne.',
+          improve: 'Puść próbnik wzdłuż jezdni. Porównaj kształt tego mostu z trójkątną kratownicą.',
+          result: 'Wyjaśnij, że ta animacja pokazuje tylko trasę, a nie nośność czy wytrzymałość konstrukcji.'
+        },
+        checklist: [
+          'Czy jezdnia, podpory, łuki i wieszaki są połączone widocznymi podporami lub litymi częściami?',
+          'Czy sylwetka jest rozpoznawalna w trybie jednego plastiku?',
+          'Czy wymiary odpowiadają ok. 74 × 25 × 33 mm razem z podstawą i ruchomymi częściami?'
+        ]
+      },
+      'studio-fun-engineering:balance-dragon': {
+        riddle: 'Jak ciężar na końcach i długość skrzydeł zmienią reakcję smoka na próbne popchnięcie?',
+        grade23: 'Znajdź punkt podparcia i końce skrzydeł. Uruchom test na ekranie i zobacz, w którą stronę przechyla się smok.',
+        grade46: 'Przewidź reakcję dla dwóch zestawów wagi i rozpiętości. Porównaj przechył na ekranie, nie traktując go jak pomiaru prawdziwej stateczności.',
+        steps: {
+          riddle: 'Znajdź nos-punkt podparcia, tułów i dwa dociążone końce skrzydeł.',
+          design: 'Zmień wagę lub rozpiętość i przed startem przewidź wielkość przechyłu na ekranie.',
+          mono: 'Przełącz na jeden plastik. Czy głowa, tułów, skrzydła i punkt podparcia są czytelne?',
+          improve: 'Uruchom próbne popchnięcie dla dwóch zestawów parametrów i porównaj, jak szybko i pod jakim kątem osiada model.',
+          result: 'Wyjaśnij, że reakcja to animacja edukacyjna, a nie dowód stateczności, siły czy wytrzymałości wydrukowanego elementu.'
+        },
+        checklist: [
+          'Czy tułów, skrzydła i środkowy punkt podparcia są połączone widocznymi podporami lub litymi częściami?',
+          'Czy sylwetka jest rozpoznawalna w trybie jednego plastiku?',
+          'Czy wymiary odpowiadają ok. 84 × 88 × 27 mm razem z podstawą i ruchomymi częściami?'
+        ]
+      },
+      'studio-fun-engineering:balance-owl': {
+        riddle: 'Czy zmieni się reakcja sowy na ekranie, jeśli dodasz ciężaru na końcach dłuższych skrzydeł?',
+        grade23: 'Znajdź uszy, skrzydła i środkowy występ. Uruchom test na ekranie i obserwuj sowę.',
+        grade46: 'Porównaj reakcję sowy dla dwóch zestawów wagi i rozpiętości. To modelowy przechył, a nie pomiar prawdziwej równowagi.',
+        steps: {
+          riddle: 'Odszukaj piórka-uszy, szeroką głowę, skrzydła i łapy.',
+          design: 'Zmień wagę na końcach lub rozpiętość i przewidź reakcję przed startem.',
+          mono: 'Przełącz na jeden plastik. Czy sowę można rozpoznać po szerokich skrzydłach i uszach?',
+          improve: 'Porównaj dwa uruchomienia z różną wagą lub rozpiętością i nazwij, jak zmienił się końcowy przechył.',
+          result: 'Wyjaśnij, dlaczego próbne popchnięcie nie dowodzi prawdziwej stateczności ani wytrzymałości wydrukowanej sowy.'
+        },
+        checklist: [
+          'Czy ciało, skrzydła i środkowy punkt podparcia są połączone widocznymi podporami lub litymi częściami?',
+          'Czy sylwetka jest rozpoznawalna w trybie jednego plastiku?',
+          'Czy wymiary odpowiadają ok. 84 × 88 × 27 mm razem z podstawą i ruchomymi częściami?'
+        ]
+      },
+      'studio-fun-engineering:balance-turtle': {
+        riddle: 'Jak rozstawione końce płetw i dodatkowy ciężar zmienią modelową reakcję żółwia?',
+        grade23: 'Znajdź skorupę, płetwy i punkt podparcia. Uruchom test na ekranie i obserwuj przechył.',
+        grade46: 'Przewidź i porównaj reakcję dla dwóch zestawów wagi i rozpiętości. To nie jest pomiar prawdziwej stateczności.',
+        steps: {
+          riddle: 'Przyjrzyj się niskiej skorupie, czterem płetwom i środkowemu punktowi podparcia.',
+          design: 'Zmień wagę na końcach lub rozpiętość i przewidź przechył przed startem.',
+          mono: 'Włącz jeden plastik. Czy skorupa, płetwy i występ są czytelne bez koloru?',
+          improve: 'Uruchom dwa zestawy parametrów i porównaj, jak zmienia się przechył modelu po popchnięciu.',
+          result: 'Wyciągnij wniosek o animacji na ekranie, nie przypisując jej dowodu wytrzymałości czy stateczności wydrukowanego żółwia.'
+        },
+        checklist: [
+          'Czy skorupa, płetwy i środkowy punkt podparcia są połączone widocznymi podporami lub litymi częściami?',
+          'Czy sylwetka jest rozpoznawalna w trybie jednego plastiku?',
+          'Czy wymiary odpowiadają ok. 84 × 88 × 27 mm razem z podstawą i ruchomymi częściami?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_compass_treasure_map': {
+        riddle: 'Drużyna znalazła starą mapę z kompasem, rozwidleniem i skarbem. Którą ścieżką poprowadzisz wędrowca?',
+        grade23: 'Pędzlem zmień co najmniej trzy kratki trasy. Zostaw kompas u góry, a ścieżkę połączoną ze skarbem X.',
+        grade46: 'Stwórz główną ścieżkę i krótką fałszywą odnogę. Porównaj ich długości i udowodnij, że wszystkie części reliefu stykają się z sąsiednimi kratkami.',
+        steps: {
+          riddle: 'Gdzie wędrowiec może skręcić w złą stronę? Znajdź kompas, rozwidlenie i skarb na mapie.',
+          design: 'Namaluj trasę od kompasu do X; dodaj jedną odnogę, która zawraca lub prowadzi w ślepy zaułek.',
+          mono: 'Włącz „🪨 1 plastik”: czy można odróżnić kompas, trasę i X po samym reliefie?',
+          improve: 'Usuń odosobnione kratki i zrób zakręty ścieżki wystarczająco szerokie, by dało się je czytać z góry.',
+          result: 'Przekaż mapę partnerowi: niech prześledzi właściwą drogę i wyjaśni, po czym znalazł skarb.'
+        },
+        checklist: [
+          'Czy kompas i skarb X są rozpoznawalne w jednym kolorze?',
+          'Czy główna ścieżka prowadzi od kompasu do skarbu?',
+          'Czy ścieżka, rozwidlenie i wszystkie detale reliefu są połączone?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_fossil_fern': {
+        riddle: 'Jaki wzór podpowie, że ta skamielina była kiedyś rośliną?',
+        grade23: 'Dodaj lub usuń trzy listki, aby paproć przypominała własne znalezisko.',
+        grade46: 'Zmień rytm parzystych listków i porównaj, jak wpływa na kierunek wzrostu paproci.',
+        steps: {
+          riddle: 'Znajdź główną żyłkę i odgałęzienia na odcisku.',
+          design: 'Namaluj własne listki po obu stronach żyłki.',
+          mono: 'Sprawdź, czy wachlarz i żyłka są widoczne w jednym kolorze.',
+          improve: 'Połącz listki z żyłką i usuń zbędne występy.',
+          result: 'Pokaż partnerowi, gdzie rosła paproć i jaka cecha pomogła ją rozpoznać.'
+        },
+        checklist: [
+          'Czy wszystkie widoczne części modelu są połączone z litą podstawą?',
+          'Czy „🌿 Odcisk dawnej paproci” jest rozpoznawalny w jednym kolorze?',
+          'Czy model mieści się w granicach do 28,8 × 28,8 × 7,2 mm ze wszystkimi detalami i mocowaniem?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_dinosaur_track': {
+        riddle: 'Jaki dinozaur zostawił ten ślad: szybki czy ciężki?',
+        grade23: 'Wydłuż jeden palec i zmień trzy kratki śladu.',
+        grade46: 'Zrób dwie wersje łapy i porównaj, jak proporcje palców zmieniają wrażenie ruchu.',
+        steps: {
+          riddle: 'Znajdź trzy palce i poduszkę łapy.',
+          design: 'Przebuduj odcisk pod szybki lub ciężki krok.',
+          mono: 'Sprawdź, czy da się policzyć palce w jednym kolorze.',
+          improve: 'Połącz każdy palec z poduszką.',
+          result: 'Porównaj dwa ślady i wyjaśnij, który wygląda na szerszy krok.'
+        },
+        checklist: [
+          'Czy wszystkie widoczne części modelu są połączone z litą podstawą?',
+          'Czy „🦖 Trójpalczasty ślad dinozaura” jest rozpoznawalny w jednym kolorze?',
+          'Czy model mieści się w granicach do 28,8 × 28,8 × 7,2 mm ze wszystkimi detalami i mocowaniem?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_ammonite_spiral': {
+        riddle: 'Jak prześledzić drogę muszli od najstarszej komory do zewnętrznego żebra?',
+        grade23: 'Dodaj trzy kratki do zwoju i pokaż, w którą stronę rośnie.',
+        grade46: 'Przebuduj spiralę i porównaj liczbę skrętów oraz szerokość jej komór.',
+        steps: {
+          riddle: 'Znajdź środek i brzeg muszli.',
+          design: 'Przedłuż drogę komorami od wewnątrz na zewnątrz.',
+          mono: 'Upewnij się, że spiralę widać bez koloru.',
+          improve: 'Zostaw czytelne przerwy między zwojami i nie przerywaj żebra.',
+          result: 'Prześledź palcem drogę od środka i wyjaśnij, gdzie muszla się rozszerza.'
+        },
+        checklist: [
+          'Czy wszystkie widoczne części modelu są połączone z litą podstawą?',
+          'Czy „🐚 Spirala amonita” jest rozpoznawalna w jednym kolorze?',
+          'Czy model mieści się w granicach do 28,8 × 28,8 × 7,2 mm ze wszystkimi detalami i mocowaniem?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_crystal_cave': {
+        riddle: 'Który zakręt zaprowadzi poszukiwacza do kryształów, a który zmusi go do zawrócenia?',
+        grade23: 'Przesuń jeden kryształ i zmień trzy kratki trasy.',
+        grade46: 'Stwórz główny korytarz i krótką fałszywą odnogę, a potem porównaj długości dróg.',
+        steps: {
+          riddle: 'Znajdź wejście, zakręt i kryształy.',
+          design: 'Namaluj trasę od wejścia do najwyższego szczytu kryształu.',
+          mono: 'Sprawdź, czy przejście i kryształy różnią się wysokością.',
+          improve: 'Usuń odosobnione kratki i poszerz zakręt ścieżki.',
+          result: 'Przekaż jaskinię partnerowi, aby znalazł główny kryształ według twoich wskazówek.'
+        },
+        checklist: [
+          'Czy wszystkie widoczne części modelu są połączone z litą podstawą?',
+          'Czy „💎 Tajna kryształowa jaskinia” jest rozpoznawalna w jednym kolorze?',
+          'Czy model mieści się w granicach do 28,8 × 28,8 × 7,2 mm ze wszystkimi detalami i mocowaniem?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_cardboard_house': {
+        riddle: 'Jakie detale pomogą rozpoznać domek nawet bez dachu w innym kolorze?',
+        grade23: 'Zmień drzwi i jedno okno, dodając domkowi własną wskazówkę.',
+        grade46: 'Przebuduj fasadę tak, aby otwory nie podzieliły ściany na osobne części.',
+        steps: {
+          riddle: 'Znajdź dach, okna i drzwi.',
+          design: 'Zmień fasadę i dodaj jedną wyraźną cechę mieszkańca.',
+          mono: 'Sprawdź, czy fasada jest czytelna w jednym kolorze.',
+          improve: 'Połącz dach i ściany, zostawiając okna wyraźne.',
+          result: 'Pokaż, jak przyjaciel może rozpoznać twój dom po sylwetce.'
+        },
+        checklist: [
+          'Czy wszystkie widoczne części modelu są połączone z litą podstawą?',
+          'Czy „🏠 Dom z tajnymi oknami” jest rozpoznawalny w jednym kolorze?',
+          'Czy model mieści się w granicach do 28,8 × 28,8 × 7,2 mm ze wszystkimi detalami i mocowaniem?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_river_bridge': {
+        riddle: 'Gdzie postawić podpory, aby pomost połączył brzegi i zostawił wyraźne przęsło?',
+        grade23: 'Przesuń jedną podporę i zmień kształt pomostu.',
+        grade46: 'Stwórz dwa przęsła o różnym rozstawie podpór i porównaj ich sylwetki.',
+        steps: {
+          riddle: 'Znajdź pomost, przęsło i dwie podpory.',
+          design: 'Przebuduj jedno przęsło i pokaż drogę od brzegu do brzegu.',
+          mono: 'Sprawdź, czy podpory są widoczne w jednym kolorze.',
+          improve: 'Połącz pomost z obiema podporami.',
+          result: 'Porównaj wersje mostu i wyjaśnij, jak zmieniło się miejsce podpór.'
+        },
+        checklist: [
+          'Czy wszystkie widoczne części modelu są połączone z litą podstawą?',
+          'Czy „🌉 Most nad rzeką” jest rozpoznawalny w jednym kolorze?',
+          'Czy model mieści się w granicach do 28,8 × 28,8 × 7,2 mm ze wszystkimi detalami i mocowaniem?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_lighthouse_island': {
+        riddle: 'Z której strony powinna świecić latarnia, aby przeprowadzić statek między skałami?',
+        grade23: 'Przenieś promień na drugą stronę i zmień brzeg wyspy.',
+        grade46: 'Zrób dwa kierunki sygnału i wyjaśnij, który obrót wieży je wskazuje.',
+        steps: {
+          riddle: 'Znajdź wieżę, promień i brzeg wyspy.',
+          design: 'Przebuduj promień tak, aby wskazywał nowe przejście.',
+          mono: 'Sprawdź, czy promień jest czytelny dzięki reliefowi.',
+          improve: 'Połącz wieżę z wyspą i nie zasłoń okienka.',
+          result: 'Pokaż nowy sygnał partnerowi i wyjaśnij, dokąd prowadzi statek.'
+        },
+        checklist: [
+          'Czy wszystkie widoczne części modelu są połączone z litą podstawą?',
+          'Czy „🗼 Latarnia na skalistej wyspie” jest rozpoznawalna w jednym kolorze?',
+          'Czy model mieści się w granicach do 28,8 × 28,8 × 7,2 mm ze wszystkimi detalami i mocowaniem?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_owl_mask': {
+        riddle: 'Jaka zmiana oczu sprawi, że sowa będzie wyglądać na uważną, a jaka — na zdziwioną?',
+        grade23: 'Przesuń jedno oko i zmień dziób, aby narysować nowy nastrój.',
+        grade46: 'Zrób dwa wyrazy sowy i porównaj, które cechy reliefu oddają emocję.',
+        steps: {
+          riddle: 'Znajdź oczy, uszka i dziób maski.',
+          design: 'Przebuduj oczy lub dziób, aby zmienić nastrój.',
+          mono: 'Sprawdź, czy różnica między wyrazami jest widoczna w jednym kolorze.',
+          improve: 'Połącz dziób z maską i zostaw przerwę między oczami.',
+          result: 'Poproś partnera o odgadnięcie nastroju bez podawania nazwy modelu.'
+        },
+        checklist: [
+          'Czy wszystkie widoczne części modelu są połączone z litą podstawą?',
+          'Czy „🦉 Maska sowy obserwatorki” jest rozpoznawalna w jednym kolorze?',
+          'Czy model mieści się w granicach do 28,8 × 28,8 × 7,2 mm ze wszystkimi detalami i mocowaniem?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_fox_mask': {
+        riddle: 'Jak kształt policzków i oczu zmienia nastrój lisiej maski?',
+        grade23: 'Zmień trzy kratki wokół oczu i namaluj inny wyraz.',
+        grade46: 'Porównaj szeroki i wąski pyszczek oraz wyjaśnij, jak wpływa na sylwetkę.',
+        steps: {
+          riddle: 'Znajdź trójkątne uszy, oczy i wąski pyszczek.',
+          design: 'Przemaluj oczy lub policzki dla innego nastroju.',
+          mono: 'Sprawdź, czy lisa widać bez pomarańczowego koloru.',
+          improve: 'Zachowaj ciągły obrys od uszu do nosa.',
+          result: 'Pokaż dwie wersje i poproś partnera o opisanie ich charakterów.'
+        },
+        checklist: [
+          'Czy wszystkie widoczne części modelu są połączone z litą podstawą?',
+          'Czy „🦊 Sprytna maska lisa” jest rozpoznawalna w jednym kolorze?',
+          'Czy model mieści się w granicach do 28,8 × 28,8 × 7,2 mm ze wszystkimi detalami i mocowaniem?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_cat_whiskers': {
+        riddle: 'Jak wąsy podpowiadają, że kot jest czujny albo radosny?',
+        grade23: 'Zmień kierunek trzech wąsów i nadaj kotu własny nastrój.',
+        grade46: 'Stwórz pary wyrazów, porównując wąsy symetryczne i asymetryczne.',
+        steps: {
+          riddle: 'Znajdź uszy, oczy i po trzy wąsy z każdej strony.',
+          design: 'Przebuduj wąsy i policzki dla nowego nastroju.',
+          mono: 'Sprawdź, czy wąsy pozostały widoczne w jednym kolorze.',
+          improve: 'Połącz wąsy z policzkami i zostaw wyraziste oczy.',
+          result: 'Porównaj wyraz symetryczny i asymetryczny.'
+        },
+        checklist: [
+          'Czy wszystkie widoczne części modelu są połączone z litą podstawą?',
+          'Czy „🐱 Kocia maska z wąsami” jest rozpoznawalna w jednym kolorze?',
+          'Czy model mieści się w granicach do 28,8 × 28,8 × 7,2 mm ze wszystkimi detalami i mocowaniem?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_robot_face': {
+        riddle: 'Jakie detale podpowiedzą, czy ten robot to zwiadowca, pomocnik czy żartowniś?',
+        grade23: 'Przesuń przycisk albo zmień uśmiech, żeby wymyślić rolę robota.',
+        grade46: 'Zrób dwie role z różnym układem wskaźników i porównaj ich sylwetki.',
+        steps: {
+          riddle: 'Znajdź antenę, wskaźniki i usta robota.',
+          design: 'Przebuduj przyciski i wyraz pod nową rolę.',
+          mono: 'Sprawdź, czy przyciski i uśmiech są czytelne w jednym kolorze.',
+          improve: 'Połącz antenę z głową i wyrównaj panel.',
+          result: 'Pokaż partnerowi robota i poproś o odgadnięcie jego nowej roli.'
+        },
+        checklist: [
+          'Czy wszystkie widoczne części modelu są połączone z litą podstawą?',
+          'Czy „🤖 Robot z przyciskowym uśmiechem” jest rozpoznawalny w jednym kolorze?',
+          'Czy model mieści się w granicach do 28,8 × 28,8 × 7,2 mm ze wszystkimi detalami i mocowaniem?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_octopus_face': {
+        riddle: 'Które wygięcie macek pokaże, że ośmiornica płynie, a które — że macha?',
+        grade23: 'Wygnij dwie macki i nadaj ośmiornicy wesołe spojrzenie.',
+        grade46: 'Stwórz dwie pozy z różnymi wygięciami i porównaj, dokąd zmierza sylwetka.',
+        steps: {
+          riddle: 'Znajdź głowę, oczy i macki.',
+          design: 'Przebuduj macki dla pozy pływania lub powitania.',
+          mono: 'Sprawdź, czy macki oddzielają się od głowy reliefem.',
+          improve: 'Połącz każdą mackę z głową.',
+          result: 'Pokaż dwie pozy partnerowi i poproś o odgadnięcie ruchu.'
+        },
+        checklist: [
+          'Czy wszystkie widoczne części modelu są połączone z litą podstawą?',
+          'Czy „🐙 Ośmiornica z falistymi mackami” jest rozpoznawalna w jednym kolorze?',
+          'Czy model mieści się w granicach do 28,8 × 28,8 × 7,2 mm ze wszystkimi detalami i mocowaniem?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_big_dipper': {
+        riddle: 'Jak zmiana jednej gwiazdy zmieni znajomy wzór gwiazdozbioru?',
+        grade23: 'Przesuń jedną gwiazdę i namaluj do niej nową linię.',
+        grade46: 'Zachowaj siedem gwiazd, ale zmień połączenia i porównaj powstałe gwiazdozbiory.',
+        steps: {
+          riddle: 'Znajdź czaszę wozu i długi dyszel.',
+          design: 'Przebuduj połączenie między gwiazdami albo przesuń jedną z nich.',
+          mono: 'Sprawdź, czy każda gwiazda różni się wysokością od linii.',
+          improve: 'Połącz gwiazdy bez przerw i zachowaj czytelne odstępy.',
+          result: 'Poproś partnera o odnalezienie starego lub nowego kształtu gwiazdozbioru.'
+        },
+        checklist: [
+          'Czy wszystkie widoczne części modelu są połączone z litą podstawą?',
+          'Czy „✨ Gwiazdozbiór Wielkiego Wozu” jest rozpoznawalny w jednym kolorze?',
+          'Czy model mieści się w granicach do 28,8 × 28,8 × 7,2 mm ze wszystkimi detalami i mocowaniem?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_classroom_rocket': {
+        riddle: 'Jaki kształt skrzydeł pomoże odróżnić rakietę odkrywcy od ratunkowej?',
+        grade23: 'Zmień kształt skrzydeł i przesuń ślad silnika.',
+        grade46: 'Stwórz dwa profile rakiety i porównaj, jak ich sylwetki pokazują różne misje.',
+        steps: {
+          riddle: 'Znajdź dziób, iluminator, skrzydła i silnik.',
+          design: 'Zmień skrzydła dla nowej wymyślonej misji.',
+          mono: 'Sprawdź, czy okno i skrzydła są czytelne bez koloru.',
+          improve: 'Połącz skrzydła z kadłubem i silnikiem.',
+          result: 'Wyjaśnij, czym różnią się sylwetki dwóch misji.'
+        },
+        checklist: [
+          'Czy wszystkie widoczne części modelu są połączone z litą podstawą?',
+          'Czy „🚀 Rakieta odkrywcy” jest rozpoznawalna w jednym kolorze?',
+          'Czy model mieści się w granicach do 28,8 × 28,8 × 7,2 mm ze wszystkimi detalami i mocowaniem?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_comet_trail': {
+        riddle: 'Jak ogon podpowie, dokąd leci kometa?',
+        grade23: 'Obróć ogon na drugą stronę i zmień kilka kratek.',
+        grade46: 'Porównaj długi prosty i krótki wygięty ogon oraz wyjaśnij różnicę kierunków.',
+        steps: {
+          riddle: 'Znajdź gwiezdną głowę i dwa pasma ogona.',
+          design: 'Przebuduj ogon tak, by kometa poleciała w inną stronę.',
+          mono: 'Sprawdź, czy kierunek widać bez kolorowej podpowiedzi.',
+          improve: 'Połącz ogon z głową i rozdziel dwa pasma.',
+          result: 'Pokaż partnerowi kometę i poproś o określenie kierunku jej lotu.'
+        },
+        checklist: [
+          'Czy wszystkie widoczne części modelu są połączone z litą podstawą?',
+          'Czy „☄️ Kometa z falistym ogonem” jest rozpoznawalna w jednym kolorze?',
+          'Czy model mieści się w granicach do 28,8 × 28,8 × 7,2 mm ze wszystkimi detalami i mocowaniem?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_crescent_sky': {
+        riddle: 'Jak zrobić cienki albo szeroki sierp, nie tracąc kształtu księżyca?',
+        grade23: 'Zmień szerokość sierpa i przesuń jedną gwiazdę.',
+        grade46: 'Porównaj dwie fazy i wyjaśnij, która część księżyca stała się widoczna.',
+        steps: {
+          riddle: 'Znajdź zewnętrzny łuk księżyca i gwiazdy.',
+          design: 'Przebuduj sierp dla innej fazy.',
+          mono: 'Sprawdź, czy księżyc różni się wysokością od gwiazd.',
+          improve: 'Zostaw ciągły łuk i zrób gwiazdy jako wyraźne osobne znaki.',
+          result: 'Porównaj dwie fazy i pokaż, gdzie sierp stał się szerszy.'
+        },
+        checklist: [
+          'Czy wszystkie widoczne części modelu są połączone z litą podstawą?',
+          'Czy „🌙 Księżyc i gwiezdne okienka” są rozpoznawalne w jednym kolorze?',
+          'Czy model mieści się w granicach do 28,8 × 28,8 × 7,2 mm ze wszystkimi detalami i mocowaniem?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_switchback_mountain': {
+        riddle: 'Która trasa jest dłuższa: prosty stok czy ścieżka z serpentynami?',
+        grade23: 'Przenieś jeden zakręt i dodaj znak przy szczycie.',
+        grade46: 'Zbuduj krótką i krętą trasę oraz porównaj liczbę zakrętów.',
+        steps: {
+          riddle: 'Znajdź podnóże, zakręty i szczyt.',
+          design: 'Namaluj ścieżkę od podnóża na przełęcz.',
+          mono: 'Sprawdź, czy ścieżka oddziela się od stoku wysokością.',
+          improve: 'Połącz wszystkie odcinki trasy i zostaw wyraźny szczyt.',
+          result: 'Porównaj dwie drogi i wskaż trasę z większą liczbą zakrętów.'
+        },
+        checklist: [
+          'Czy wszystkie widoczne części modelu są połączone z litą podstawą?',
+          'Czy „⛰️ Szlak na górską przełęcz” jest rozpoznawalny w jednym kolorze?',
+          'Czy model mieści się w granicach do 28,8 × 28,8 × 7,2 mm ze wszystkimi detalami i mocowaniem?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_bee_flower': {
+        riddle: 'Jak ustawić pszczołę, aby było widać, na którym kwiatku zbiera nektar?',
+        grade23: 'Przesuń pszczołę na inny płatek i przemaluj skrzydełka.',
+        grade46: 'Stwórz dwie pozy pszczoły przy kwiatku i porównaj ich połączenia oraz sylwetki.',
+        steps: {
+          riddle: 'Znajdź pszczołę, płatki, środek i łodygę.',
+          design: 'Przenieś pszczołę na inną część kwiatka.',
+          mono: 'Upewnij się, że skrzydła i płatki są czytelne bez koloru.',
+          improve: 'Połącz płatki ze środkiem, a łodygę z kwiatkiem.',
+          result: 'Pokaż, gdzie pszczoła dotyka kwiatka w obu wariantach.'
+        },
+        checklist: [
+          'Czy wszystkie widoczne części modelu są połączone z litą podstawą?',
+          'Czy „🐝 Pszczoła na sześciopłatkowym kwiatku” jest rozpoznawalna w jednym kolorze?',
+          'Czy model mieści się w granicach do 28,8 × 28,8 × 7,2 mm ze wszystkimi detalami i mocowaniem?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_dragon_shield': {
+        riddle: 'Jaki znak pokaże, że ta tarcza należy do strażnika smoków?',
+        grade23: 'Zmień środkowy znak i dodaj tarczy własny symbol.',
+        grade46: 'Stwórz emblemat z symetrycznymi rogami i wyjaśnij, które części muszą zostać parzyste.',
+        steps: {
+          riddle: 'Znajdź brzeg tarczy, rogi i środkowy znak.',
+          design: 'Przebuduj znak i łuski dla nowego strażnika.',
+          mono: 'Sprawdź, czy symbol i rogi są widoczne w jednym kolorze.',
+          improve: 'Zachowaj ciągły brzeg tarczy i połącz rogi z górną częścią.',
+          result: 'Pokaż emblemat partnerowi i wyjaśnij jego nowy charakter.'
+        },
+        checklist: [
+          'Czy wszystkie widoczne części modelu są połączone z litą podstawą?',
+          'Czy „🐉 Tarcza strażnika smoków” jest rozpoznawalna w jednym kolorze?',
+          'Czy model mieści się w granicach do 28,8 × 28,8 × 7,2 mm ze wszystkimi detalami i mocowaniem?'
+        ]
+      },
+      'studio-fun-discoveries:character-iron-mole': {
+        riddle: 'Kret musi wykopać tunel i dotrzeć do kamyczka. Jaki kształt pyska i szerokie przednie łapy pomogą mu kopać?',
+        grade23: 'Zmień masywność ciała i skalę głowy. Pokaż szerszy przód i dłuższy pysk.',
+        grade46: 'Zrób dwie wersje o różnej masywności ciała i skali głowy. Porównaj, jak wydłużone ciało, pysk i przednie łapy zmieniają sylwetkę dla wąskiego lub szerokiego tunelu.',
+        steps: {
+          riddle: 'Znajdź w modelu cztery łapy, szeroki pysk-łopatę i płaski ogon.',
+          design: 'Zmień masywność tułowia, a potem dobierz skalę głowy do swojego tunelu.',
+          mono: 'Włącz „🪨 1 plastik”: czy kreta można rozpoznać po wydłużonym ciele, pysku i dużych przednich łapach?',
+          improve: 'Porównaj dwie wartości suwaków i sprawdź, jak zmienia się pysk względem tułowia.',
+          result: 'Pokaż obie wersje partnerowi. Niech wybierze kreta do wąskiego lub szerokiego tunelu i uzasadni wybór.'
+        },
+        checklist: [
+          'Czy wszystkie cztery łapy są połączone z ciałem i dotykają podstawki?',
+          'Czy kret jest rozpoznawalny w jednym kolorze po wydłużonym ciele, pysku i ogonie?',
+          'Czy wymiary modelu z podstawką odpowiadają docelowemu rozmiarowi 54 × 28 × 48 mm?'
+        ]
+      },
+      'studio-fun-discoveries:optical-mountain-sailboat': {
+        riddle: 'Jak jedna figura może mieć dwa szczyty z przodu i żagiel z boku?',
+        grade23: 'Przełącz „Przekątna” i „Rząd”, a potem kliknij „Z przodu (0°)” oraz „Z boku (90°)”. Znajdź żagiel, maszt i kadłub.',
+        grade46: 'Przewidź, jak przesunięcie żagla i szczytów zmieni dwie sylwetki. Sprawdź je w jednym kolorze i wyjaśnij, gdzie przebiega wspólna kolumna podparcia.',
+        steps: {
+          riddle: 'Przewidź, co zobaczysz z przodu, a co z boku.',
+          design: 'Przełącz układ: w „Przekątna” żagiel jest po lewej, w „Rząd” — po prawej.',
+          mono: 'Włącz „🪨 1 plastik” i sprawdź widoki 0° oraz 90°.',
+          improve: 'Przełącz układ jeszcze raz i sprawdź, jak przesunęły się szczyty i żagiel.',
+          result: 'Pokaż model partnerowi z boku, nie nazywając kształtu. Niech go obróci i odgadnie oba rzuty.'
+        },
+        checklist: [
+          'Czy części wokselowe są połączone ze sobą i ze wspólną podporą na podstawce?',
+          'Czy w jednym kolorze rozpoznawalne są dwa szczyty z przodu oraz żagiel, maszt i kadłub z boku?',
+          'Czy model z podstawką mieści się w docelowych wymiarach ok. 29 × 33 × 29 mm?'
+        ]
+      },
+      'studio-fun-discoveries:character-owl_scout': {
+        riddle: 'Jak sowa może przelecieć przez wąską jaskinię i widzieć drogę przed sobą?',
+        grade23: 'Zmień oba suwaki i pokaż, jak zmieniła się sylwetka. Zostaw widoczne wszystkie części dotykające podstawki.',
+        grade46: 'Stwórz dwie wersje o różnej skali głowy i masywności ciała. Wyjaśnij, jak każda proporcja wzmacnia rolę postaci w historii.',
+        steps: {
+          riddle: 'Znajdź szerokie skrzydła i wysoką głowę. Jaki kształt pomoże sowę przelecieć między skałami?',
+          design: 'Zmień masywność ciała, potem skalę głowy. Spójrz na model z przodu i z boku.',
+          mono: 'Włącz „🪨 1 plastik” i sprawdź, czy główny kształt i części podporowe są czytelne bez kolorów.',
+          improve: 'Porównaj początkowe i nowe proporcje. Upewnij się, że łapy, skrzydła lub inne podpory dotykają podstawy.',
+          result: 'Pokaż dwie wersje partnerowi i poproś o wskazanie tej, która lepiej oddaje rolę postaci.'
+        },
+        checklist: [
+          'Czy wszystkie łapy, skrzydła i dolne części są połączone z ciałem i dotykają podstawki?',
+          'Czy zamierzona postać jest rozpoznawalna w jednym kolorze po sylwetce?',
+          'Czy wymiary modelu z podstawką odpowiadają podanemu rozmiarowi docelowemu?'
+        ]
+      },
+      'studio-fun-discoveries:character-shell_turtle': {
+        riddle: 'Jaki kształt pomoże żółwiowi przejść między kamieniami i ochronić grzbiet?',
+        grade23: 'Zmień oba suwaki i pokaż, jak zmieniła się sylwetka. Zostaw widoczne wszystkie części dotykające podstawki.',
+        grade46: 'Stwórz dwie wersje o różnej skali głowy i masywności ciała. Wyjaśnij, jak każda proporcja wzmacnia rolę postaci w historii.',
+        steps: {
+          riddle: 'Znajdź szeroką skorupę, cztery łapy i głowę z przodu. Sprawdź, czy łapy stoją na podstawce.',
+          design: 'Zmień masywność ciała, potem skalę głowy. Spójrz na model z przodu i z boku.',
+          mono: 'Włącz „🪨 1 plastik” i sprawdź, czy główny kształt i części podporowe są czytelne bez kolorów.',
+          improve: 'Porównaj początkowe i nowe proporcje. Upewnij się, że łapy, skrzydła lub inne podpory dotykają podstawy.',
+          result: 'Pokaż dwie wersje partnerowi i poproś o wskazanie tej, która lepiej oddaje rolę postaci.'
+        },
+        checklist: [
+          'Czy wszystkie łapy, skrzydła i dolne części są połączone z ciałem i dotykają podstawki?',
+          'Czy zamierzona postać jest rozpoznawalna w jednym kolorze po sylwetce?',
+          'Czy wymiary modelu z podstawką odpowiadają podanemu rozmiarowi docelowemu?'
+        ]
+      },
+      'studio-fun-discoveries:character-longneck_helper': {
+        riddle: 'Jak postać sięgnie po chorągiewkę z wysokiej gałęzi, nie tracąc równowagi?',
+        grade23: 'Zmień oba suwaki i pokaż, jak zmieniła się sylwetka. Zostaw widoczne wszystkie części dotykające podstawki.',
+        grade46: 'Stwórz dwie wersje o różnej skali głowy i masywności ciała. Wyjaśnij, jak każda proporcja wzmacnia rolę postaci w historii.',
+        steps: {
+          riddle: 'Porównaj długą szyję z krótkimi nogami. Zobacz, jak podstawa podtrzymuje wysoką figurę.',
+          design: 'Zmień masywność ciała, potem skalę głowy. Spójrz na model z przodu i z boku.',
+          mono: 'Włącz „🪨 1 plastik” i sprawdź, czy główny kształt i części podporowe są czytelne bez kolorów.',
+          improve: 'Porównaj początkowe i nowe proporcje. Upewnij się, że łapy, skrzydła lub inne podpory dotykają podstawy.',
+          result: 'Pokaż dwie wersje partnerowi i poproś o wskazanie tej, która lepiej oddaje rolę postaci.'
+        },
+        checklist: [
+          'Czy wszystkie łapy, skrzydła i dolne części są połączone z ciałem i dotykają podstawki?',
+          'Czy zamierzona postać jest rozpoznawalna w jednym kolorze po sylwetce?',
+          'Czy wymiary modelu z podstawką odpowiadają podanemu rozmiarowi docelowemu?'
+        ]
+      },
+      'studio-fun-discoveries:character-spring_frog': {
+        riddle: 'Jakie szerokie nogi pomogą żabce przeskoczyć przez strumień?',
+        grade23: 'Zmień oba suwaki i pokaż, jak zmieniła się sylwetka. Zostaw widoczne wszystkie części dotykające podstawki.',
+        grade46: 'Stwórz dwie wersje o różnej skali głowy i masywności ciała. Wyjaśnij, jak każda proporcja wzmacnia rolę postaci w historii.',
+        steps: {
+          riddle: 'Znajdź szerokie tylne uda i rozstawione przednie łapy. Upewnij się, że wszystkie cztery dotykają podstawy.',
+          design: 'Zmień masywność ciała, potem skalę głowy. Spójrz na model z przodu i z boku.',
+          mono: 'Włącz „🪨 1 plastik” i sprawdź, czy główny kształt i części podporowe są czytelne bez kolorów.',
+          improve: 'Porównaj początkowe i nowe proporcje. Upewnij się, że łapy, skrzydła lub inne podpory dotykają podstawy.',
+          result: 'Pokaż dwie wersje partnerowi i poproś o wskazanie tej, która lepiej oddaje rolę postaci.'
+        },
+        checklist: [
+          'Czy wszystkie łapy, skrzydła i dolne części są połączone z ciałem i dotykają podstawki?',
+          'Czy zamierzona postać jest rozpoznawalna w jednym kolorze po sylwetce?',
+          'Czy wymiary modelu z podstawką odpowiadają podanemu rozmiarowi docelowemu?'
+        ]
+      },
+      'studio-fun-discoveries:character-antenna_crab': {
+        riddle: 'Jak krab wyśle sygnał przyjaciołom i jednocześnie przejdzie wąską szczeliną?',
+        grade23: 'Zmień oba suwaki i pokaż, jak zmieniła się sylwetka. Zostaw widoczne wszystkie części dotykające podstawki.',
+        grade46: 'Stwórz dwie wersje o różnej skali głowy i masywności ciała. Wyjaśnij, jak każda proporcja wzmacnia rolę postaci w historii.',
+        steps: {
+          riddle: 'Znajdź sześć bocznych nóg, dwa szczypce i wysoką antenę. Prześledź, jak nogi opierają się na podstawce.',
+          design: 'Zmień masywność ciała, potem skalę głowy. Spójrz na model z przodu i z boku.',
+          mono: 'Włącz „🪨 1 plastik” i sprawdź, czy główny kształt i części podporowe są czytelne bez kolorów.',
+          improve: 'Porównaj początkowe i nowe proporcje. Upewnij się, że łapy, skrzydła lub inne podpory dotykają podstawy.',
+          result: 'Pokaż dwie wersje partnerowi i poproś o wskazanie tej, która lepiej oddaje rolę postaci.'
+        },
+        checklist: [
+          'Czy wszystkie łapy, skrzydła i dolne części są połączone z ciałem i dotykają podstawki?',
+          'Czy zamierzona postać jest rozpoznawalna w jednym kolorze po sylwetce?',
+          'Czy wymiary modelu z podstawką odpowiadają podanemu rozmiarowi docelowemu?'
+        ]
+      },
+      'studio-fun-discoveries:character-seed_glider': {
+        riddle: 'Jak nasionko-szybowiec spowolni opadanie między wysokimi drzewami?',
+        grade23: 'Zmień oba suwaki i pokaż, jak zmieniła się sylwetka. Zostaw widoczne wszystkie części dotykające podstawki.',
+        grade46: 'Stwórz dwie wersje o różnej skali głowy i masywności ciała. Wyjaśnij, jak każda proporcja wzmacnia rolę postaci w historii.',
+        steps: {
+          riddle: 'Znajdź środkowy rdzeń i szerokie schodkowe skrzydła. Sprawdź, czy dolne krawędzie skrzydeł dotykają podstawy.',
+          design: 'Zmień masywność ciała, potem skalę głowy. Spójrz na model z przodu i z boku.',
+          mono: 'Włącz „🪨 1 plastik” i sprawdź, czy główny kształt i części podporowe są czytelne bez kolorów.',
+          improve: 'Porównaj początkowe i nowe proporcje. Upewnij się, że łapy, skrzydła lub inne podpory dotykają podstawy.',
+          result: 'Pokaż dwie wersje partnerowi i poproś o wskazanie tej, która lepiej oddaje rolę postaci.'
+        },
+        checklist: [
+          'Czy wszystkie łapy, skrzydła i dolne części są połączone z ciałem i dotykają podstawki?',
+          'Czy zamierzona postać jest rozpoznawalna w jednym kolorze po sylwetce?',
+          'Czy wymiary modelu z podstawką odpowiadają podanemu rozmiarowi docelowemu?'
+        ]
+      },
+      'studio-fun-discoveries:character-lantern_keeper': {
+        riddle: 'Jak latarnik oświetli ścieżkę, nie przewracając swojej wysokiej latarni?',
+        grade23: 'Zmień oba suwaki i pokaż, jak zmieniła się sylwetka. Zostaw widoczne wszystkie części dotykające podstawki.',
+        grade46: 'Stwórz dwie wersje o różnej skali głowy i masywności ciała. Wyjaśnij, jak każda proporcja wzmacnia rolę postaci w historii.',
+        steps: {
+          riddle: 'Znajdź pionowe słupki, środkową latarnię i szeroki daszek. Upewnij się, że rama opiera się na podstawie.',
+          design: 'Zmień masywność ciała, potem skalę głowy. Spójrz na model z przodu i z boku.',
+          mono: 'Włącz „🪨 1 plastik” i sprawdź, czy główny kształt i części podporowe są czytelne bez kolorów.',
+          improve: 'Porównaj początkowe i nowe proporcje. Upewnij się, że łapy, skrzydła lub inne podpory dotykają podstawy.',
+          result: 'Pokaż dwie wersje partnerowi i poproś o wskazanie tej, która lepiej oddaje rolę postaci.'
+        },
+        checklist: [
+          'Czy wszystkie łapy, skrzydła i dolne części są połączone z ciałem i dotykają podstawki?',
+          'Czy zamierzona postać jest rozpoznawalna w jednym kolorze po sylwetce?',
+          'Czy wymiary modelu z podstawką odpowiadają podanemu rozmiarowi docelowemu?'
+        ]
+      },
+      'studio-fun-discoveries:character-cave_bat': {
+        riddle: 'Jaki kształt pomoże nietoperzowi zawrócić w ciemnej jaskini?',
+        grade23: 'Zmień oba suwaki i pokaż, jak zmieniła się sylwetka. Zostaw widoczne wszystkie części dotykające podstawki.',
+        grade46: 'Stwórz dwie wersje o różnej skali głowy i masywności ciała. Wyjaśnij, jak każda proporcja wzmacnia rolę postaci w historii.',
+        steps: {
+          riddle: 'Znajdź szerokie skrzydła, wąski tułów i uszy. Sprawdź ich podparcie w jednym kolorze.',
+          design: 'Zmień masywność ciała, potem skalę głowy. Spójrz na model z przodu i z boku.',
+          mono: 'Włącz „🪨 1 plastik” i sprawdź, czy główny kształt i części podporowe są czytelne bez kolorów.',
+          improve: 'Porównaj początkowe i nowe proporcje. Upewnij się, że łapy, skrzydła lub inne podpory dotykają podstawy.',
+          result: 'Pokaż dwie wersje partnerowi i poproś o wskazanie tej, która lepiej oddaje rolę postaci.'
+        },
+        checklist: [
+          'Czy wszystkie łapy, skrzydła i dolne części są połączone z ciałem i dotykają podstawki?',
+          'Czy zamierzona postać jest rozpoznawalna w jednym kolorze po sylwetce?',
+          'Czy wymiary modelu z podstawką odpowiadają podanemu rozmiarowi docelowemu?'
+        ]
+      },
+      'studio-fun-discoveries:character-pebble_goat': {
+        riddle: 'Jak koziołek utrzyma się na wąskiej skalnej półce?',
+        grade23: 'Zmień oba suwaki i pokaż, jak zmieniła się sylwetka. Zostaw widoczne wszystkie części dotykające podstawki.',
+        grade46: 'Stwórz dwie wersje o różnej skali głowy i masywności ciała. Wyjaśnij, jak każda proporcja wzmacnia rolę postaci w historii.',
+        steps: {
+          riddle: 'Znajdź cztery kopyta, uniesiony grzbiet i rogi. Upewnij się, że kopyta łączą się z ciałem i podstawą.',
+          design: 'Zmień masywność ciała, potem skalę głowy. Spójrz na model z przodu i z boku.',
+          mono: 'Włącz „🪨 1 plastik” i sprawdź, czy główny kształt i części podporowe są czytelne bez kolorów.',
+          improve: 'Porównaj początkowe i nowe proporcje. Upewnij się, że łapy, skrzydła lub inne podpory dotykają podstawy.',
+          result: 'Pokaż dwie wersje partnerowi i poproś o wskazanie tej, która lepiej oddaje rolę postaci.'
+        },
+        checklist: [
+          'Czy wszystkie łapy, skrzydła i dolne części są połączone z ciałem i dotykają podstawki?',
+          'Czy zamierzona postać jest rozpoznawalna w jednym kolorze po sylwetce?',
+          'Czy wymiary modelu z podstawką odpowiadają podanemu rozmiarowi docelowemu?'
+        ]
+      },
+      'studio-fun-discoveries:character-reef_guard': {
+        riddle: 'Jak strażnik przejdzie między koralami i zawróci w wąskim przejściu?',
+        grade23: 'Zmień oba suwaki i pokaż, jak zmieniła się sylwetka. Zostaw widoczne wszystkie części dotykające podstawki.',
+        grade46: 'Stwórz dwie wersje o różnej skali głowy i masywności ciała. Wyjaśnij, jak każda proporcja wzmacnia rolę postaci w historii.',
+        steps: {
+          riddle: 'Znajdź boczne płetwy i ogon. Sprawdź, czy każda płetwa jest połączona z ciałem i ma podparcie.',
+          design: 'Zmień masywność ciała, potem skalę głowy. Spójrz na model z przodu i z boku.',
+          mono: 'Włącz „🪨 1 plastik” i sprawdź, czy główny kształt i części podporowe są czytelne bez kolorów.',
+          improve: 'Porównaj początkowe i nowe proporcje. Upewnij się, że łapy, skrzydła lub inne podpory dotykają podstawy.',
+          result: 'Pokaż dwie wersje partnerowi i poproś o wskazanie tej, która lepiej oddaje rolę postaci.'
+        },
+        checklist: [
+          'Czy wszystkie łapy, skrzydła i dolne części są połączone z ciałem i dotykają podstawki?',
+          'Czy zamierzona postać jest rozpoznawalna w jednym kolorze po sylwetce?',
+          'Czy wymiary modelu z podstawką odpowiadają podanemu rozmiarowi docelowemu?'
+        ]
+      },
+      'studio-fun-discoveries:character-drillbot': {
+        riddle: 'Jaki przedni świder pomoże robotowi przebić się przez miękką ziemię?',
+        grade23: 'Zmień oba suwaki i pokaż, jak zmieniła się sylwetka. Zostaw widoczne wszystkie części dotykające podstawki.',
+        grade46: 'Stwórz dwie wersje o różnej skali głowy i masywności ciała. Wyjaśnij, jak każda proporcja wzmacnia rolę postaci w historii.',
+        steps: {
+          riddle: 'Znajdź dwie gąsienice, kabinę i wysunięty do przodu świder. Sprawdź, czy łączą się z podstawą.',
+          design: 'Zmień masywność ciała, potem skalę głowy. Spójrz na model z przodu i z boku.',
+          mono: 'Włącz „🪨 1 plastik” i sprawdź, czy główny kształt i części podporowe są czytelne bez kolorów.',
+          improve: 'Porównaj początkowe i nowe proporcje. Upewnij się, że łapy, skrzydła lub inne podpory dotykają podstawy.',
+          result: 'Pokaż dwie wersje partnerowi i poproś o wskazanie tej, która lepiej oddaje rolę postaci.'
+        },
+        checklist: [
+          'Czy wszystkie łapy, skrzydła i dolne części są połączone z ciałem i dotykają podstawki?',
+          'Czy zamierzona postać jest rozpoznawalna w jednym kolorze po sylwetce?',
+          'Czy wymiary modelu z podstawką odpowiadają podanemu rozmiarowi docelowemu?'
+        ]
+      },
+      'studio-fun-discoveries:optical-pine_candle': {
+        riddle: 'Czy jedna figura może być jednocześnie choinką i świecą?',
+        grade23: 'Przełącz układ, a potem spójrz na oba rzuty ortograficzne w jednym kolorze. Nazwij rozpoznawalne części.',
+        grade46: 'Przewidź, co zmieni się w obu rzutach po przełączeniu układu. Sprawdź kształt, prześledź wspólną podporę i wyjaśnij, dlaczego sylwetki są różne.',
+        steps: {
+          riddle: 'Znajdź gałęzie choinki z przodu i płomień świecy z boku. Potem przełącz układ.',
+          design: 'Przełącz „Przekątna” i „Rząd”. Zobacz, jak zmieniło się położenie części 3D.',
+          mono: 'Włącz „🪨 1 plastik”, a potem sprawdź widoki z przodu i z boku.',
+          improve: 'Zostaw przełącznik w drugim położeniu i ponownie sprawdź obie sylwetki oraz wspólną podporę.',
+          result: 'Pokaż model partnerowi z dwóch stron. Niech nazwie oba kształty i znajdzie połączenie z podstawką.'
+        },
+        checklist: [
+          'Czy części kształtu i wspólna podpora są połączone z podstawą bez oderwanych wysp?',
+          'Czy w jednym kolorze można rozpoznać obie zamierzone sylwetki z właściwych kątów?',
+          'Czy wymiary modelu z podstawką odpowiadają podanemu rozmiarowi docelowemu?'
+        ]
+      },
+      'studio-fun-discoveries:optical-mushroom_kite': {
+        riddle: 'Gdzie w tej figurze schował się trzonek grzyba, a gdzie latawiec?',
+        grade23: 'Przełącz układ, a potem spójrz na oba rzuty ortograficzne w jednym kolorze. Nazwij rozpoznawalne części.',
+        grade46: 'Przewidź, co zmieni się w obu rzutach po przełączeniu układu. Sprawdź kształt, prześledź wspólną podporę i wyjaśnij, dlaczego sylwetki są różne.',
+        steps: {
+          riddle: 'Znajdź kapelusz grzyba i zwężony trzonek, potem sprawdź rombową sylwetkę z boku.',
+          design: 'Przełącz „Przekątna” i „Rząd”. Zobacz, jak zmieniło się położenie części 3D.',
+          mono: 'Włącz „🪨 1 plastik”, a potem sprawdź widoki z przodu i z boku.',
+          improve: 'Zostaw przełącznik w drugim położeniu i ponownie sprawdź obie sylwetki oraz wspólną podporę.',
+          result: 'Pokaż model partnerowi z dwóch stron. Niech nazwie oba kształty i znajdzie połączenie z podstawką.'
+        },
+        checklist: [
+          'Czy części kształtu i wspólna podpora są połączone z podstawą bez oderwanych wysp?',
+          'Czy w jednym kolorze można rozpoznać obie zamierzone sylwetki z właściwych kątów?',
+          'Czy wymiary modelu z podstawką odpowiadają podanemu rozmiarowi docelowemu?'
+        ]
+      },
+      'studio-fun-discoveries:optical-rocket_key': {
+        riddle: 'Które części rakiety zamieniają się w główkę i długi trzpień klucza?',
+        grade23: 'Przełącz układ, a potem spójrz na oba rzuty ortograficzne w jednym kolorze. Nazwij rozpoznawalne części.',
+        grade46: 'Przewidź, co zmieni się w obu rzutach po przełączeniu układu. Sprawdź kształt, prześledź wspólną podporę i wyjaśnij, dlaczego sylwetki są różne.',
+        steps: {
+          riddle: 'Znajdź stożek nosowy i stateczniki rakiety, potem spójrz z boku na główkę klucza i jego trzpień.',
+          design: 'Przełącz „Przekątna” i „Rząd”. Zobacz, jak zmieniło się położenie części 3D.',
+          mono: 'Włącz „🪨 1 plastik”, a potem sprawdź widoki z przodu i z boku.',
+          improve: 'Zostaw przełącznik w drugim położeniu i ponownie sprawdź obie sylwetki oraz wspólną podporę.',
+          result: 'Pokaż model partnerowi z dwóch stron. Niech nazwie oba kształty i znajdzie połączenie z podstawką.'
+        },
+        checklist: [
+          'Czy części kształtu i wspólna podpora są połączone z podstawą bez oderwanych wysp?',
+          'Czy w jednym kolorze można rozpoznać obie zamierzone sylwetki z właściwych kątów?',
+          'Czy wymiary modelu z podstawką odpowiadają podanemu rozmiarowi docelowemu?'
+        ]
+      },
+      'studio-fun-discoveries:optical-coral_lighthouse': {
+        riddle: 'Jak jedna figura może pokazywać gałązki korala i wieżę strażniczą?',
+        grade23: 'Przełącz układ, a potem spójrz na oba rzuty ortograficzne w jednym kolorze. Nazwij rozpoznawalne części.',
+        grade46: 'Przewidź, co zmieni się w obu rzutach po przełączeniu układu. Sprawdź kształt, prześledź wspólną podporę i wyjaśnij, dlaczego sylwetki są różne.',
+        steps: {
+          riddle: 'Znajdź kilka gałązek korala z przodu i wąski szczyt latarni z boku.',
+          design: 'Przełącz „Przekątna” i „Rząd”. Zobacz, jak zmieniło się położenie części 3D.',
+          mono: 'Włącz „🪨 1 plastik”, a potem sprawdź widoki z przodu i z boku.',
+          improve: 'Zostaw przełącznik w drugim położeniu i ponownie sprawdź obie sylwetki oraz wspólną podporę.',
+          result: 'Pokaż model partnerowi z dwóch stron. Niech nazwie oba kształty i znajdzie połączenie z podstawką.'
+        },
+        checklist: [
+          'Czy części kształtu i wspólna podpora są połączone z podstawą bez oderwanych wysp?',
+          'Czy w jednym kolorze można rozpoznać obie zamierzone sylwetki z właściwych kątów?',
+          'Czy wymiary modelu z podstawką odpowiadają podanemu rozmiarowi docelowemu?'
+        ]
+      },
+      'studio-fun-discoveries:optical-moon_arch': {
+        riddle: 'Gdzie chowa się otwór łuku, kiedy patrzysz na model z boku?',
+        grade23: 'Przełącz układ, a potem spójrz na oba rzuty ortograficzne w jednym kolorze. Nazwij rozpoznawalne części.',
+        grade46: 'Przewidź, co zmieni się w obu rzutach po przełączeniu układu. Sprawdź kształt, prześledź wspólną podporę i wyjaśnij, dlaczego sylwetki są różne.',
+        steps: {
+          riddle: 'Sprawdź dwie przerwy między górnymi filarami z przodu i lity kształt z boku.',
+          design: 'Przełącz „Przekątna” i „Rząd”. Zobacz, jak zmieniło się położenie części 3D.',
+          mono: 'Włącz „🪨 1 plastik”, a potem sprawdź widoki z przodu i z boku.',
+          improve: 'Zostaw przełącznik w drugim położeniu i ponownie sprawdź obie sylwetki oraz wspólną podporę.',
+          result: 'Pokaż model partnerowi z dwóch stron. Niech nazwie oba kształty i znajdzie połączenie z podstawką.'
+        },
+        checklist: [
+          'Czy części kształtu i wspólna podpora są połączone z podstawą bez oderwanych wysp?',
+          'Czy w jednym kolorze można rozpoznać obie zamierzone sylwetki z właściwych kątów?',
+          'Czy wymiary modelu z podstawką odpowiadają podanemu rozmiarowi docelowemu?'
+        ]
+      },
+      'studio-fun-discoveries:optical-leaf_vane': {
+        riddle: 'Jak liść złapie wiatr, jeśli obrócisz go bokiem?',
+        grade23: 'Przełącz układ, a potem spójrz na oba rzuty ortograficzne w jednym kolorze. Nazwij rozpoznawalne części.',
+        grade46: 'Przewidź, co zmieni się w obu rzutach po przełączeniu układu. Sprawdź kształt, prześledź wspólną podporę i wyjaśnij, dlaczego sylwetki są różne.',
+        steps: {
+          riddle: 'Znajdź przesuniętą żyłkę liścia z przodu i pochylony żagiel z boku.',
+          design: 'Przełącz „Przekątna” i „Rząd”. Zobacz, jak zmieniło się położenie części 3D.',
+          mono: 'Włącz „🪨 1 plastik”, a potem sprawdź widoki z przodu i z boku.',
+          improve: 'Zostaw przełącznik w drugim położeniu i ponownie sprawdź obie sylwetki oraz wspólną podporę.',
+          result: 'Pokaż model partnerowi z dwóch stron. Niech nazwie oba kształty i znajdzie połączenie z podstawką.'
+        },
+        checklist: [
+          'Czy części kształtu i wspólna podpora są połączone z podstawą bez oderwanych wysp?',
+          'Czy w jednym kolorze można rozpoznać obie zamierzone sylwetki z właściwych kątów?',
+          'Czy wymiary modelu z podstawką odpowiadają podanemu rozmiarowi docelowemu?'
+        ]
+      },
+      'studio-fun-discoveries:optical-wave_tower': {
+        riddle: 'Dlaczego dwa grzbiety widać z przodu, a z boku kształt przypomina wieżę?',
+        grade23: 'Przełącz układ, a potem spójrz na oba rzuty ortograficzne w jednym kolorze. Nazwij rozpoznawalne części.',
+        grade46: 'Przewidź, co zmieni się w obu rzutach po przełączeniu układu. Sprawdź kształt, prześledź wspólną podporę i wyjaśnij, dlaczego sylwetki są różne.',
+        steps: {
+          riddle: 'Znajdź parę grzbietów z przodu i zmienną szerokość falistej wieży z boku.',
+          design: 'Przełącz „Przekątna” i „Rząd”. Zobacz, jak zmieniło się położenie części 3D.',
+          mono: 'Włącz „🪨 1 plastik”, a potem sprawdź widoki z przodu i z boku.',
+          improve: 'Zostaw przełącznik w drugim położeniu i ponownie sprawdź obie sylwetki oraz wspólną podporę.',
+          result: 'Pokaż model partnerowi z dwóch stron. Niech nazwie oba kształty i znajdzie połączenie z podstawką.'
+        },
+        checklist: [
+          'Czy części kształtu i wspólna podpora są połączone z podstawą bez oderwanych wysp?',
+          'Czy w jednym kolorze można rozpoznać obie zamierzone sylwetki z właściwych kątów?',
+          'Czy wymiary modelu z podstawką odpowiadają podanemu rozmiarowi docelowemu?'
+        ]
+      }
+    },
+    ru: {
+      'studio-core:mission-01': {
+        riddle: '«Твоя команда отправляется на неизвестную планету, где нет цветных экранов. Создай рельефный знак суперсилы, по которому тебя узнают на ощупь и по тени — без имени и цвета!»',
+        grade23: 'Выбери шаблон «Паспорт Героя», измени центральный символ суперсилы и используй не менее 2 уровней высоты (Слой 1 — основа, Слои 3–4 — высокий знак).',
+        grade46: 'Построй собственную эмблему профессии или суперсилы с 3 уровнями высоты (рамка, фон, главный символ) в габарите до 35×35 мм так, чтобы ни одна деталь не распадалась.',
+        steps: {
+          riddle: 'Какая у тебя суперсила в экспедиции? Выбери простой символ (молния, звезда, ключ).',
+          design: 'Нарисуй фон на Слое 1, защитную рамку на Слоях 2–3 и главный знак на Слое 4.',
+          mono: 'Включи «🪨 1 Пластик» и проверь, хорошо ли читается рельеф благодаря тени.',
+          improve: 'Убери одиночные пиксели и убедись, что ушко брелока надёжно держится.',
+          result: 'Сохрани проект в .json, покажи 3D-модель друзьям и объясни выбранные уровни высоты!'
+        },
+        checklist: [
+          'Соединены ли все части значка в 1 деталь?',
+          'Узнаётся ли силуэт суперсилы в 1 цвете (🪨 1 Пластик)?',
+          'Укладывается ли модель в габарит до 35×35 мм?'
+        ]
+      },
+      'studio-core:mission-02': {
+        riddle: '«Над воротами древней базы сохранился только контур щита. Восстанови его рельефный герб так, чтобы стража видела знак издалека при боковом свете фонаря!»',
+        grade23: 'Нарисуй внутри контура щита крупный симметричный символ (крест, крылья или башню) высокими блоками (Слой 3 или 4).',
+        grade46: 'Спроектируй трёхуровневый герб на щите до 35×35 мм так, чтобы между бортиком (Слой 3) и центральным знаком оставался читаемый углублённый фон (Слои 1–2), или подготовь заготовку для Tinkercad.',
+        steps: {
+          riddle: 'Почему на древних щитах и печатях делали высокие бортики и глубокий фон?',
+          design: 'Оставь прочный контур щита (Слой 3) и создай внутри рельефный герб (Слой 4).',
+          mono: 'Переключись на «🪨 1 Пластик» и покрути камеру — не сливается ли символ с рамкой?',
+          improve: 'Сделай линии символа толщиной не менее 2 клеточек, чтобы сопло принтера чётко их прорисовало.',
+          result: 'Представь легенду своего герба или экспортируй .STL в Tinkercad для добавления крепления!'
+        },
+        checklist: [
+          'Соединены ли все части герба со щитом?',
+          'Узнаётся ли силуэт герба в 1 цвете без раскрашивания?',
+          'Укладывается ли щит в габарит до 35×35 мм?'
+        ]
+      },
+      'studio-core:mission-03': {
+        riddle: '«В тёмной пещере все предметы кажутся серыми. Как сделать так, чтобы мини-артефакт выглядел объёмным и выразительным, когда принтер печатает только одним пластиком?»',
+        grade23: 'Включи кнопку «🪨 1 Пластик» и подними центральные клеточки лезвия или кристалла на Слой 4, чтобы посередине появилось высокое ребро.',
+        grade46: 'Построй ступенчатый переход высот от краёв (Слой 1) к центру (Слой 4) в габарите до 35×35 мм, убрав узкие диагональные соединения.',
+        steps: {
+          riddle: 'Как создать ощущение острого лезвия или гранёного кристалла с помощью 4 ступеней высоты?',
+          design: 'Используй Слой 1 для основы рукояти, Слои 2–3 для склонов и Слой 4 для центрального хребта.',
+          mono: 'Проверь в режиме «🪨 1 Пластик» и включи «🔥 Симуляция», чтобы увидеть порядок печати слоёв.',
+          improve: 'Проверь, нет ли клеточек, которые держатся только уголком по диагонали.',
+          result: 'Объясни напарнику, как каждая ступенька высоты меняет тень на модели!'
+        },
+        checklist: [
+          'Соединены ли все части в 1 прочную деталь?',
+          'Узнаётся ли ступенчатый рельеф в 1 цвете?',
+          'Укладывается ли артефакт в габарит до 35×35 мм?'
+        ]
+      },
+      'studio-core:mission-04': {
+        riddle: '«Первая версия артефакта (V1) оказалась слишком массивной или имела слабые места. Твоя миссия — создать улучшенную версию V2: более компактную, прочную и выразительную!»',
+        grade23: 'Сохрани исходную модель (кнопка «📥 Сохранить»), убери лишние блоки по углам и сделай глаза/сердцевину тотема выше (Слой 4).',
+        grade46: 'Сохрани V1 в .json, оптимизируй силуэт до ≤32×32 мм, проверь индикатор связности и сравни V1 и V2 по габаритам и объёму.',
+        steps: {
+          riddle: 'Найди на модели V1 места, где детали сливаются или тратят лишний пластик.',
+          design: 'Сохрани V1 («📥 Сохранить»), затем отредактируй форму до чёткой версии V2.',
+          mono: 'Включи «🪨 1 Пластик» и проверь, стали ли глаза и контур выразительнее.',
+          improve: 'Проверь в верхнем бейдже, на сколько уменьшился габарит и расчётный объём (см³).',
+          result: 'Покажи одноклассникам разницу между V1 и V2 и объясни, почему V2 лучше для печати!'
+        },
+        checklist: [
+          'Соединены ли все части V2 без разрывов?',
+          'Стал ли силуэт V2 чётче в 1 цвете по сравнению с V1?',
+          'Укладывается ли обновлённая модель в габарит до 32×32 мм?'
+        ]
+      },
+      'studio-core:mission-05': {
+        riddle: '«Возле лагеря исследователей на застывшей глине нашли загадочный отпечаток лапы! Воссоздай плитку со следом так, чтобы по рельефу подушечек и когтей можно было угадать, чей он.»',
+        grade23: 'Измени форму подушечки и количество пальцев на плитке, используя низкий слой для фона (Слой 1) и высокий для следа и когтей (Слои 3–4).',
+        grade46: 'Создай рельефную плитку-штамп до 32×32 мм с двумя типами высот (рамка, глубокое дно, выпуклые подушечки и когти) и загадай соседу по парте, какому существу принадлежит след.',
+        steps: {
+          riddle: 'Сколько пальцев, когтей или перепонок у твоего фантастического или лесного существа?',
+          design: 'Нарисуй на плитке подушечку лапы (Слой 3) и острые кончики когтей (Слой 4) на фоне Слоя 1.',
+          mono: 'Включи «🪨 1 Пластик» и посмотри сверху («⬇️ Сверху») — хорошо ли виден каждый палец?',
+          improve: 'Оставь между подушечками промежуток в 1 клеточку Слоя 1, чтобы они не слились при печати.',
+          result: 'Сыграйте в паре в игру «Угадай существо по его 3D-следу» прямо на экране!'
+        },
+        checklist: [
+          'Лежат ли все элементы следа на общей сплошной плитке?',
+          'Узнаётся ли отпечаток лапы в 1 цвете (🪨 1 Пластик)?',
+          'Укладывается ли плитка в габарит до 32×32 мм?'
+        ]
+      },
+      'studio-core:mission-06': {
+        riddle: '«Во время раскопок найдена каменная порода с отпечатком древней раковины аммонита или доисторического листа. Прояви спираль или прожилки с помощью ступеней высоты!»',
+        grade23: 'Прорисуй спираль раковины или прожилки листа высокими блоками (Слои 3–4) поверх каменной плитки (Слой 1).',
+        grade46: 'Построй многослойную окаменелость (порода Слой 1, склон Слой 2, гребни спирали Слои 3–4) в пределах 32×32 мм и проверь, как боковой свет проявляет фактуру без всякой краски.',
+        steps: {
+          riddle: 'Как археологи видят едва заметные отпечатки раковин и растений на сером камне?',
+          design: 'Создай на плитке спираль аммонита, панцирь трилобита или ветку папоротника с переходами высот 1→2→3→4.',
+          mono: 'Переключись на «🪨 1 Пластик» и покрути модель мышкой, наблюдая за игрой света и тени.',
+          improve: 'Подчеркни центральную линию или витки спирали самым высоким Слоем 4.',
+          result: 'Оформи паспорт своей археологической находки (возраст, глубина слоя, размер в мм)!'
+        },
+        checklist: [
+          'Соединены ли все гребни окаменелости с каменной плиткой?',
+          'Проявляется ли фактура раковины/листа в 1 цвете?',
+          'Укладывается ли находка в габарит до 32×32 мм?'
+        ]
+      },
+      'studio-core:mission-07': {
+        riddle: '«В нашем вымышленном городе бумажные деньги исчезли. Нужно отчеканить монету с защитным бортиком, эмблемой и номиналом без мелкого текста, чтобы её узнавали даже на ощупь!»',
+        grade23: 'Сохрани круглый ободок монеты (Слой 3) и нарисуй в центре крупный символ города или число рисками (I, II, V, ★) на Слое 4.',
+        grade46: 'Спроектируй монету до 32×32 мм с защитным рантом (Слой 3), углублённым полем (Слой 1) и центральным знаком номинала (Слой 4) без мелких букв; придумай правила обмена в паре.',
+        steps: {
+          riddle: 'Почему на настоящих монетах по краю всегда есть выпуклый бортик, а мелкие буквы на 3D-принтере сливаются?',
+          design: 'Оставь кольцевой бортик (Слой 3) и отчекань в центре (Слой 4) крупный герб или номинал.',
+          mono: 'Включи «🪨 1 Пластик» и проверь, можно ли отличить твою монету от монеты соседа по силуэту.',
+          improve: 'Убери слишком мелкие детали — оставь чёткий геометрический знак и риски номинала.',
+          result: 'Представь название своей валюты и курс обмена в экономической игре кружка!'
+        },
+        checklist: [
+          'Образует ли монета 1 сплошной круглый жетон?',
+          'Читается ли номинал и символ в 1 цвете без мелкого текста?',
+          'Укладывается ли монета в габарит до 32×32 мм?'
+        ]
+      },
+      'studio-core:mission-08': {
+        riddle: '«Наш кружок создаёт общую настольную игру на большом картонном поле! Поскольку все фишки печатаются одним пластиком, каждый класс игрока должен отличаться формой и рельефом.»',
+        grade23: 'Создай фишку своего класса (Маг, Строитель, Исследователь, Защитник) с выразительным силуэтом и придумай, как она ходит по клеткам.',
+        grade46: 'В паре разработайте 2 разных класса жетонов (до 32×32 мм) с контрастными контурами, чтобы их невозможно было спутать в одном цвете, и протестируйте баланс правил.',
+        steps: {
+          riddle: 'Как игроки узнают свою фишку на игровом поле, если все фишки серые или белые?',
+          design: 'Измени внешний контур жетона (круглый, ромбовидный, зубчатый) и добавь символ класса на Слое 4.',
+          mono: 'Включи «🪨 1 Пластик» и сравни свой жетон с жетоном напарника с расстояния вытянутой руки.',
+          improve: 'Усиль контраст между основой (Слои 1–2) и центральной эмблемой класса (Слой 4).',
+          result: 'Нарисуйте на листе бумаги клетчатое поле и сыграйте тестовую партию!'
+        },
+        checklist: [
+          'Соединены ли все части жетона в 1 деталь?',
+          'Легко ли отличить этот класс игрока от других в 1 цвете?',
+          'Укладывается ли жетон в габарит клетки поля (до 32×32 мм)?'
+        ]
+      },
+      'studio-core:mission-09': {
+        riddle: '«В школьной мастерской перепутались коробки с деталями и горшки с растениями. Создай долговечную пластиковую бирку с понятной пиктограммой, которая не боится воды!»',
+        grade23: 'Нарисуй на табличке простую пиктограмму (росток, каплю, шестерёнку или молнию) на Слоях 3–4 поверх прочной основы (Слои 1–2).',
+        grade46: 'Спроектируй компактную табличку-маркер до 35×35 мм с защитной рамкой (Слой 2) и пиктограммой (Слой 4), выбери тип крепления (ушко или чистая плитка) и объясни её назначение.',
+        steps: {
+          riddle: 'Какую вещь в классе или дома нужно промаркировать понятным знаком без слов?',
+          design: 'Используй шаблон «Мини-табличка»: оставь рамку Слоя 2 и нарисуй внутри чёткую пиктограмму Слоя 4.',
+          mono: 'Проверь в режиме «🪨 1 Пластик», понятна ли пиктограмма с первого взгляда.',
+          improve: 'Если табличка вешается на шнурок — выбери «🔑 Прочное ушко»; если клеится на ящик — «🧱 Гладкая плитка».',
+          result: 'Покажи готовую 3D-табличку и расскажи, где именно она будет работать!'
+        },
+        checklist: [
+          'Соединены ли рамка, фон и пиктограмма в 1 деталь?',
+          'Понятна ли пиктограмма в 1 цвете без подписей?',
+          'Укладывается ли табличка в габарит до 35×35 мм?'
+        ]
+      },
+      'studio-core:mission-10': {
+        riddle: '«Десять одинаковых чёрных рюкзаков лежат в раздевалке после урока. Создай компактный рельефный брелок с прочным ушком, по которому ты найдёшь свой рюкзак за 1 секунду!»',
+        grade23: 'Выбери любимый символ или эмблему, включи «🔑 Прочное ушко для брелока» и проверь, чтобы верхний край фигуры надёжно держался за кольцо.',
+        grade46: 'Построй персональный жетон (воксель 2.0 мм) с рельефным знаком суперсилы или инициалом в центре, проверь прочность перемычки у ушка (отверстие 6 мм) и отсутствие хрупких уголков.',
+        steps: {
+          riddle: 'Почему слишком тонкие и длинные выступы на брелоке могут сломаться в кармане или на рюкзаке?',
+          design: 'Создай компактную округлую или щитовидную форму (Слои 1–2) и вычекань свой знак сверху (Слои 3–4).',
+          mono: 'Включи «🪨 1 Пластик» и посмотри, хорошо ли выделяется твой знак над основой.',
+          improve: 'Убедись, что верхний ряд рисунка достаточно широкий для надёжного соединения с ушком.',
+          result: 'Сохрани персональный файл .json и .STL для очереди печати!'
+        },
+        checklist: [
+          'Надёжно ли соединено ушко брелока с основной фигурой?',
+          'Узнаётся ли твой знак в 1 цвете (🪨 1 Пластик)?',
+          'Укладывается ли брелок в компактный габарит до 35×35 мм?'
+        ]
+      },
+      'studio-core:mission-11': {
+        riddle: '«Печатать целый дом на 3D-принтере — это 5 часов, а вырезать из картона — 5 минут! Но картонные стены падают. Спроектируй маленькую 3D-подставку с пазом, которая удержит высокую картонную башню или героя!»',
+        grade23: 'Изучи шаблон «Паз для картона» или протестируй картон на «Калибраторе пазов». Настрой ширину паза (1.5–3.0 мм) и укрепи бока подставки контрфорсами (Слои 2–3).',
+        grade46: 'Протестируй картон на «Калибраторе пазов кружка», выбери точную ширину паза (1.5, 2.0, 2.5 или 3.0 мм с авто-допуском +0.2 мм и фаской) и создай подставку до 32×32 мм.',
+        steps: {
+          riddle: 'Как объединить быстрое макетирование из картона и точность 3D-печати в одном общем мегаполисе?',
+          design: 'Выбери ширину паза под свой картон, проверь наличие фаски на входе и укрепи боковые опоры Слоями 2–3.',
+          mono: 'Включи «🪨 1 Пластик» и поверни камеру сбоку («🔄 Сбоку 90°»), чтобы увидеть глубину канавки для картона!',
+          improve: 'Сделай широкие боковые ступеньки (Слои 2 и 3), чтобы подставка не опрокидывалась под весом картонной декорации.',
+          result: 'Вырежи из картона силуэт здания или персонажа и представь макет своей постройки!'
+        },
+        checklist: [
+          'Подобрана ли точная ширина паза под картон по калибратору?',
+          'Соединены ли оба бортика держателя общей подошвой и фаской?',
+          'Укладывается ли подставка в габарит до 32×32 мм?'
+        ]
+      },
+      'studio-core:mission-12': {
+        riddle: '«Может ли один сплошной неподвижный кусочек пластика показывать одну букву спереди (0°), а при повороте на 90° — совсем другой секретный символ? Проверь магию пересечения двух проекций!»',
+        grade23: 'Введи 1 или 2 символа (например, «ОК» в Слово 1 и «⚔👑» или «★!» в Слово 2) и по очереди нажимай кнопки «Ракурс 0°» и «Ракурс 90°».',
+        grade46: 'Спроектируй компактный двухсимвольный шифр (1–2 знака, воксель 2.2 мм, габарит ~28–32 мм), включи внутренние опоры под нависаниями и проверь читаемость обеих проекций в режиме «🪨 1 Пластик».',
+        steps: {
+          riddle: 'Как пересечение двух фигур позволяет спрятать два разных силуэта в одном объекте?',
+          design: 'Введи короткий код из 1–2 символов в «Слово 1» и «Слово 2» (длинные слова печатаются слишком долго!).',
+          mono: 'Включи «🪨 1 Пластик» и проверь ракурсы «👁️ Спереди (0°)» и «🔄 Сбоку (90°)».',
+          improve: 'Включи галочку «Внутренние столбики под нависающими вокселями букв» и уменьши воксель до 2.2 мм.',
+          result: 'Загадай друзьям загадку: покажи модель под углом 45°, чтобы они угадали оба спрятанных символа!'
+        },
+        checklist: [
+          'Соединены ли буквы общим пьедесталом и внутренними опорами?',
+          'Чётко ли читаются оба символа под углами 0° и 90° в 1 цвете?',
+          'Укладывается ли короткая иллюзия (1–2 символа) в габарит до 32×32 мм?'
+        ]
+      },
+      'studio-adventure-pack:adv_space_rocket': {
+        riddle: 'Какая ракета оставит понятный знак для команды на далёкой планете?',
+        grade23: 'Измени форму иллюминатора и не менее трёх клеточек корпуса. Начальный шаблон нужно изменить самостоятельно.',
+        grade46: 'Переделай контур и проверь, остались ли нос, крылья и корпус одним рельефом. Обоснуй одно инженерное решение.',
+        steps: {
+          riddle: 'Какая ракета оставит понятный знак для команды на далёкой планете?',
+          design: 'Измени форму иллюминатора и не менее трёх клеточек корпуса. Нарисуй свой ответ кистью.',
+          mono: 'Включи один цвет и проверь, читается ли ракета по силуэту.',
+          improve: 'Переделай контур и проверь, остались ли нос, крылья и корпус одним рельефом.',
+          result: 'Покажи, как широкий корпус и короткие крылья держатся вместе в сетке.'
+        },
+        checklist: [
+          'Соединены ли все активные клеточки в одну деталь?',
+          'Читается ли твоё собственное изменение в одном цвете?',
+          'Соответствует ли форма размеру до 28,8 × 28,8 × 7,2 мм?'
+        ]
+      },
+      'studio-adventure-pack:adv_space_rover': {
+        riddle: 'Как луноход может держаться на неровной поверхности Луны?',
+        grade23: 'Перемести один датчик и измени расположение не менее трёх клеточек колёс. Начальный шаблон нужно изменить самостоятельно.',
+        grade46: 'Измени расстояние между колёсами, сохранив соединение с корпусом. Обоснуй одно инженерное решение.',
+        steps: {
+          riddle: 'Как луноход может держаться на неровной поверхности Луны?',
+          design: 'Перемести один датчик и измени расположение не менее трёх клеточек колёс. Нарисуй свой ответ кистью.',
+          mono: 'В монохроме проверь, что колёса не слились с корпусом в одно пятно.',
+          improve: 'Измени расстояние между колёсами, сохранив соединение с корпусом.',
+          result: 'Сравни ширину опоры и положение датчика на исходном и собственном варианте.'
+        },
+        checklist: [
+          'Соединены ли все активные клеточки в одну деталь?',
+          'Читается ли твоё собственное изменение в одном цвете?',
+          'Соответствует ли форма размеру до 28,8 × 28,8 × 7,2 мм?'
+        ]
+      },
+      'studio-adventure-pack:adv_space_satellite': {
+        riddle: 'Какие части спутника собирают энергию, а какие передают сигнал?',
+        grade23: 'Измени узор обоих солнечных крыльев и обозначь центральный приёмник. Начальный шаблон нужно изменить самостоятельно.',
+        grade46: 'Придай крыльям симметрию или намеренно её нарушь, а затем объясни свой выбор. Обоснуй одно инженерное решение.',
+        steps: {
+          riddle: 'Какие части спутника собирают энергию, а какие передают сигнал?',
+          design: 'Измени узор обоих солнечных крыльев и обозначь центральный приёмник. Нарисуй свой ответ кистью.',
+          mono: 'Проверь одним цветом, что корпус и оба крыла остаются соединёнными.',
+          improve: 'Придай крыльям симметрию или намеренно её нарушь, а затем объясни свой выбор.',
+          result: 'Назови на модели панели, корпус и приёмник; покажи, как они соприкасаются.'
+        },
+        checklist: [
+          'Соединены ли все активные клеточки в одну деталь?',
+          'Читается ли твоё собственное изменение в одном цвете?',
+          'Соответствует ли форма размеру до 28,8 × 28,8 × 7,2 мм?'
+        ]
+      },
+      'studio-adventure-pack:adv_space_comet': {
+        riddle: 'Что поможет отличить ядро кометы от её длинного хвоста?',
+        grade23: 'Перестрой не менее трёх клеточек хвоста и добавь собственный блик ядра. Начальный шаблон нужно изменить самостоятельно.',
+        grade46: 'Создай две хвостовые полосы разной длины, не отрывая их от ядра. Обоснуй одно инженерное решение.',
+        steps: {
+          riddle: 'Что поможет отличить ядро кометы от её длинного хвоста?',
+          design: 'Перестрой не менее трёх клеточек хвоста и добавь собственный блик ядра. Нарисуй свой ответ кистью.',
+          mono: 'Посмотри на силуэт в одном цвете и найди направление хвоста.',
+          improve: 'Создай две хвостовые полосы разной длины, не отрывая их от ядра.',
+          result: 'Расскажи, какая полоса или фактура передаёт движение, а какая подчёркивает ядро.'
+        },
+        checklist: [
+          'Соединены ли все активные клеточки в одну деталь?',
+          'Читается ли твоё собственное изменение в одном цвете?',
+          'Соответствует ли форма размеру до 28,8 × 28,8 × 7,2 мм?'
+        ]
+      },
+      'studio-adventure-pack:adv_nature_leaf': {
+        riddle: 'Как жилки листа расходятся от середины к краю?',
+        grade23: 'Измени центральную жилку и нарисуй не менее двух боковых веточек. Начальный шаблон нужно изменить самостоятельно.',
+        grade46: 'Проложи жилки так, чтобы каждая касалась центральной и не отделяла край. Обоснуй одно инженерное решение.',
+        steps: {
+          riddle: 'Как жилки листа расходятся от середины к краю?',
+          design: 'Измени центральную жилку и нарисуй не менее двух боковых веточек. Нарисуй свой ответ кистью.',
+          mono: 'Проверь, видны ли веточки и в одном цвете, и по разнице высот.',
+          improve: 'Проложи жилки так, чтобы каждая касалась центральной и не отделяла край.',
+          result: 'Покажи центральную жилку и два места, где она поддерживает узор.'
+        },
+        checklist: [
+          'Соединены ли все активные клеточки в одну деталь?',
+          'Читается ли твоё собственное изменение в одном цвете?',
+          'Соответствует ли форма размеру до 28,8 × 28,8 × 7,2 мм?'
+        ]
+      },
+      'studio-adventure-pack:adv_nature_bee': {
+        riddle: 'Какие метки помогут узнать опылителя на цветочном маршруте?',
+        grade23: 'Измени порядок полос и высоту/цвет крыльев не менее чем в трёх клеточках. Начальный шаблон нужно изменить самостоятельно.',
+        grade46: 'Сделай крылья выразительными, а туловище и усики соединёнными с основной формой. Обоснуй одно инженерное решение.',
+        steps: {
+          riddle: 'Какие метки помогут узнать опылителя на цветочном маршруте?',
+          design: 'Измени порядок полос и высоту/цвет крыльев не менее чем в трёх клеточках. Нарисуй свой ответ кистью.',
+          mono: 'Проверь, что крылья не стали отдельными островками и силуэт остался узнаваемым.',
+          improve: 'Сделай крылья выразительными, а туловище и усики соединёнными с основной формой.',
+          result: 'Назови признаки опылителя, которые ты передал формой или рельефом.'
+        },
+        checklist: [
+          'Соединены ли все активные клеточки в одну деталь?',
+          'Читается ли твоё собственное изменение в одном цвете?',
+          'Соответствует ли форма размеру до 28,8 × 28,8 × 7,2 мм?'
+        ]
+      },
+      'studio-adventure-pack:adv_nature_mountain': {
+        riddle: 'Как обозначить снежную вершину и безопасную тропу на настольной карте?',
+        grade23: 'Перемести снежную шапку и обозначь не менее трёх клеточек тропы. Начальный шаблон нужно изменить самостоятельно.',
+        grade46: 'Измени профиль склона, но оставь широкую основу и единую карту-рельеф. Обоснуй одно инженерное решение.',
+        steps: {
+          riddle: 'Как обозначить снежную вершину и безопасную тропу на настольной карте?',
+          design: 'Перемести снежную шапку и обозначь не менее трёх клеточек тропы. Нарисуй свой ответ кистью.',
+          mono: 'Мысленно проведи маршрут от подножия к вершине и покажи его на силуэте.',
+          improve: 'Измени профиль склона, но оставь широкую основу и единую карту-рельеф.',
+          result: 'Покажи, как высота и форма склона отличают вершину от долины.'
+        },
+        checklist: [
+          'Соединены ли все активные клеточки в одну деталь?',
+          'Читается ли твоё собственное изменение в одном цвете?',
+          'Соответствует ли форма размеру до 28,8 × 28,8 × 7,2 мм?'
+        ]
+      },
+      'studio-adventure-pack:adv_nature_mushroom': {
+        riddle: 'Какой признак поможет игрокам найти гриб на карте леса?',
+        grade23: 'Переделай пятна на шляпке и измени не менее трёх клеточек. Начальный шаблон нужно изменить самостоятельно.',
+        grade46: 'Создай собственный узор шляпки, сохранив её соединение с ножкой. Обоснуй одно инженерное решение.',
+        steps: {
+          riddle: 'Какой признак поможет игрокам найти гриб на карте леса?',
+          design: 'Переделай пятна на шляпке и измени не менее трёх клеточек. Нарисуй свой ответ кистью.',
+          mono: 'Попроси соседа найти шляпку, ножку и основу, глядя на модель сбоку.',
+          improve: 'Создай собственный узор шляпки, сохранив её соединение с ножкой.',
+          result: 'Объясни, как узор помогает заметить гриб на игровой карте.'
+        },
+        checklist: [
+          'Соединены ли все активные клеточки в одну деталь?',
+          'Читается ли твоё собственное изменение в одном цвете?',
+          'Соответствует ли форма размеру до 28,8 × 28,8 × 7,2 мм?'
+        ]
+      },
+      'studio-adventure-pack:adv_city_house': {
+        riddle: 'Какой знак на доме легко заметить и прочитать с первого взгляда?',
+        grade23: 'Измени окна, дверь и хотя бы одну часть крыши. Начальный шаблон нужно изменить самостоятельно.',
+        grade46: 'Перестрой фасад так, чтобы окна не разрушили сплошную основу. Обоснуй одно инженерное решение.',
+        steps: {
+          riddle: 'Какой знак на доме легко заметить и прочитать с первого взгляда?',
+          design: 'Измени окна, дверь и хотя бы одну часть крыши. Нарисуй свой ответ кистью.',
+          mono: 'Проверь одним цветом, всё ли ещё узнаются крыша, дверь и стены.',
+          improve: 'Перестрой фасад так, чтобы окна не разрушили сплошную основу.',
+          result: 'Покажи полезную подсказку на фасаде и объясни её назначение.'
+        },
+        checklist: [
+          'Соединены ли все активные клеточки в одну деталь?',
+          'Читается ли твоё собственное изменение в одном цвете?',
+          'Соответствует ли форма размеру до 28,8 × 28,8 × 7,2 мм?'
+        ]
+      },
+      'studio-adventure-pack:adv_city_bridge': {
+        riddle: 'Где нужны опоры, чтобы настил моста имел путь к берегу?',
+        grade23: 'Измени арку и хотя бы одну опору моста. Начальный шаблон нужно изменить самостоятельно.',
+        grade46: 'Перестрой пролёт, сохранив соединение настила с опорами. Обоснуй одно инженерное решение.',
+        steps: {
+          riddle: 'Где нужны опоры, чтобы настил моста имел путь к берегу?',
+          design: 'Измени арку и хотя бы одну опору моста. Нарисуй свой ответ кистью.',
+          mono: 'Проследи пальцем путь от середины настила к обоим берегам.',
+          improve: 'Перестрой пролёт, сохранив соединение настила с опорами.',
+          result: 'Объясни, как опоры передают нагрузку от настила к земле.'
+        },
+        checklist: [
+          'Соединены ли все активные клеточки в одну деталь?',
+          'Читается ли твоё собственное изменение в одном цвете?',
+          'Соответствует ли форма размеру до 28,8 × 28,8 × 7,2 мм?'
+        ]
+      },
+      'studio-adventure-pack:adv_city_turbine': {
+        riddle: 'Как три лопасти могут касаться ступицы и оставаться одной моделью?',
+        grade23: 'Перемести одну лопасть и измени не менее трёх клеточек вокруг ступицы. Начальный шаблон нужно изменить самостоятельно.',
+        grade46: 'Измени направление лопастей, проверив каждое соединение со ступицей. Обоснуй одно инженерное решение.',
+        steps: {
+          riddle: 'Как три лопасти могут касаться ступицы и оставаться одной моделью?',
+          design: 'Перемести одну лопасть и измени не менее трёх клеточек вокруг ступицы. Нарисуй свой ответ кистью.',
+          mono: 'В монохроме проследи все три лопасти от кончика к центру.',
+          improve: 'Измени направление лопастей, проверив каждое соединение со ступицей.',
+          result: 'Покажи ступицу, лопасти и опору и назови их роли.'
+        },
+        checklist: [
+          'Соединены ли все активные клеточки в одну деталь?',
+          'Читается ли твоё собственное изменение в одном цвете?',
+          'Соответствует ли форма размеру до 28,8 × 28,8 × 7,2 мм?'
+        ]
+      },
+      'studio-adventure-pack:adv_city_sundial': {
+        riddle: 'Куда упадёт тень, если солнечный свет придёт с другой стороны?',
+        grade23: 'Измени направление тени и не менее трёх клеточек шкалы. Начальный шаблон нужно изменить самостоятельно.',
+        grade46: 'Перерисуй шкалу вокруг гномона и покажи другое направление света. Обоснуй одно инженерное решение.',
+        steps: {
+          riddle: 'Куда упадёт тень, если солнечный свет придёт с другой стороны?',
+          design: 'Измени направление тени и не менее трёх клеточек шкалы. Нарисуй свой ответ кистью.',
+          mono: 'Покрути модель и проверь, отличается ли тень от шкалы по высоте.',
+          improve: 'Перерисуй шкалу вокруг гномона и покажи другое направление света.',
+          result: 'Покажи гномон и тень и объясни, как изменил бы их направление фонарик.'
+        },
+        checklist: [
+          'Соединены ли все активные клеточки в одну деталь?',
+          'Читается ли твоё собственное изменение в одном цвете?',
+          'Соответствует ли форма размеру до 28,8 × 28,8 × 7,2 мм?'
+        ]
+      },
+      'studio-fun-engineering:ballista-bow': {
+        riddle: 'Изменится ли место приземления экранного снаряда, если сделать направляющую короче или длиннее?',
+        grade23: 'Выбери длину направляющей, нажми «Запустить» и посмотри, окажется ли шарик в кольцевой мишени.',
+        grade46: 'Предскажи результат для двух длин направляющей. Сравни экранные приземления и объясни, почему это демонстрация, а не измерение реальной дальности.',
+        steps: {
+          riddle: 'Найди V-образный лук, тетиву, направляющую и подвижную каретку.',
+          design: 'Измени длину направляющей и сначала назови, где, по-твоему, остановится экранный шарик.',
+          mono: 'Включи режим одного пластика. Остались ли выразительными лук, тетива и центральный канал?',
+          improve: 'Сравни короткую и длинную направляющие. Проверь, как меняется экранное место приземления относительно колец.',
+          result: 'Покажи две версии команде и объясни, почему анимация не доказывает силу, дальность или прочность напечатанной баллисты.'
+        },
+        checklist: [
+          'Соединены ли основа, лук и направляющая видимыми опорами или сплошными частями?',
+          'Узнаётся ли силуэт в режиме одного пластика?',
+          'Соответствуют ли габариты примерно 91 × 47 × 20 мм вместе с основой и подвижными деталями?'
+        ]
+      },
+      'studio-fun-engineering:frog-launcher': {
+        riddle: 'Как сместится экранный шарик, если удлинить язык-рычаг?',
+        grade23: 'Найди глаза и язык лягушки. Запусти шарик и проследи его путь к кольцевой мишени.',
+        grade46: 'Предскажи и сравни экранные результаты для короткого и длинного рычага. Объясни, почему это не измерение реального прыжка.',
+        steps: {
+          riddle: 'Рассмотри низкое тело, глаза, задние лапы и подвижный язык.',
+          design: 'Измени длину рычага и назови ожидаемое место приземления до запуска.',
+          mono: 'Переключись на один пластик. Читается ли силуэт лягушки без цветных деталей?',
+          improve: 'Сравни два значения длины и проверь, меняется ли экранное приземление.',
+          result: 'Объясни, почему анимация лягушачьего запуска не доказывает силу, дальность или прочность напечатанной модели.'
+        },
+        checklist: [
+          'Соединены ли основа, тело, опора и рычаг видимыми опорами или сплошными частями?',
+          'Узнаётся ли силуэт в режиме одного пластика?',
+          'Соответствуют ли габариты примерно 92 × 38 × 28 мм вместе с основой и подвижными деталями?'
+        ]
+      },
+      'studio-fun-engineering:trebuchet': {
+        riddle: 'Какая часть рычага длиннее — та, что несёт чашку, или та, что несёт противовес?',
+        grade23: 'Найди раму, длинное плечо, чашку и противовес. Проследи экранный полёт шарика.',
+        grade46: 'Предскажи результат для двух длин рычага. Объясни, почему анимация не измеряет энергию реального требушета.',
+        steps: {
+          riddle: 'Сравни длинное метательное плечо с коротким плечом противовеса.',
+          design: 'Измени длину рычага и перед запуском опиши, как ожидаешь увидеть движение чашки.',
+          mono: 'Включи один пластик. Можно ли различить треугольную раму, ось и противовес?',
+          improve: 'Запусти экранную модель дважды с разной длиной рычага и сравни приземления.',
+          result: 'Сделай вывод только об экранной модели: она не подтверждает реальную дальность, силу или прочность.'
+        },
+        checklist: [
+          'Соединены ли основа, треугольная рама, ось и рычаг видимыми опорами или сплошными частями?',
+          'Узнаётся ли силуэт в режиме одного пластика?',
+          'Соответствуют ли габариты примерно 102 × 32 × 52 мм вместе с основой и подвижными деталями?'
+        ]
+      },
+      'studio-fun-engineering:truss-bridge': {
+        riddle: 'Какие балки образуют треугольники вдоль боков моста?',
+        grade23: 'Найди дорожное полотно и боковые треугольники. Нажми «Запустить пробник» и следи за его маршрутом.',
+        grade46: 'Измени длину пролёта, сравни фермы и экранный маршрут. Пробник не измеряет грузоподъёмность моста.',
+        steps: {
+          riddle: 'Отыщи полотно, стойки и диагонали, соединённые в треугольники.',
+          design: 'Измени длину пролёта и предскажи, как изменится расстояние маршрута пробника.',
+          mono: 'Переключись на один пластик. Остаются ли заметными обе фермы и опоры?',
+          improve: 'Запусти пробник и проверь, проходит ли он вдоль полотна до противоположного края.',
+          result: 'Объясни, почему экранный маршрут не является проверкой нагрузки или прочности напечатанного моста.'
+        },
+        checklist: [
+          'Соединены ли полотно, стойки и диагонали ферм видимыми опорами или сплошными частями?',
+          'Узнаётся ли силуэт в режиме одного пластика?',
+          'Соответствуют ли габариты примерно 74 × 24 × 33 мм вместе с основой и подвижными деталями?'
+        ]
+      },
+      'studio-fun-engineering:arch-bridge': {
+        riddle: 'Как подвесы связывают дугу с ровным полотном?',
+        grade23: 'Найди обе арки, подвесы и полотно. Проследи за экранным пробником.',
+        grade46: 'Сравни арочную форму с мостом из ферм. Измени пролёт и проверь маршрут, помня, что он не измеряет прочность.',
+        steps: {
+          riddle: 'Рассмотри арку под полотном и короткие вертикальные подвесы.',
+          design: 'Измени длину пролёта и предскажи, как удлинится маршрут пробника.',
+          mono: 'В режиме одного пластика проверь, читаются ли две дуги, подвесы и полотно.',
+          improve: 'Запусти пробник вдоль полотна. Сравни форму этого моста с треугольными фермами.',
+          result: 'Объясни, что эта анимация показывает только маршрут, а не грузоподъёмность или прочность конструкции.'
+        },
+        checklist: [
+          'Соединены ли полотно, опоры, арки и подвесы видимыми опорами или сплошными частями?',
+          'Узнаётся ли силуэт в режиме одного пластика?',
+          'Соответствуют ли габариты примерно 74 × 25 × 33 мм вместе с основой и подвижными деталями?'
+        ]
+      },
+      'studio-fun-engineering:balance-dragon': {
+        riddle: 'Как вес на концах и длина крыльев изменят реакцию дракона на условный толчок?',
+        grade23: 'Найди точку опоры и концы крыльев. Запусти экранную проверку и посмотри, куда оседает дракон.',
+        grade46: 'Предскажи реакцию для двух сочетаний веса и размаха. Сравни экранный наклон, не считая его измерением реальной устойчивости.',
+        steps: {
+          riddle: 'Найди нос-точку опоры, туловище и две взвешенные оконечности крыльев.',
+          design: 'Измени вес или размах и до запуска спрогнозируй величину экранного наклона.',
+          mono: 'Переключись на один пластик. Читаются ли голова, туловище, крылья и точка опоры?',
+          improve: 'Запусти условный толчок для двух наборов параметров и сравни, как быстро и под каким углом оседает модель.',
+          result: 'Объясни, что реакция является учебной анимацией, а не доказательством устойчивости, силы или прочности напечатанной детали.'
+        },
+        checklist: [
+          'Соединены ли туловище, крылья и центральная точка опоры видимыми опорами или сплошными частями?',
+          'Узнаётся ли силуэт в режиме одного пластика?',
+          'Соответствуют ли габариты примерно 84 × 88 × 27 мм вместе с основой и подвижными деталями?'
+        ]
+      },
+      'studio-fun-engineering:balance-owl': {
+        riddle: 'Изменится ли экранная реакция совы, если добавить вес на концах более длинных крыльев?',
+        grade23: 'Найди уши, крылья и центральный выступ. Запусти экранную проверку и проследи за совой.',
+        grade46: 'Сравни реакцию совы на два набора веса и размаха. Это модельный наклон, а не измерение реального равновесия.',
+        steps: {
+          riddle: 'Отыщи уши-перья, широкую голову, крылья и лапы.',
+          design: 'Измени вес на концах или размах и спрогнозируй реакцию до запуска.',
+          mono: 'Переключись на один пластик. Узнаётся ли сова по широким крыльям и ушам?',
+          improve: 'Сравни два запуска с разным весом или размахом и назови, как изменился установившийся наклон.',
+          result: 'Объясни, почему условный толчок не доказывает реальную устойчивость или прочность напечатанной совы.'
+        },
+        checklist: [
+          'Соединены ли тело, крылья и центральная точка опоры видимыми опорами или сплошными частями?',
+          'Узнаётся ли силуэт в режиме одного пластика?',
+          'Соответствуют ли габариты примерно 84 × 88 × 27 мм вместе с основой и подвижными деталями?'
+        ]
+      },
+      'studio-fun-engineering:balance-turtle': {
+        riddle: 'Как разнесённые концы лап и дополнительный вес изменят модельную реакцию черепахи?',
+        grade23: 'Найди панцирь, лапы и точку опоры. Запусти экранную проверку и проследи за наклоном.',
+        grade46: 'Предскажи и сравни реакцию для двух сочетаний веса и размаха. Это не измерение настоящей устойчивости.',
+        steps: {
+          riddle: 'Рассмотри низкий панцирь, четыре лапы и центральную точку опоры.',
+          design: 'Измени вес на концах или размах и спрогнозируй наклон до запуска.',
+          mono: 'Включи один пластик. Читаются ли панцирь, лапы и выступ без цвета?',
+          improve: 'Запусти два набора параметров и сравни, как меняется наклон модели после толчка.',
+          result: 'Сделай вывод об экранной анимации, не приписывая ей доказательства прочности или устойчивости напечатанной черепахи.'
+        },
+        checklist: [
+          'Соединены ли панцирь, лапы и центральная точка опоры видимыми опорами или сплошными частями?',
+          'Узнаётся ли силуэт в режиме одного пластика?',
+          'Соответствуют ли габариты примерно 84 × 88 × 27 мм вместе с основой и подвижными деталями?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_compass_treasure_map': {
+        riddle: 'Команда нашла старую карту с компасом, развилкой и кладом. По какой тропе ты проведёшь путешественника?',
+        grade23: 'Кистью измени не менее трёх клеточек маршрута. Оставь компас вверху, а тропу — соединённой с кладом X.',
+        grade46: 'Создай основную тропу и короткую ложную ветку. Сравни их длину и докажи, что все части рельефа касаются соседних клеточек.',
+        steps: {
+          riddle: 'Где путешественник может свернуть не туда? Найди компас, развилку и клад на карте.',
+          design: 'Нарисуй маршрут от компаса к X; добавь одну ветку, которая возвращается или ведёт в тупик.',
+          mono: 'Включи «🪨 1 Пластик»: можно ли отличить компас, маршрут и X только по рельефу?',
+          improve: 'Убери изолированные клеточки и сделай повороты тропы достаточно широкими для чтения сверху.',
+          result: 'Передай карту партнёру: пусть он проследит правильный путь и объяснит, по каким признакам нашёл клад.'
+        },
+        checklist: [
+          'Узнаются ли компас и клад X в одном цвете?',
+          'Ведёт ли основная тропа от компаса к кладу?',
+          'Соединены ли тропа, развилка и все рельефные детали?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_fossil_fern': {
+        riddle: 'Какой узор подскажет, что эта окаменелость когда-то была растением?',
+        grade23: 'Добавь или убери три листочка, чтобы папоротник стал похож на собственную находку.',
+        grade46: 'Измени ритм парных листочков и сравни, как он влияет на направление роста папоротника.',
+        steps: {
+          riddle: 'Найди главную жилку и ответвления на отпечатке.',
+          design: 'Нарисуй собственные листочки по обе стороны жилки.',
+          mono: 'Проверь, видны ли веер и жилка в одном цвете.',
+          improve: 'Соедини листочки с жилкой и убери лишние выступы.',
+          result: 'Покажи партнёру, где рос папоротник и какой признак помог его узнать.'
+        },
+        checklist: [
+          'Соединены ли все видимые части модели со сплошной основой?',
+          'Узнаётся ли «🌿 Отпечаток древнего папоротника» в одном цвете?',
+          'Укладывается ли модель в пределы до 28,8 × 28,8 × 7,2 мм со всеми деталями и креплением?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_dinosaur_track': {
+        riddle: 'Какой ящер оставил этот след: быстрый или тяжёлый?',
+        grade23: 'Удлини один палец и измени три клеточки следа.',
+        grade46: 'Сделай два варианта лапы и сравни, как пропорции пальцев меняют впечатление о движении.',
+        steps: {
+          riddle: 'Найди три пальца и подушечку лапы.',
+          design: 'Перестрой отпечаток для быстрого или тяжёлого шага.',
+          mono: 'Проверь, можно ли посчитать пальцы в одном цвете.',
+          improve: 'Соедини каждый палец с подушечкой.',
+          result: 'Сравни два следа и объясни, какой кажется более широким шагом.'
+        },
+        checklist: [
+          'Соединены ли все видимые части модели со сплошной основой?',
+          'Узнаётся ли «🦖 След трёхпалого ящера» в одном цвете?',
+          'Укладывается ли модель в пределы до 28,8 × 28,8 × 7,2 мм со всеми деталями и креплением?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_ammonite_spiral': {
+        riddle: 'Как проследить путь раковины от самой древней камеры до внешнего ребра?',
+        grade23: 'Добавь три клеточки к завитку и покажи, куда он растёт.',
+        grade46: 'Перестрой спираль и сравни количество поворотов и ширину её камер.',
+        steps: {
+          riddle: 'Найди центр и край раковины.',
+          design: 'Продолжи путь по камерам изнутри наружу.',
+          mono: 'Убедись, что спираль видна без цвета.',
+          improve: 'Сделай промежутки между витками читаемыми и не разрывай ребро.',
+          result: 'Проследи пальцем путь от центра и объясни, где раковина расширяется.'
+        },
+        checklist: [
+          'Соединены ли все видимые части модели со сплошной основой?',
+          'Узнаётся ли «🐚 Спираль аммонита» в одном цвете?',
+          'Укладывается ли модель в пределы до 28,8 × 28,8 × 7,2 мм со всеми деталями и креплением?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_crystal_cave': {
+        riddle: 'Какой поворот приведёт искателя к кристаллам, а какой заставит его вернуться?',
+        grade23: 'Перенеси один кристалл и измени три клеточки маршрута.',
+        grade46: 'Создай основной ход и короткую ложную ветку, а затем сравни длину путей.',
+        steps: {
+          riddle: 'Найди вход, поворот и кристаллы.',
+          design: 'Нарисуй маршрут от входа к самой высокой вершине кристалла.',
+          mono: 'Проверь, отличаются ли проход и кристаллы по высоте.',
+          improve: 'Убери изолированные клеточки и сделай поворот тропы широким.',
+          result: 'Передай пещеру партнёру, чтобы он нашёл главный кристалл по твоим подсказкам.'
+        },
+        checklist: [
+          'Соединены ли все видимые части модели со сплошной основой?',
+          'Узнаётся ли «💎 Тайная кристальная пещера» в одном цвете?',
+          'Укладывается ли модель в пределы до 28,8 × 28,8 × 7,2 мм со всеми деталями и креплением?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_cardboard_house': {
+        riddle: 'Какие детали помогут узнать домик даже без крыши другого цвета?',
+        grade23: 'Измени дверь и одно окно, добавив дому собственную подсказку.',
+        grade46: 'Перестрой фасад так, чтобы проёмы не разделили стену на отдельные части.',
+        steps: {
+          riddle: 'Найди крышу, окна и дверь.',
+          design: 'Измени фасад и добавь один заметный признак жильца.',
+          mono: 'Проверь, читается ли фасад одним цветом.',
+          improve: 'Соедини крышу и стены, оставив окна выразительными.',
+          result: 'Покажи, как друг может узнать твой дом по силуэту.'
+        },
+        checklist: [
+          'Соединены ли все видимые части модели со сплошной основой?',
+          'Узнаётся ли «🏠 Дом с тайными окнами» в одном цвете?',
+          'Укладывается ли модель в пределы до 28,8 × 28,8 × 7,2 мм со всеми деталями и креплением?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_river_bridge': {
+        riddle: 'Где поставить опоры, чтобы настил соединил берега и оставил заметный пролёт?',
+        grade23: 'Перемести одну опору и измени форму настила.',
+        grade46: 'Создай два пролёта с разным расстоянием между опорами и сравни их силуэты.',
+        steps: {
+          riddle: 'Найди настил, пролёт и две опоры.',
+          design: 'Перестрой один пролёт и покажи путь от берега к берегу.',
+          mono: 'Проверь, видны ли опоры в одном цвете.',
+          improve: 'Соедини настил с обеими опорами.',
+          result: 'Сравни версии моста и объясни, как изменилось место опор.'
+        },
+        checklist: [
+          'Соединены ли все видимые части модели со сплошной основой?',
+          'Узнаётся ли «🌉 Мост через реку» в одном цвете?',
+          'Укладывается ли модель в пределы до 28,8 × 28,8 × 7,2 мм со всеми деталями и креплением?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_lighthouse_island': {
+        riddle: 'С какой стороны должен светить маяк, чтобы провести корабль между скалами?',
+        grade23: 'Перенеси луч на другую сторону и измени берег острова.',
+        grade46: 'Сделай два направления сигнала и объясни, какой поворот башни их обозначает.',
+        steps: {
+          riddle: 'Найди башню, луч и край острова.',
+          design: 'Перестрой луч, чтобы он указывал новый проход.',
+          mono: 'Проверь, читается ли луч благодаря рельефу.',
+          improve: 'Соедини башню с островом и не закрой окошко.',
+          result: 'Покажи новый сигнал партнёру и объясни, куда он ведёт корабль.'
+        },
+        checklist: [
+          'Соединены ли все видимые части модели со сплошной основой?',
+          'Узнаётся ли «🗼 Маяк на скалистом острове» в одном цвете?',
+          'Укладывается ли модель в пределы до 28,8 × 28,8 × 7,2 мм со всеми деталями и креплением?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_owl_mask': {
+        riddle: 'Какое изменение глаз сделает сову внимательной, а какое — удивлённой?',
+        grade23: 'Перемести один глаз и измени клюв, чтобы нарисовать новое настроение.',
+        grade46: 'Сделай два выражения совы и сравни, какие рельефные признаки передают эмоцию.',
+        steps: {
+          riddle: 'Найди глаза, ушки и клюв маски.',
+          design: 'Перестрой глаза или клюв, чтобы изменить настроение.',
+          mono: 'Проверь, видна ли разница между выражениями в одном цвете.',
+          improve: 'Соедини клюв с маской и оставь промежуток между глазами.',
+          result: 'Попроси партнёра угадать настроение без названия модели.'
+        },
+        checklist: [
+          'Соединены ли все видимые части модели со сплошной основой?',
+          'Узнаётся ли «🦉 Совиная маска-наблюдательница» в одном цвете?',
+          'Укладывается ли модель в пределы до 28,8 × 28,8 × 7,2 мм со всеми деталями и креплением?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_fox_mask': {
+        riddle: 'Как форма щёк и глаз меняет настроение лисьей маски?',
+        grade23: 'Измени три клеточки вокруг глаз и нарисуй другое выражение.',
+        grade46: 'Сравни широкую и узкую мордочку и объясни, как она влияет на силуэт.',
+        steps: {
+          riddle: 'Найди треугольные уши, глаза и узкую мордочку.',
+          design: 'Перерисуй глаза или щёки для другого настроения.',
+          mono: 'Проверь, видна ли лиса без оранжевого цвета.',
+          improve: 'Сохрани цельный контур от ушей до носа.',
+          result: 'Покажи две версии и попроси партнёра описать их характеры.'
+        },
+        checklist: [
+          'Соединены ли все видимые части модели со сплошной основой?',
+          'Узнаётся ли «🦊 Хитрая маска лисы» в одном цвете?',
+          'Укладывается ли модель в пределы до 28,8 × 28,8 × 7,2 мм со всеми деталями и креплением?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_cat_whiskers': {
+        riddle: 'Как усы подсказывают, что кот насторожился или радуется?',
+        grade23: 'Измени направление трёх усов и добавь коту своё настроение.',
+        grade46: 'Создай парные выражения, сравнивая симметричные и асимметричные усы.',
+        steps: {
+          riddle: 'Найди уши, глаза и по три уса с каждой стороны.',
+          design: 'Перестрой усы и щёки для нового настроения.',
+          mono: 'Проверь, остались ли усы заметными в одном цвете.',
+          improve: 'Соедини усы со щеками и оставь глаза выразительными.',
+          result: 'Сравни симметричное и асимметричное выражения.'
+        },
+        checklist: [
+          'Соединены ли все видимые части модели со сплошной основой?',
+          'Узнаётся ли «🐱 Кошачья маска с усами» в одном цвете?',
+          'Укладывается ли модель в пределы до 28,8 × 28,8 × 7,2 мм со всеми деталями и креплением?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_robot_face': {
+        riddle: 'Какие детали подскажут, что этот робот — разведчик, помощник или шутник?',
+        grade23: 'Перемести кнопку или измени улыбку, чтобы придумать роль робота.',
+        grade46: 'Сделай две роли с разным расположением индикаторов и сравни их силуэты.',
+        steps: {
+          riddle: 'Найди антенну, индикаторы и рот робота.',
+          design: 'Перестрой кнопки и выражение под новую роль.',
+          mono: 'Проверь, читаются ли кнопки и улыбка одним цветом.',
+          improve: 'Соедини антенну с головой и выровняй панель.',
+          result: 'Покажи партнёру робота и попроси угадать его новую роль.'
+        },
+        checklist: [
+          'Соединены ли все видимые части модели со сплошной основой?',
+          'Узнаётся ли «🤖 Робот с кнопочной улыбкой» в одном цвете?',
+          'Укладывается ли модель в пределы до 28,8 × 28,8 × 7,2 мм со всеми деталями и креплением?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_octopus_face': {
+        riddle: 'Какой изгиб щупалец покажет, что осьминог плывёт, а какой — что машет?',
+        grade23: 'Согни два щупальца и добавь осьминогу весёлый взгляд.',
+        grade46: 'Создай две позы с разными изгибами и сравни, куда движется силуэт.',
+        steps: {
+          riddle: 'Найди голову, глаза и щупальца.',
+          design: 'Перестрой щупальца для позы плавания или приветствия.',
+          mono: 'Проверь, отделяются ли щупальца от головы рельефом.',
+          improve: 'Соедини каждое щупальце с головой.',
+          result: 'Покажи две позы партнёру и попроси угадать движение.'
+        },
+        checklist: [
+          'Соединены ли все видимые части модели со сплошной основой?',
+          'Узнаётся ли «🐙 Осьминог с волнистыми руками» в одном цвете?',
+          'Укладывается ли модель в пределы до 28,8 × 28,8 × 7,2 мм со всеми деталями и креплением?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_big_dipper': {
+        riddle: 'Как изменение одной звезды изменит знакомый узор созвездия?',
+        grade23: 'Перемести одну звезду и нарисуй к ней новую линию.',
+        grade46: 'Сохрани семь звёзд, но измени связи и сравни полученные созвездия.',
+        steps: {
+          riddle: 'Найди чашу ковша и длинную ручку.',
+          design: 'Перестрой связь между звёздами или передвинь одну из них.',
+          mono: 'Проверь, отличается ли каждая звезда высотой от линии.',
+          improve: 'Соедини звёзды без разрывов и сохрани читаемые промежутки.',
+          result: 'Попроси партнёра найти старую или новую форму созвездия.'
+        },
+        checklist: [
+          'Соединены ли все видимые части модели со сплошной основой?',
+          'Узнаётся ли «✨ Созвездие Большой Медведицы» в одном цвете?',
+          'Укладывается ли модель в пределы до 28,8 × 28,8 × 7,2 мм со всеми деталями и креплением?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_classroom_rocket': {
+        riddle: 'Какая форма крыльев поможет отличить ракету исследователя от спасательной?',
+        grade23: 'Измени форму крыльев и перемести след двигателя.',
+        grade46: 'Создай два профиля ракеты и сравни, как их силуэты показывают разные миссии.',
+        steps: {
+          riddle: 'Найди нос, иллюминатор, крылья и двигатель.',
+          design: 'Измени крылья для новой придуманной миссии.',
+          mono: 'Проверь, читаются ли окно и крылья без цвета.',
+          improve: 'Соедини крылья с корпусом и двигателем.',
+          result: 'Объясни, чем отличаются силуэты двух миссий.'
+        },
+        checklist: [
+          'Соединены ли все видимые части модели со сплошной основой?',
+          'Узнаётся ли «🚀 Ракета исследователя» в одном цвете?',
+          'Укладывается ли модель в пределы до 28,8 × 28,8 × 7,2 мм со всеми деталями и креплением?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_comet_trail': {
+        riddle: 'Как хвост подскажет, куда летит комета?',
+        grade23: 'Поверни хвост в другую сторону и измени несколько клеточек.',
+        grade46: 'Сравни длинный прямой и короткий изогнутый хвост и объясни разницу направлений.',
+        steps: {
+          riddle: 'Найди звёздную голову и две пряди хвоста.',
+          design: 'Перестрой хвост, чтобы комета полетела в другую сторону.',
+          mono: 'Проверь, видно ли направление без цветовой подсказки.',
+          improve: 'Соедини хвост с головой и раздели две пряди.',
+          result: 'Покажи партнёру комету и попроси определить направление её полёта.'
+        },
+        checklist: [
+          'Соединены ли все видимые части модели со сплошной основой?',
+          'Узнаётся ли «☄️ Комета с волнистым хвостом» в одном цвете?',
+          'Укладывается ли модель в пределы до 28,8 × 28,8 × 7,2 мм со всеми деталями и креплением?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_crescent_sky': {
+        riddle: 'Как сделать серп тонким или широким, не потеряв форму месяца?',
+        grade23: 'Измени ширину серпа и передвинь одну звезду.',
+        grade46: 'Сравни две фазы и объясни, какая часть луны стала видимой.',
+        steps: {
+          riddle: 'Найди внешнюю дугу месяца и звёзды.',
+          design: 'Перестрой серп для другой фазы.',
+          mono: 'Проверь, отличается ли месяц от звёзд высотой.',
+          improve: 'Оставь дугу сплошной и сделай звёзды отдельными выразительными знаками.',
+          result: 'Сравни две фазы и покажи, где серп стал шире.'
+        },
+        checklist: [
+          'Соединены ли все видимые части модели со сплошной основой?',
+          'Узнаётся ли «🌙 Месяц и звёздные окошки» в одном цвете?',
+          'Укладывается ли модель в пределы до 28,8 × 28,8 × 7,2 мм со всеми деталями и креплением?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_switchback_mountain': {
+        riddle: 'Какой маршрут длиннее: прямой склон или тропа с перевалами?',
+        grade23: 'Перенеси один поворот и добавь отметку у вершины.',
+        grade46: 'Построй короткий и извилистый маршруты и сравни количество поворотов.',
+        steps: {
+          riddle: 'Найди подножие, повороты и вершину.',
+          design: 'Нарисуй тропу от подножия к перевалу.',
+          mono: 'Проверь, отделяется ли тропа от склона высотой.',
+          improve: 'Соедини все участки маршрута и оставь вершину выразительной.',
+          result: 'Сравни два пути и назови маршрут с большим количеством поворотов.'
+        },
+        checklist: [
+          'Соединены ли все видимые части модели со сплошной основой?',
+          'Узнаётся ли «⛰️ Тропа на гору с перевалом» в одном цвете?',
+          'Укладывается ли модель в пределы до 28,8 × 28,8 × 7,2 мм со всеми деталями и креплением?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_bee_flower': {
+        riddle: 'Как расположить пчелу, чтобы было видно, на каком цветке она собирает нектар?',
+        grade23: 'Передвинь пчелу к другому лепестку и перерисуй крылышки.',
+        grade46: 'Создай две позы пчелы возле цветка и сравни их соединения и силуэты.',
+        steps: {
+          riddle: 'Найди пчелу, лепестки, центр и стебель.',
+          design: 'Перемести пчелу к другой части цветка.',
+          mono: 'Убедись, что крылья и лепестки читаются без цвета.',
+          improve: 'Соедини лепестки с центром, а стебель — с цветком.',
+          result: 'Покажи, где пчела касается цветка в двух вариантах.'
+        },
+        checklist: [
+          'Соединены ли все видимые части модели со сплошной основой?',
+          'Узнаётся ли «🐝 Пчела на шестилепестковом цветке» в одном цвете?',
+          'Укладывается ли модель в пределы до 28,8 × 28,8 × 7,2 мм со всеми деталями и креплением?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_dragon_shield': {
+        riddle: 'Какой знак покажет, что этот щит принадлежит хранителю драконов?',
+        grade23: 'Измени центральный знак и добавь щиту собственный символ.',
+        grade46: 'Создай эмблему с симметричными рогами и объясни, какие части должны остаться парными.',
+        steps: {
+          riddle: 'Найди край щита, рога и центральный знак.',
+          design: 'Перестрой знак и чешую для нового хранителя.',
+          mono: 'Проверь, заметны ли символ и рога одним цветом.',
+          improve: 'Сохрани сплошной край щита и соедини рога с верхней частью.',
+          result: 'Покажи эмблему партнёру и объясни её новый характер.'
+        },
+        checklist: [
+          'Соединены ли все видимые части модели со сплошной основой?',
+          'Узнаётся ли «🐉 Щит хранителя драконов» в одном цвете?',
+          'Укладывается ли модель в пределы до 28,8 × 28,8 × 7,2 мм со всеми деталями и креплением?'
+        ]
+      },
+      'studio-fun-discoveries:character-iron-mole': {
+        riddle: 'Кроту нужно проложить туннель и добраться до камушка. Какие форма носа и широкие передние лапы помогут копать?',
+        grade23: 'Измени массивность тела и масштаб головы. Покажи более широкий перед и длинный нос.',
+        grade46: 'Сделай две версии с разной массивностью тела и масштабом головы. Сравни, как вытянутое тело, нос и передние лапы меняют силуэт для узкого или широкого туннеля.',
+        steps: {
+          riddle: 'Найди в модели четыре лапы, широкий нос-лопату и плоский хвост.',
+          design: 'Измени массивность туловища, а затем подбери масштаб головы для своего туннеля.',
+          mono: 'Включи «🪨 1 Пластик»: узнаётся ли крот по вытянутому телу, носу и большим передним лапам?',
+          improve: 'Сравни два значения ползунков и проверь, как меняется нос относительно туловища.',
+          result: 'Покажи обе версии напарнику. Пусть он выберет крота для узкого или широкого туннеля и объяснит выбор.'
+        },
+        checklist: [
+          'Соединены ли все четыре лапы с телом и касаются ли они подставки?',
+          'Узнаётся ли крот в одном цвете по вытянутому телу, носу и хвосту?',
+          'Соответствуют ли габариты модели вместе с подставкой целевому размеру 54 × 28 × 48 мм?'
+        ]
+      },
+      'studio-fun-discoveries:optical-mountain-sailboat': {
+        riddle: 'Как одна фигура может иметь две вершины спереди и парус сбоку?',
+        grade23: 'Переключи «Диагональ» и «Ряд», а затем нажми «Спереди (0°)» и «Сбоку (90°)». Найди парус, мачту и корпус.',
+        grade46: 'Предскажи, как перенос паруса и вершин изменит два силуэта. Проверь их в одном цвете и объясни, где проходит общая опорная колонна.',
+        steps: {
+          riddle: 'Предскажи, что увидишь спереди, а что — сбоку.',
+          design: 'Переключи раскладку: в «Диагональ» парус слева, в «Ряд» — справа.',
+          mono: 'Включи «🪨 1 Пластик» и проверь ракурсы 0° и 90°.',
+          improve: 'Переключи раскладку ещё раз и проверь, как сместились вершины и парус.',
+          result: 'Покажи модель партнёру сбоку, не называя формы. Пусть он повернёт её и угадает обе проекции.'
+        },
+        checklist: [
+          'Соединены ли воксельные части между собой и с общей опорой на подставке?',
+          'Узнаются ли в одном цвете две вершины спереди и парус, мачта и корпус сбоку?',
+          'Укладываются ли модель и подставка в целевые габариты примерно 29 × 33 × 29 мм?'
+        ]
+      },
+      'studio-fun-discoveries:character-owl_scout': {
+        riddle: 'Как сова может лететь сквозь узкую пещеру и видеть путь впереди?',
+        grade23: 'Измени оба ползунка и покажи, как изменился силуэт. Оставь видимыми все части, касающиеся подставки.',
+        grade46: 'Создай две версии с разным масштабом головы и массивностью тела. Объясни, как каждая пропорция усиливает роль персонажа в истории.',
+        steps: {
+          riddle: 'Найди широкие крылья и высокую голову. Какая форма поможет сове пролететь между скалами?',
+          design: 'Измени массивность тела, затем масштаб головы. Посмотри на модель спереди и сбоку.',
+          mono: 'Включи «🪨 1 Пластик» и проверь, читаются ли главная форма и опорные части без цветов.',
+          improve: 'Сравни исходные и новые пропорции. Убедись, что лапы, крылья или другие опорные части касаются основы.',
+          result: 'Покажи две версии партнёру и попроси определить, какая лучше передаёт роль персонажа.'
+        },
+        checklist: [
+          'Соединены ли все лапы, крылья и другие нижние части с телом и касаются ли подставки?',
+          'Узнаётся ли задуманный персонаж в одном цвете по его силуэту?',
+          'Соответствуют ли габариты модели вместе с подставкой указанному целевому размеру?'
+        ]
+      },
+      'studio-fun-discoveries:character-shell_turtle': {
+        riddle: 'Какая форма поможет черепахе пройти между камнями и защитить спину?',
+        grade23: 'Измени оба ползунка и покажи, как изменился силуэт. Оставь видимыми все части, касающиеся подставки.',
+        grade46: 'Создай две версии с разным масштабом головы и массивностью тела. Объясни, как каждая пропорция усиливает роль персонажа в истории.',
+        steps: {
+          riddle: 'Найди широкий панцирь, четыре лапы и голову впереди. Проверь, что лапы стоят на подставке.',
+          design: 'Измени массивность тела, затем масштаб головы. Посмотри на модель спереди и сбоку.',
+          mono: 'Включи «🪨 1 Пластик» и проверь, читаются ли главная форма и опорные части без цветов.',
+          improve: 'Сравни исходные и новые пропорции. Убедись, что лапы, крылья или другие опорные части касаются основы.',
+          result: 'Покажи две версии партнёру и попроси определить, какая лучше передаёт роль персонажа.'
+        },
+        checklist: [
+          'Соединены ли все лапы, крылья и другие нижние части с телом и касаются ли подставки?',
+          'Узнаётся ли задуманный персонаж в одном цвете по его силуэту?',
+          'Соответствуют ли габариты модели вместе с подставкой указанному целевому размеру?'
+        ]
+      },
+      'studio-fun-discoveries:character-longneck_helper': {
+        riddle: 'Как персонаж достанет флажок с высокой ветки, не потеряв равновесия?',
+        grade23: 'Измени оба ползунка и покажи, как изменился силуэт. Оставь видимыми все части, касающиеся подставки.',
+        grade46: 'Создай две версии с разным масштабом головы и массивностью тела. Объясни, как каждая пропорция усиливает роль персонажа в истории.',
+        steps: {
+          riddle: 'Сравни длинную шею с короткими ногами. Посмотри, как основа поддерживает высокую фигуру.',
+          design: 'Измени массивность тела, затем масштаб головы. Посмотри на модель спереди и сбоку.',
+          mono: 'Включи «🪨 1 Пластик» и проверь, читаются ли главная форма и опорные части без цветов.',
+          improve: 'Сравни исходные и новые пропорции. Убедись, что лапы, крылья или другие опорные части касаются основы.',
+          result: 'Покажи две версии партнёру и попроси определить, какая лучше передаёт роль персонажа.'
+        },
+        checklist: [
+          'Соединены ли все лапы, крылья и другие нижние части с телом и касаются ли подставки?',
+          'Узнаётся ли задуманный персонаж в одном цвете по его силуэту?',
+          'Соответствуют ли габариты модели вместе с подставкой указанному целевому размеру?'
+        ]
+      },
+      'studio-fun-discoveries:character-spring_frog': {
+        riddle: 'Какие широкие ноги помогут лягушке перепрыгнуть через ручей?',
+        grade23: 'Измени оба ползунка и покажи, как изменился силуэт. Оставь видимыми все части, касающиеся подставки.',
+        grade46: 'Создай две версии с разным масштабом головы и массивностью тела. Объясни, как каждая пропорция усиливает роль персонажа в истории.',
+        steps: {
+          riddle: 'Найди широкие задние бёдра и расставленные передние лапы. Убедись, что все четыре касаются основы.',
+          design: 'Измени массивность тела, затем масштаб головы. Посмотри на модель спереди и сбоку.',
+          mono: 'Включи «🪨 1 Пластик» и проверь, читаются ли главная форма и опорные части без цветов.',
+          improve: 'Сравни исходные и новые пропорции. Убедись, что лапы, крылья или другие опорные части касаются основы.',
+          result: 'Покажи две версии партнёру и попроси определить, какая лучше передаёт роль персонажа.'
+        },
+        checklist: [
+          'Соединены ли все лапы, крылья и другие нижние части с телом и касаются ли подставки?',
+          'Узнаётся ли задуманный персонаж в одном цвете по его силуэту?',
+          'Соответствуют ли габариты модели вместе с подставкой указанному целевому размеру?'
+        ]
+      },
+      'studio-fun-discoveries:character-antenna_crab': {
+        riddle: 'Как краб подаст сигнал друзьям и одновременно пройдёт через узкую щель?',
+        grade23: 'Измени оба ползунка и покажи, как изменился силуэт. Оставь видимыми все части, касающиеся подставки.',
+        grade46: 'Создай две версии с разным масштабом головы и массивностью тела. Объясни, как каждая пропорция усиливает роль персонажа в истории.',
+        steps: {
+          riddle: 'Найди шесть боковых ног, две клешни и высокую антенну. Проследи, как ноги опираются на подставку.',
+          design: 'Измени массивность тела, затем масштаб головы. Посмотри на модель спереди и сбоку.',
+          mono: 'Включи «🪨 1 Пластик» и проверь, читаются ли главная форма и опорные части без цветов.',
+          improve: 'Сравни исходные и новые пропорции. Убедись, что лапы, крылья или другие опорные части касаются основы.',
+          result: 'Покажи две версии партнёру и попроси определить, какая лучше передаёт роль персонажа.'
+        },
+        checklist: [
+          'Соединены ли все лапы, крылья и другие нижние части с телом и касаются ли подставки?',
+          'Узнаётся ли задуманный персонаж в одном цвете по его силуэту?',
+          'Соответствуют ли габариты модели вместе с подставкой указанному целевому размеру?'
+        ]
+      },
+      'studio-fun-discoveries:character-seed_glider': {
+        riddle: 'Как семя-планер замедлит падение между высокими деревьями?',
+        grade23: 'Измени оба ползунка и покажи, как изменился силуэт. Оставь видимыми все части, касающиеся подставки.',
+        grade46: 'Создай две версии с разным масштабом головы и массивностью тела. Объясни, как каждая пропорция усиливает роль персонажа в истории.',
+        steps: {
+          riddle: 'Найди центральный стержень и широкие ступенчатые крылья. Проверь, что нижние края крыльев касаются основы.',
+          design: 'Измени массивность тела, затем масштаб головы. Посмотри на модель спереди и сбоку.',
+          mono: 'Включи «🪨 1 Пластик» и проверь, читаются ли главная форма и опорные части без цветов.',
+          improve: 'Сравни исходные и новые пропорции. Убедись, что лапы, крылья или другие опорные части касаются основы.',
+          result: 'Покажи две версии партнёру и попроси определить, какая лучше передаёт роль персонажа.'
+        },
+        checklist: [
+          'Соединены ли все лапы, крылья и другие нижние части с телом и касаются ли подставки?',
+          'Узнаётся ли задуманный персонаж в одном цвете по его силуэту?',
+          'Соответствуют ли габариты модели вместе с подставкой указанному целевому размеру?'
+        ]
+      },
+      'studio-fun-discoveries:character-lantern_keeper': {
+        riddle: 'Как фонарщик осветит тропу, не опрокинув свой высокий фонарь?',
+        grade23: 'Измени оба ползунка и покажи, как изменился силуэт. Оставь видимыми все части, касающиеся подставки.',
+        grade46: 'Создай две версии с разным масштабом головы и массивностью тела. Объясни, как каждая пропорция усиливает роль персонажа в истории.',
+        steps: {
+          riddle: 'Найди вертикальные стойки, центральный фонарь и широкую крышу. Убедись, что рамка опирается на основу.',
+          design: 'Измени массивность тела, затем масштаб головы. Посмотри на модель спереди и сбоку.',
+          mono: 'Включи «🪨 1 Пластик» и проверь, читаются ли главная форма и опорные части без цветов.',
+          improve: 'Сравни исходные и новые пропорции. Убедись, что лапы, крылья или другие опорные части касаются основы.',
+          result: 'Покажи две версии партнёру и попроси определить, какая лучше передаёт роль персонажа.'
+        },
+        checklist: [
+          'Соединены ли все лапы, крылья и другие нижние части с телом и касаются ли подставки?',
+          'Узнаётся ли задуманный персонаж в одном цвете по его силуэту?',
+          'Соответствуют ли габариты модели вместе с подставкой указанному целевому размеру?'
+        ]
+      },
+      'studio-fun-discoveries:character-cave_bat': {
+        riddle: 'Какая форма поможет летучей мыши развернуться в тёмной пещере?',
+        grade23: 'Измени оба ползунка и покажи, как изменился силуэт. Оставь видимыми все части, касающиеся подставки.',
+        grade46: 'Создай две версии с разным масштабом головы и массивностью тела. Объясни, как каждая пропорция усиливает роль персонажа в истории.',
+        steps: {
+          riddle: 'Найди широкие крылья, узкий корпус и уши. Проверь их опору в одном цвете.',
+          design: 'Измени массивность тела, затем масштаб головы. Посмотри на модель спереди и сбоку.',
+          mono: 'Включи «🪨 1 Пластик» и проверь, читаются ли главная форма и опорные части без цветов.',
+          improve: 'Сравни исходные и новые пропорции. Убедись, что лапы, крылья или другие опорные части касаются основы.',
+          result: 'Покажи две версии партнёру и попроси определить, какая лучше передаёт роль персонажа.'
+        },
+        checklist: [
+          'Соединены ли все лапы, крылья и другие нижние части с телом и касаются ли подставки?',
+          'Узнаётся ли задуманный персонаж в одном цвете по его силуэту?',
+          'Соответствуют ли габариты модели вместе с подставкой указанному целевому размеру?'
+        ]
+      },
+      'studio-fun-discoveries:character-pebble_goat': {
+        riddle: 'Как козлик удержится на узком каменном уступе?',
+        grade23: 'Измени оба ползунка и покажи, как изменился силуэт. Оставь видимыми все части, касающиеся подставки.',
+        grade46: 'Создай две версии с разным масштабом головы и массивностью тела. Объясни, как каждая пропорция усиливает роль персонажа в истории.',
+        steps: {
+          riddle: 'Найди четыре копыта, поднятую спину и рожки. Убедись, что копыта соединены с телом и основой.',
+          design: 'Измени массивность тела, затем масштаб головы. Посмотри на модель спереди и сбоку.',
+          mono: 'Включи «🪨 1 Пластик» и проверь, читаются ли главная форма и опорные части без цветов.',
+          improve: 'Сравни исходные и новые пропорции. Убедись, что лапы, крылья или другие опорные части касаются основы.',
+          result: 'Покажи две версии партнёру и попроси определить, какая лучше передаёт роль персонажа.'
+        },
+        checklist: [
+          'Соединены ли все лапы, крылья и другие нижние части с телом и касаются ли подставки?',
+          'Узнаётся ли задуманный персонаж в одном цвете по его силуэту?',
+          'Соответствуют ли габариты модели вместе с подставкой указанному целевому размеру?'
+        ]
+      },
+      'studio-fun-discoveries:character-reef_guard': {
+        riddle: 'Как страж пройдёт между кораллами и развернётся в узком проходе?',
+        grade23: 'Измени оба ползунка и покажи, как изменился силуэт. Оставь видимыми все части, касающиеся подставки.',
+        grade46: 'Создай две версии с разным масштабом головы и массивностью тела. Объясни, как каждая пропорция усиливает роль персонажа в истории.',
+        steps: {
+          riddle: 'Найди боковые плавники и хвост. Проверь, что каждый плавник соединён с телом и имеет опору.',
+          design: 'Измени массивность тела, затем масштаб головы. Посмотри на модель спереди и сбоку.',
+          mono: 'Включи «🪨 1 Пластик» и проверь, читаются ли главная форма и опорные части без цветов.',
+          improve: 'Сравни исходные и новые пропорции. Убедись, что лапы, крылья или другие опорные части касаются основы.',
+          result: 'Покажи две версии партнёру и попроси определить, какая лучше передаёт роль персонажа.'
+        },
+        checklist: [
+          'Соединены ли все лапы, крылья и другие нижние части с телом и касаются ли подставки?',
+          'Узнаётся ли задуманный персонаж в одном цвете по его силуэту?',
+          'Соответствуют ли габариты модели вместе с подставкой указанному целевому размеру?'
+        ]
+      },
+      'studio-fun-discoveries:character-drillbot': {
+        riddle: 'Какой передний бур поможет роботу проложить путь сквозь мягкую почву?',
+        grade23: 'Измени оба ползунка и покажи, как изменился силуэт. Оставь видимыми все части, касающиеся подставки.',
+        grade46: 'Создай две версии с разным масштабом головы и массивностью тела. Объясни, как каждая пропорция усиливает роль персонажа в истории.',
+        steps: {
+          riddle: 'Найди две гусеницы, кабину и выступающий вперёд бур. Проверь, что они соединены с основой.',
+          design: 'Измени массивность тела, затем масштаб головы. Посмотри на модель спереди и сбоку.',
+          mono: 'Включи «🪨 1 Пластик» и проверь, читаются ли главная форма и опорные части без цветов.',
+          improve: 'Сравни исходные и новые пропорции. Убедись, что лапы, крылья или другие опорные части касаются основы.',
+          result: 'Покажи две версии партнёру и попроси определить, какая лучше передаёт роль персонажа.'
+        },
+        checklist: [
+          'Соединены ли все лапы, крылья и другие нижние части с телом и касаются ли подставки?',
+          'Узнаётся ли задуманный персонаж в одном цвете по его силуэту?',
+          'Соответствуют ли габариты модели вместе с подставкой указанному целевому размеру?'
+        ]
+      },
+      'studio-fun-discoveries:optical-pine_candle': {
+        riddle: 'Может ли одна фигура быть и ёлочкой, и свечой?',
+        grade23: 'Переключи раскладку, а затем посмотри на обе ортографические проекции в одном цвете. Назови узнаваемые части.',
+        grade46: 'Предскажи, что изменится в двух проекциях после переключения раскладки. Проверь форму, проследи общую опору и объясни, почему силуэты разные.',
+        steps: {
+          riddle: 'Найди ветки ёлочки спереди и пламя свечи сбоку. Затем переключи раскладку.',
+          design: 'Переключи «Диагональ» и «Ряд». Найди, как изменилось расположение объёмных частей.',
+          mono: 'Включи «🪨 1 Пластик», затем проверь ракурсы спереди и сбоку.',
+          improve: 'Оставь переключатель во втором положении и повторно проверь оба силуэта и общую опору.',
+          result: 'Покажи модель партнёру с двух ракурсов. Пусть он назовёт обе формы и найдёт соединение с подставкой.'
+        },
+        checklist: [
+          'Соединены ли части формы и общая опора с основой без отделённых островков?',
+          'Можно ли узнать оба задуманных силуэта в одном цвете с нужных ракурсов?',
+          'Соответствуют ли габариты модели вместе с подставкой указанному целевому размеру?'
+        ]
+      },
+      'studio-fun-discoveries:optical-mushroom_kite': {
+        riddle: 'Где в этой фигуре спряталась ножка гриба и где воздушный змей?',
+        grade23: 'Переключи раскладку, а затем посмотри на обе ортографические проекции в одном цвете. Назови узнаваемые части.',
+        grade46: 'Предскажи, что изменится в двух проекциях после переключения раскладки. Проверь форму, проследи общую опору и объясни, почему силуэты разные.',
+        steps: {
+          riddle: 'Найди шляпку гриба и суженную ножку, затем проверь ромбовидный силуэт сбоку.',
+          design: 'Переключи «Диагональ» и «Ряд». Найди, как изменилось расположение объёмных частей.',
+          mono: 'Включи «🪨 1 Пластик», затем проверь ракурсы спереди и сбоку.',
+          improve: 'Оставь переключатель во втором положении и повторно проверь оба силуэта и общую опору.',
+          result: 'Покажи модель партнёру с двух ракурсов. Пусть он назовёт обе формы и найдёт соединение с подставкой.'
+        },
+        checklist: [
+          'Соединены ли части формы и общая опора с основой без отделённых островков?',
+          'Можно ли узнать оба задуманных силуэта в одном цвете с нужных ракурсов?',
+          'Соответствуют ли габариты модели вместе с подставкой указанному целевому размеру?'
+        ]
+      },
+      'studio-fun-discoveries:optical-rocket_key': {
+        riddle: 'Какие части ракеты превращаются в головку и длинный стержень ключа?',
+        grade23: 'Переключи раскладку, а затем посмотри на обе ортографические проекции в одном цвете. Назови узнаваемые части.',
+        grade46: 'Предскажи, что изменится в двух проекциях после переключения раскладки. Проверь форму, проследи общую опору и объясни, почему силуэты разные.',
+        steps: {
+          riddle: 'Найди носовой конус и стабилизаторы ракеты, затем посмотри сбоку на головку ключа и его стержень.',
+          design: 'Переключи «Диагональ» и «Ряд». Найди, как изменилось расположение объёмных частей.',
+          mono: 'Включи «🪨 1 Пластик», затем проверь ракурсы спереди и сбоку.',
+          improve: 'Оставь переключатель во втором положении и повторно проверь оба силуэта и общую опору.',
+          result: 'Покажи модель партнёру с двух ракурсов. Пусть он назовёт обе формы и найдёт соединение с подставкой.'
+        },
+        checklist: [
+          'Соединены ли части формы и общая опора с основой без отделённых островков?',
+          'Можно ли узнать оба задуманных силуэта в одном цвете с нужных ракурсов?',
+          'Соответствуют ли габариты модели вместе с подставкой указанному целевому размеру?'
+        ]
+      },
+      'studio-fun-discoveries:optical-coral_lighthouse': {
+        riddle: 'Как одна фигура может показать ветки коралла и сторожевую башню?',
+        grade23: 'Переключи раскладку, а затем посмотри на обе ортографические проекции в одном цвете. Назови узнаваемые части.',
+        grade46: 'Предскажи, что изменится в двух проекциях после переключения раскладки. Проверь форму, проследи общую опору и объясни, почему силуэты разные.',
+        steps: {
+          riddle: 'Найди несколько веток коралла спереди и узкую верхушку маяка сбоку.',
+          design: 'Переключи «Диагональ» и «Ряд». Найди, как изменилось расположение объёмных частей.',
+          mono: 'Включи «🪨 1 Пластик», затем проверь ракурсы спереди и сбоку.',
+          improve: 'Оставь переключатель во втором положении и повторно проверь оба силуэта и общую опору.',
+          result: 'Покажи модель партнёру с двух ракурсов. Пусть он назовёт обе формы и найдёт соединение с подставкой.'
+        },
+        checklist: [
+          'Соединены ли части формы и общая опора с основой без отделённых островков?',
+          'Можно ли узнать оба задуманных силуэта в одном цвете с нужных ракурсов?',
+          'Соответствуют ли габариты модели вместе с подставкой указанному целевому размеру?'
+        ]
+      },
+      'studio-fun-discoveries:optical-moon_arch': {
+        riddle: 'Где прячется проём арки, когда смотришь на модель сбоку?',
+        grade23: 'Переключи раскладку, а затем посмотри на обе ортографические проекции в одном цвете. Назови узнаваемые части.',
+        grade46: 'Предскажи, что изменится в двух проекциях после переключения раскладки. Проверь форму, проследи общую опору и объясни, почему силуэты разные.',
+        steps: {
+          riddle: 'Проверь два промежутка между верхними опорами спереди и сплошную форму сбоку.',
+          design: 'Переключи «Диагональ» и «Ряд». Найди, как изменилось расположение объёмных частей.',
+          mono: 'Включи «🪨 1 Пластик», затем проверь ракурсы спереди и сбоку.',
+          improve: 'Оставь переключатель во втором положении и повторно проверь оба силуэта и общую опору.',
+          result: 'Покажи модель партнёру с двух ракурсов. Пусть он назовёт обе формы и найдёт соединение с подставкой.'
+        },
+        checklist: [
+          'Соединены ли части формы и общая опора с основой без отделённых островков?',
+          'Можно ли узнать оба задуманных силуэта в одном цвете с нужных ракурсов?',
+          'Соответствуют ли габариты модели вместе с подставкой указанному целевому размеру?'
+        ]
+      },
+      'studio-fun-discoveries:optical-leaf_vane': {
+        riddle: 'Как лист поймает ветер, если его повернуть боком?',
+        grade23: 'Переключи раскладку, а затем посмотри на обе ортографические проекции в одном цвете. Назови узнаваемые части.',
+        grade46: 'Предскажи, что изменится в двух проекциях после переключения раскладки. Проверь форму, проследи общую опору и объясни, почему силуэты разные.',
+        steps: {
+          riddle: 'Найди смещённую жилку листа спереди и наклонённый парус сбоку.',
+          design: 'Переключи «Диагональ» и «Ряд». Найди, как изменилось расположение объёмных частей.',
+          mono: 'Включи «🪨 1 Пластик», затем проверь ракурсы спереди и сбоку.',
+          improve: 'Оставь переключатель во втором положении и повторно проверь оба силуэта и общую опору.',
+          result: 'Покажи модель партнёру с двух ракурсов. Пусть он назовёт обе формы и найдёт соединение с подставкой.'
+        },
+        checklist: [
+          'Соединены ли части формы и общая опора с основой без отделённых островков?',
+          'Можно ли узнать оба задуманных силуэта в одном цвете с нужных ракурсов?',
+          'Соответствуют ли габариты модели вместе с подставкой указанному целевому размеру?'
+        ]
+      },
+      'studio-fun-discoveries:optical-wave_tower': {
+        riddle: 'Почему два гребня видны спереди, а сбоку форма напоминает башню?',
+        grade23: 'Переключи раскладку, а затем посмотри на обе ортографические проекции в одном цвете. Назови узнаваемые части.',
+        grade46: 'Предскажи, что изменится в двух проекциях после переключения раскладки. Проверь форму, проследи общую опору и объясни, почему силуэты разные.',
+        steps: {
+          riddle: 'Найди пару гребней спереди и переменную ширину волнообразной башни сбоку.',
+          design: 'Переключи «Диагональ» и «Ряд». Найди, как изменилось расположение объёмных частей.',
+          mono: 'Включи «🪨 1 Пластик», затем проверь ракурсы спереди и сбоку.',
+          improve: 'Оставь переключатель во втором положении и повторно проверь оба силуэта и общую опору.',
+          result: 'Покажи модель партнёру с двух ракурсов. Пусть он назовёт обе формы и найдёт соединение с подставкой.'
+        },
+        checklist: [
+          'Соединены ли части формы и общая опора с основой без отделённых островков?',
+          'Можно ли узнать оба задуманных силуэта в одном цвете с нужных ракурсов?',
+          'Соответствуют ли габариты модели вместе с подставкой указанному целевому размеру?'
+        ]
+      }
+    },
+    ko: {
+      'studio-core:mission-01': {
+        riddle: '"우리 팀이 컬러 화면이 없는 미지의 행성으로 떠납니다. 이름이나 색깔 없이 만지고 그림자만 봐도 알아볼 수 있는 입체 초능력 배지를 만들어 보세요!"',
+        grade23: '"영웅 배지" 템플릿을 선택하고 가운데 초능력 기호를 바꾼 뒤, 최소 2단계 높이(1층 — 바닥, 3~4층 — 높은 기호)를 사용하세요.',
+        grade46: '어떤 부품도 떨어지지 않도록 35×35 mm 크기 안에 3단계 높이(테두리, 배경, 주 기호)로 나만의 직업·초능력 엠블럼을 만드세요.',
+        steps: {
+          riddle: '탐험에서 나의 초능력은 무엇인가요? 간단한 기호(번개, 별, 열쇠)를 고르세요.',
+          design: '1층에 배경을, 2~3층에 보호 테두리를, 4층에 주 기호를 그리세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 그림자만으로 부조가 잘 읽히는지 확인하세요.',
+          improve: '외따로 떨어진 픽셀을 지우고 열쇠고리 고리가 단단히 붙었는지 확인하세요.',
+          result: '프로젝트를 .json으로 저장하고 친구들에게 3D 모델을 보여주며 선택한 높이 단계를 설명하세요!'
+        },
+        checklist: [
+          '배지의 모든 부분이 1개의 덩어리로 연결되어 있나요?',
+          '한 가지 색(🪨 단일 필라멘트)에서도 초능력 실루엣을 알아볼 수 있나요?',
+          '모델 크기가 35×35 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-core:mission-02': {
+        riddle: '"고대 기지 성문 위에 방패 윤곽만 남았습니다. 옆에서 비추는 랜턴 불빛 아래에서도 경비병이 멀리서 알아볼 수 있도록 돋을새김 문장을 복원하세요!"',
+        grade23: '방패 윤곽 안에 높은 블록(3층 또는 4층)으로 큰 대칭 기호(십자, 날개 또는 탑)를 그리세요.',
+        grade46: '테두리(3층)와 가운데 기호 사이에 오목한 배경(1~2층)이 읽히도록 35×35 mm 이내의 3단계 문장을 설계하거나 Tinkercad용 밑판을 준비하세요.',
+        steps: {
+          riddle: '왜 옛날 방패와 인장은 테두리를 높게, 배경을 깊게 만들었을까요?',
+          design: '튼튼한 방패 테두리(3층)를 남기고 안에 돋을새김 문장(4층)을 만드세요.',
+          mono: '"🪨 단일 필라멘트"로 전환하고 카메라를 돌려 기호가 테두리와 뭉개지지 않는지 보세요.',
+          improve: '프린터 노즐이 선명하게 출력하도록 기호 선 두께를 최소 2칸으로 만드세요.',
+          result: '문장의 전설을 발표하거나 .STL을 Tinkercad로 내보내 고리를 추가해 보세요!'
+        },
+        checklist: [
+          '문장의 모든 부분이 방패와 연결되어 있나요?',
+          '색칠 없이 1색 모드에서도 문장 실루엣을 알아볼 수 있나요?',
+          '방패가 35×35 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-core:mission-03': {
+        riddle: '"어두운 동굴에서는 모든 물체가 회색으로 보입니다. 프린터가 한 가지 필라멘트만 쓸 때 미니 유물이 어떻게 입체적이고 뚜렷하게 보일 수 있을까요?"',
+        grade23: '"🪨 단일 필라멘트" 버튼을 켜고 칼날이나 수정의 가운데 칸을 4층으로 올려 중앙에 높은 능선이 생기게 하세요.',
+        grade46: '좁은 대각선 연결을 없애면서 35×35 mm 안에서 가장자리(1층)부터 중앙(4층)까지 계단식 높이 변화를 만드세요.',
+        steps: {
+          riddle: '4단계 높이만으로 날카로운 칼날이나 각진 수정 느낌을 어떻게 만들 수 있을까요?',
+          design: '1층은 손잡이 바닥, 2~3층은 경사면, 4층은 중앙 능선에 사용하세요.',
+          mono: '"🪨 단일 필라멘트" 모드에서 확인하고 "🔥 시뮬레이션"을 켜서 층 출력 순서를 보세요.',
+          improve: '대각선 모서리로만 닿아 있는 칸이 없는지 확인하세요.',
+          result: '각 높이 단계가 모델의 그림자를 어떻게 바꾸는지 짝에게 설명하세요!'
+        },
+        checklist: [
+          '모든 부분이 1개의 튼튼한 부품으로 연결되어 있나요?',
+          '1색 모드에서도 계단식 부조가 잘 보이나요?',
+          '유물이 35×35 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-core:mission-04': {
+        riddle: '"유물 첫 번째 버전(V1)이 너무 두껍거나 약한 부분이 있었습니다. 이번 미션은 더 작고 튼튼하며 선명한 개선 버전 V2를 만드는 것입니다!"',
+        grade23: '초기 모델을 저장("📥 저장")하고 모서리의 불필요한 블록을 지운 뒤 토템의 눈/핵을 4층으로 높이세요.',
+        grade46: 'V1을 .json으로 저장하고 실루엣을 ≤32×32 mm로 다듬은 뒤 연결 표시기를 확인하고 V1과 V2의 크기와 부피를 비교하세요.',
+        steps: {
+          riddle: 'V1 모델에서 세부 모양이 뭉개지거나 플라스틱을 낭비하는 곳을 찾으세요.',
+          design: 'V1을 저장("📥 저장")한 다음, 선명한 V2 형태로 수정하세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 눈과 윤곽이 더 또렷해졌는지 확인하세요.',
+          improve: '상단 배지에서 크기와 예상 부피(cm³)가 얼마나 줄었는지 확인하세요.',
+          result: '친구들에게 V1과 V2의 차이를 보여주고 왜 V2가 출력에 더 좋은지 설명하세요!'
+        },
+        checklist: [
+          'V2의 모든 부분이 끊김 없이 연결되어 있나요?',
+          'V1에 비해 V2 실루엣이 1색에서 더 선명해졌나요?',
+          '수정된 모델이 32×32 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-core:mission-05': {
+        riddle: '"탐험가 캠프 근처 굳은 진흙에서 수수께끼의 발자국을 발견했습니다! 발바닥과 발톱의 부조만 보고 누구의 발자국인지 맞힐 수 있도록 타일을 복원하세요."',
+        grade23: '바닥은 낮은 층(1층), 발자국과 발톱은 높은 층(3~4층)을 써서 타일의 발바닥 모양과 발가락 수를 바꿔 보세요.',
+        grade46: '두 가지 높이 유형(테두리, 깊은 바닥, 볼록한 발바닥과 발톱)으로 32×32 mm 이하 도장 타일을 만들고 짝에게 어떤 생물의 발자국인지 문제를 내 보세요.',
+        steps: {
+          riddle: '여러분의 환상 생물이나 숲속 동물은 발가락, 발톱, 물갈퀴가 몇 개인가요?',
+          design: '1층 배경 위에 발바닥(3층)과 날카로운 발톱 끝(4층)을 그리세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 위에서("⬇️ 위") 내려다보며 모든 발가락이 잘 보이는지 확인하세요.',
+          improve: '출력 시 뭉개지지 않도록 발바닥 사이에 1층 칸 1개 간격을 남기세요.',
+          result: '화면에서 짝과 함께 "3D 발자국으로 생물 맞히기" 게임을 해 보세요!'
+        },
+        checklist: [
+          '발자국의 모든 요소가 하나의 단단한 타일 위에 있나요?',
+          '1색 모드(🪨 단일 필라멘트)에서도 발자국을 알아볼 수 있나요?',
+          '타일이 32×32 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-core:mission-06': {
+        riddle: '"발굴 현장에서 고대 암모나이트 껍데기나 선사 시대 나뭇잎 자국이 찍힌 바위를 찾았습니다. 높이 단계를 이용해 나선이나 잎맥을 드러내 보세요!"',
+        grade23: '돌 타일(1층) 위에 높은 블록(3~4층)으로 껍데기 나선이나 잎맥을 따라 그리세요.',
+        grade46: '32×32 mm 안에서 다층 화석(바위 1층, 경사 2층, 나선 능선 3~4층)을 만들고 색칠 없이 옆빛만으로 질감이 드러나는지 확인하세요.',
+        steps: {
+          riddle: '고고학자들은 회색 돌 위의 희미한 조개와 식물 자국을 어떻게 알아볼까요?',
+          design: '1→2→3→4 높이 변화로 타일 위에 암모나이트 나선, 삼엽충 껍질 또는 고사리 가지를 만드세요.',
+          mono: '"🪨 단일 필라멘트"로 전환하고 마우스로 모델을 돌려 빛과 그림자의 변화를 관찰하세요.',
+          improve: '가운데 선이나 나선 회전을 가장 높은 4층으로 강조하세요.',
+          result: '나만의 고고학 발굴 여권(연대, 지층 깊이, mm 크기)을 작성하세요!'
+        },
+        checklist: [
+          '화석의 모든 능선이 돌 타일과 연결되어 있나요?',
+          '1색 모드에서도 껍데기/잎 질감이 잘 드러나나요?',
+          '발굴품이 32×32 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-core:mission-07': {
+        riddle: '"우리의 상상 도시에서 종이 돈이 사라졌습니다. 작은 글씨 없이도 만져서 알아볼 수 있도록 보호 테두리, 문장, 액면가 표시가 있는 동전을 주조해야 합니다!"',
+        grade23: '둥근 동전 테두리(3층)를 남기고 가운데 4층에 큰 도시 기호나 눈금 숫자(I, II, V, ★)를 그리세요.',
+        grade46: '작은 글자 없이 보호 테두리(3층), 오목한 바닥(1층), 중앙 액면가 기호(4층)를 갖춘 32×32 mm 이하 동전을 설계하고 짝과 교환 규칙을 정하세요.',
+        steps: {
+          riddle: '왜 진짜 동전 가장자리에는 볼록한 턱이 있고, 3D 프린터에서는 작은 글씨가 뭉개질까요?',
+          design: '고리 테두리(3층)를 남기고 가운데(4층)에 큰 문장이나 액면가를 새기세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 실루엣만으로 내 동전을 옆 친구 동전과 구별할 수 있는지 확인하세요.',
+          improve: '너무 작은 세부 묘사는 지우고 선명한 기하학 기호와 눈금만 남기세요.',
+          result: '동아리 경제 게임에서 내 화폐의 이름과 교환 비율을 발표하세요!'
+        },
+        checklist: [
+          '동전이 1개의 단단한 둥근 토큰을 이루고 있나요?',
+          '작은 글씨 없이 1색에서도 액면가와 기호가 읽히나요?',
+          '동전이 32×32 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-core:mission-08': {
+        riddle: '"우리 동아리가 큰 골판지 판 위에서 함께하는 보드게임을 만들고 있습니다! 모든 말을 한 가지 플라스틱으로 출력하므로 각 플레이어 직업은 모양과 부조로 구별되어야 합니다."',
+        grade23: '뚜렷한 실루엣을 가진 내 직업 말(마법사, 건축가, 탐험가, 수호자)을 만들고 칸 위를 어떻게 이동하는지 정하세요.',
+        grade46: '둘이 짝을 이뤄 1색에서도 헷갈리지 않도록 대비되는 윤곽의 서로 다른 말 2종(32×32 mm 이하)을 설계하고 규칙 균형을 테스트하세요.',
+        steps: {
+          riddle: '모든 말이 회색이나 흰색일 때 플레이어들이 게임판에서 내 말을 어떻게 알아볼까요?',
+          design: '토큰의 바깥 윤곽(원형, 마름모, 톱니)을 바꾸고 4층에 직업 기호를 추가하세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 팔 길이 거리에서 짝의 말과 내 말을 비교하세요.',
+          improve: '바닥(1~2층)과 가운데 직업 문장(4층) 사이의 대비를 키우세요.',
+          result: '종이에 격자 게임판을 그리고 시험 경기를 해 보세요!'
+        },
+        checklist: [
+          '토큰의 모든 부분이 1개의 부품으로 연결되어 있나요?',
+          '1색 모드에서 다른 직업과 쉽게 구별되나요?',
+          '토큰이 게임판 칸 크기(32×32 mm 이하)에 맞나요?'
+        ]
+      },
+      'studio-core:mission-09': {
+        riddle: '"학교 공방에서 부품 상자와 화분이 뒤섞였습니다. 물에 젖어도 괜찮고 한눈에 알아볼 수 있는 그림문자 플라스틱 이름표를 만드세요!"',
+        grade23: '튼튼한 바닥(1~2층) 위의 3~4층에 간단한 그림 기호(새싹, 물방울, 톱니, 번개)를 그리세요.',
+        grade46: '보호 테두리(2층)와 그림 기호(4층)가 있는 35×35 mm 이하의 작은 표지판을 설계하고 고정 방식(고리 또는 평판)을 고른 뒤 용도를 설명하세요.',
+        steps: {
+          riddle: '교실이나 집에서 글자 없이도 알기 쉬운 표시가 필요한 물건은 무엇인가요?',
+          design: '"미니 이름표" 템플릿을 사용해 2층 테두리를 남기고 안에 선명한 4층 기호를 그리세요.',
+          mono: '"🪨 단일 필라멘트" 모드에서 기호가 한눈에 이해되는지 확인하세요.',
+          improve: '끈에 매달 거라면 "🔑 튼튼한 고리", 상자에 붙일 거라면 "🧱 평평한 타일"을 고르세요.',
+          result: '완성된 3D 이름표를 보여주고 어디에 쓰일지 설명하세요!'
+        },
+        checklist: [
+          '테두리, 배경, 그림 기호가 1개의 부품으로 연결되어 있나요?',
+          '글자 라벨 없이 1색에서도 기호를 이해할 수 있나요?',
+          '이름표가 35×35 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-core:mission-10': {
+        riddle: '"수업이 끝난 뒤 탈의실에 똑같은 검은색 가방 열 개가 놓여 있습니다. 1초 만에 내 가방을 찾을 수 있도록 튼튼한 고리가 달린 작은 부조 열쇠고리를 만드세요!"',
+        grade23: '좋아하는 기호나 엠블럼을 고르고 "🔑 튼튼한 열쇠고리 고리"를 켠 뒤 위쪽 끝이 고리를 단단히 잡는지 확인하세요.',
+        grade46: '가운데에 돋을새김 초능력 기호나 이니셜이 있는 개인 토큰(복셀 2.0 mm)을 만들고 고리 주변 연결부(6 mm 구멍) 강도와 약한 모서리를 점검하세요.',
+        steps: {
+          riddle: '왜 열쇠고리의 너무 얇고 긴 돌출부는 주머니나 가방에서 부러질 수 있을까요?',
+          design: '컴팩트한 둥근 모양이나 방패 모양(1~2층)을 만들고 위에 내 기호(3~4층)를 새기세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 내 기호가 바닥 위로 잘 도드라지는지 보세요.',
+          improve: '그림의 맨 위 줄이 고리와 튼튼하게 연결될 만큼 충분히 넓은지 확인하세요.',
+          result: '출력 대기열을 위해 개인 .json 및 .STL 파일을 저장하세요!'
+        },
+        checklist: [
+          '열쇠고리 고리가 본체 모양과 단단히 연결되어 있나요?',
+          '1색 모드(🪨 단일 필라멘트)에서도 내 기호를 알아볼 수 있나요?',
+          '열쇠고리가 35×35 mm 이하의 작은 크기에 맞나요?'
+        ]
+      },
+      'studio-core:mission-11': {
+        riddle: '"건물 전체를 3D 프린터로 뽑으려면 5시간이 걸리지만, 골판지로 자르면 5분이면 됩니다! 하지만 골판지 벽은 자꾸 쓰러집니다. 높은 골판지 탑이나 영웅을 세워 줄 작은 3D 슬롯 받침대를 설계하세요!"',
+        grade23: '"골판지 슬롯" 템플릿을 살펴보거나 "슬롯 교정기"로 골판지를 테스트하세요. 홈 너비(1.5~3.0 mm)를 맞추고 옆면을 버팀목(2~3층)으로 보강하세요.',
+        grade46: '"동아리 슬롯 교정기"로 골판지를 측정해 정확한 홈 너비(1.5, 2.0, 2.5 또는 3.0 mm, 자동 여유 +0.2 mm 및 모따기)를 고르고 32×32 mm 이하 받침대를 만드세요.',
+        steps: {
+          riddle: '빠른 골판지 제작과 정밀한 3D 프린팅을 하나의 공동 메가시티에 어떻게 결합할 수 있을까요?',
+          design: '골판지에 맞는 홈 너비를 고르고 입구 모따기를 확인한 뒤 2~3층으로 옆 지지대를 보강하세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 옆에서("🔄 옆 (90°)") 보며 골판지 홈 깊이를 확인하세요!',
+          improve: '골판지 장식 무게에 받침대가 넘어지지 않도록 넓은 옆 계단(2층, 3층)을 만드세요.',
+          result: '골판지로 건물이나 캐릭터 실루엣을 오려 세우고 내 구조물 모형을 발표하세요!'
+        },
+        checklist: [
+          '교정기를 이용해 골판지에 맞는 정확한 홈 너비를 골랐나요?',
+          '홀더의 양쪽 벽이 공통 바닥과 모따기로 연결되어 있나요?',
+          '받침대가 32×32 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-core:mission-12': {
+        riddle: '"움직이지 않는 하나의 플라스틱 조각이 앞(0°)에서는 한 글자를 보여주고, 90° 돌리면 전혀 다른 비밀 기호를 보여줄 수 있을까요? 두 투영의 교차 마법을 시험해 보세요!"',
+        grade23: '1~2글자(예: 단어 1에 "OK", 단어 2에 "⚔👑" 또는 "★!")를 입력하고 "각도 0°"와 "각도 90°" 버튼을 번갈아 눌러 보세요.',
+        grade46: '작은 2글자 암호(1~2자, 복셀 2.2 mm, 크기 ~28~32 mm)를 설계하고 돌출부 아래 내부 기둥을 켠 뒤 "🪨 단일 필라멘트" 모드에서 두 시야를 모두 확인하세요.',
+        steps: {
+          riddle: '두 모양의 교차(Intersection)가 어떻게 한 물체 안에 두 개의 다른 실루엣을 숨길 수 있을까요?',
+          design: '"단어 1"과 "단어 2"에 1~2글자 짧은 코드를 입력하세요(긴 단어는 출력 시간이 너무 오래 걸립니다!).',
+          mono: '"🪨 단일 필라멘트"를 켜고 "👁️ 앞 (0°)"와 "🔄 옆 (90°)" 시야를 확인하세요.',
+          improve: '"돌출된 글자 복셀 아래 내부 지지 기둥" 체크박스를 켜고 복셀 크기를 2.2 mm로 줄이세요.',
+          result: '친구들에게 45° 각도로 모델을 보여주며 숨겨진 두 기호를 모두 맞혀 보라는 수수께끼를 내세요!'
+        },
+        checklist: [
+          '글자들이 공통 받침대와 내부 기둥으로 연결되어 있나요?',
+          '1색 모드에서 0°와 90° 각도 모두에서 두 기호가 선명하게 읽히나요?',
+          '짧은 착시 모델(1~2자)이 32×32 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-adventure-pack:adv_space_rocket': {
+        riddle: '먼 행성의 팀에게 분명한 신호를 남길 로켓은 어떤 모습일까요?',
+        grade23: '둥근 창 모양과 동체 칸 최소 3개를 바꾸세요. 초기 템플릿을 직접 수정해야 합니다.',
+        grade46: '윤곽을 다시 만들고 코, 날개, 동체가 하나의 부조로 이어져 있는지 확인하세요. 한 가지 공학적 결정을 설명하세요.',
+        steps: {
+          riddle: '먼 행성의 팀에게 분명한 신호를 남길 로켓은 어떤 모습일까요?',
+          design: '둥근 창 모양과 동체 칸 최소 3개를 바꾸세요. 브러시로 나만의 답을 그리세요.',
+          mono: '단색 모드를 켜고 실루엣만으로 로켓을 알아볼 수 있는지 확인하세요.',
+          improve: '윤곽을 다시 만들고 코, 날개, 동체가 하나의 부조로 이어져 있는지 확인하세요.',
+          result: '넓은 동체와 짧은 날개가 격자 안에서 어떻게 함께 버티는지 보여주세요.'
+        },
+        checklist: [
+          '활성화된 모든 칸이 하나의 부품으로 연결되어 있나요?',
+          '직접 바꾼 부분이 한 가지 색에서도 잘 읽히나요?',
+          '모양이 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-adventure-pack:adv_space_rover': {
+        riddle: '달 탐사차가 울퉁불퉁한 달 표면에서 어떻게 균형을 잡을 수 있을까요?',
+        grade23: '센서 하나를 옮기고 바퀴 칸 최소 3개의 위치를 바꾸세요. 초기 템플릿을 직접 수정해야 합니다.',
+        grade46: '본체와의 연결을 유지하면서 바퀴 사이 거리를 바꾸세요. 한 가지 공학적 결정을 설명하세요.',
+        steps: {
+          riddle: '달 탐사차가 울퉁불퉁한 달 표면에서 어떻게 균형을 잡을 수 있을까요?',
+          design: '센서 하나를 옮기고 바퀴 칸 최소 3개의 위치를 바꾸세요. 브러시로 나만의 답을 그리세요.',
+          mono: '단색 모드에서 바퀴가 본체와 한 덩어리로 뭉개지지 않았는지 확인하세요.',
+          improve: '본체와의 연결을 유지하면서 바퀴 사이 거리를 바꾸세요.',
+          result: '초기 버전과 내 버전의 지지 폭과 센서 위치를 비교하세요.'
+        },
+        checklist: [
+          '활성화된 모든 칸이 하나의 부품으로 연결되어 있나요?',
+          '직접 바꾼 부분이 한 가지 색에서도 잘 읽히나요?',
+          '모양이 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-adventure-pack:adv_space_satellite': {
+        riddle: '인공위성의 어느 부분이 에너지를 모으고, 어느 부분이 신호를 보낼까요?',
+        grade23: '양쪽 태양광 날개 무늬를 바꾸고 가운데 수신기를 표시하세요. 초기 템플릿을 직접 수정해야 합니다.',
+        grade46: '날개에 대칭을 주거나 일부러 대칭을 깨고 그 이유를 설명하세요. 한 가지 공학적 결정을 설명하세요.',
+        steps: {
+          riddle: '인공위성의 어느 부분이 에너지를 모으고, 어느 부분이 신호를 보낼까요?',
+          design: '양쪽 태양광 날개 무늬를 바꾸고 가운데 수신기를 표시하세요. 브러시로 나만의 답을 그리세요.',
+          mono: '한 가지 색으로 본체와 양쪽 날개가 계속 연결되어 있는지 확인하세요.',
+          improve: '날개에 대칭을 주거나 일부러 대칭을 깨고 그 이유를 설명하세요.',
+          result: '모델에서 패널, 본체, 수신기를 가리키고 서로 어떻게 닿아 있는지 보여주세요.'
+        },
+        checklist: [
+          '활성화된 모든 칸이 하나의 부품으로 연결되어 있나요?',
+          '직접 바꾼 부분이 한 가지 색에서도 잘 읽히나요?',
+          '모양이 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-adventure-pack:adv_space_comet': {
+        riddle: '혜성의 핵과 긴 꼬리를 구별하는 데 무엇이 도움이 될까요?',
+        grade23: '꼬리 칸 최소 3개를 다시 만들고 나만의 핵 반짝임을 더하세요. 초기 템플릿을 직접 수정해야 합니다.',
+        grade46: '핵에서 떨어지지 않게 길이가 다른 두 개의 꼬리 줄기를 만드세요. 한 가지 공학적 결정을 설명하세요.',
+        steps: {
+          riddle: '혜성의 핵과 긴 꼬리를 구별하는 데 무엇이 도움이 될까요?',
+          design: '꼬리 칸 최소 3개를 다시 만들고 나만의 핵 반짝임을 더하세요. 브러시로 나만의 답을 그리세요.',
+          mono: '한 가지 색 실루엣을 보고 꼬리의 방향을 찾으세요.',
+          improve: '핵에서 떨어지지 않게 길이가 다른 두 개의 꼬리 줄기를 만드세요.',
+          result: '어느 줄기나 질감이 움직임을 표현하고 어느 부분이 핵을 강조하는지 설명하세요.'
+        },
+        checklist: [
+          '활성화된 모든 칸이 하나의 부품으로 연결되어 있나요?',
+          '직접 바꾼 부분이 한 가지 색에서도 잘 읽히나요?',
+          '모양이 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-adventure-pack:adv_nature_leaf': {
+        riddle: '잎맥은 가운데에서 가장자리로 어떻게 퍼져 나갈까요?',
+        grade23: '가운데 잎맥을 바꾸고 옆 가지 최소 2개를 그리세요. 초기 템플릿을 직접 수정해야 합니다.',
+        grade46: '모든 잎맥이 가운데 잎맥에 닿고 가장자리를 끊지 않도록 연결하세요. 한 가지 공학적 결정을 설명하세요.',
+        steps: {
+          riddle: '잎맥은 가운데에서 가장자리로 어떻게 퍼져 나갈까요?',
+          design: '가운데 잎맥을 바꾸고 옆 가지 최소 2개를 그리세요. 브러시로 나만의 답을 그리세요.',
+          mono: '단색 모드와 높이 차이 모두에서 작은 가지들이 보이는지 확인하세요.',
+          improve: '모든 잎맥이 가운데 잎맥에 닿고 가장자리를 끊지 않도록 연결하세요.',
+          result: '가운데 잎맥과 그것이 무늬를 지탱하는 두 곳을 보여주세요.'
+        },
+        checklist: [
+          '활성화된 모든 칸이 하나의 부품으로 연결되어 있나요?',
+          '직접 바꾼 부분이 한 가지 색에서도 잘 읽히나요?',
+          '모양이 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-adventure-pack:adv_nature_bee': {
+        riddle: '꽃길에서 꽃가루 매개자를 알아보는 데 어떤 표시가 도움이 될까요?',
+        grade23: '최소 3개 칸에서 줄무늬 순서와 날개 높이/색을 바꾸세요. 초기 템플릿을 직접 수정해야 합니다.',
+        grade46: '날개를 도드라지게 하면서 몸통과 더듬이가 주 형태에 붙어 있게 만드세요. 한 가지 공학적 결정을 설명하세요.',
+        steps: {
+          riddle: '꽃길에서 꽃가루 매개자를 알아보는 데 어떤 표시가 도움이 될까요?',
+          design: '최소 3개 칸에서 줄무늬 순서와 날개 높이/색을 바꾸세요. 브러시로 나만의 답을 그리세요.',
+          mono: '날개가 따로 떨어진 섬이 되지 않았고 실루엣이 알아볼 수 있는지 확인하세요.',
+          improve: '날개를 도드라지게 하면서 몸통과 더듬이가 주 형태에 붙어 있게 만드세요.',
+          result: '형태나 부조로 표현한 꽃가루 매개자의 특징을 말해 보세요.'
+        },
+        checklist: [
+          '활성화된 모든 칸이 하나의 부품으로 연결되어 있나요?',
+          '직접 바꾼 부분이 한 가지 색에서도 잘 읽히나요?',
+          '모양이 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-adventure-pack:adv_nature_mountain': {
+        riddle: '보드게임 지도에서 눈 덮인 봉우리와 안전한 등산로를 어떻게 표시할까요?',
+        grade23: '눈 모자를 옮기고 등산로 칸 최소 3개를 표시하세요. 초기 템플릿을 직접 수정해야 합니다.',
+        grade46: '넓은 바닥과 하나의 이어진 지도 부조를 유지하면서 경사면 윤곽을 바꾸세요. 한 가지 공학적 결정을 설명하세요.',
+        steps: {
+          riddle: '보드게임 지도에서 눈 덮인 봉우리와 안전한 등산로를 어떻게 표시할까요?',
+          design: '눈 모자를 옮기고 등산로 칸 최소 3개를 표시하세요. 브러시로 나만의 답을 그리세요.',
+          mono: '기슭에서 정상까지의 길을 머릿속으로 따라가며 실루엣 위에서 가리켜 보세요.',
+          improve: '넓은 바닥과 하나의 이어진 지도 부조를 유지하면서 경사면 윤곽을 바꾸세요.',
+          result: '높이와 경사 모양이 어떻게 봉우리와 골짜기를 구별하는지 보여주세요.'
+        },
+        checklist: [
+          '활성화된 모든 칸이 하나의 부품으로 연결되어 있나요?',
+          '직접 바꾼 부분이 한 가지 색에서도 잘 읽히나요?',
+          '모양이 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-adventure-pack:adv_nature_mushroom': {
+        riddle: '플레이어가 숲 지도에서 버섯을 찾는 데 어떤 특징이 도움이 될까요?',
+        grade23: '갓의 얼룩을 다시 만들고 최소 3개 칸을 바꾸세요. 초기 템플릿을 직접 수정해야 합니다.',
+        grade46: '기둥과의 연결을 유지하면서 나만의 갓 무늬를 만드세요. 한 가지 공학적 결정을 설명하세요.',
+        steps: {
+          riddle: '플레이어가 숲 지도에서 버섯을 찾는 데 어떤 특징이 도움이 될까요?',
+          design: '갓의 얼룩을 다시 만들고 최소 3개 칸을 바꾸세요. 브러시로 나만의 답을 그리세요.',
+          mono: '옆 친구에게 모델을 옆에서 보고 갓, 기둥, 바닥을 찾아보라고 하세요.',
+          improve: '기둥과의 연결을 유지하면서 나만의 갓 무늬를 만드세요.',
+          result: '무늬가 게임 지도에서 버섯을 눈에 띄게 하는 데 어떻게 도움이 되는지 설명하세요.'
+        },
+        checklist: [
+          '활성화된 모든 칸이 하나의 부품으로 연결되어 있나요?',
+          '직접 바꾼 부분이 한 가지 색에서도 잘 읽히나요?',
+          '모양이 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-adventure-pack:adv_city_house': {
+        riddle: '집에 있는 어떤 표시가 첫눈에 쉽게 눈에 띄고 읽힐까요?',
+        grade23: '창문, 문, 지붕의 최소 한 부분을 바꾸세요. 초기 템플릿을 직접 수정해야 합니다.',
+        grade46: '창문이 단단한 바닥을 끊지 않도록 앞면을 다시 만드세요. 한 가지 공학적 결정을 설명하세요.',
+        steps: {
+          riddle: '집에 있는 어떤 표시가 첫눈에 쉽게 눈에 띄고 읽힐까요?',
+          design: '창문, 문, 지붕의 최소 한 부분을 바꾸세요. 브러시로 나만의 답을 그리세요.',
+          mono: '한 가지 색으로 지붕, 문, 벽을 여전히 알아볼 수 있는지 확인하세요.',
+          improve: '창문이 단단한 바닥을 끊지 않도록 앞면을 다시 만드세요.',
+          result: '앞면의 유용한 힌트를 가리키고 그 뜻을 설명하세요.'
+        },
+        checklist: [
+          '활성화된 모든 칸이 하나의 부품으로 연결되어 있나요?',
+          '직접 바꾼 부분이 한 가지 색에서도 잘 읽히나요?',
+          '모양이 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-adventure-pack:adv_city_bridge': {
+        riddle: '다리 상판이 강둑까지 이어지려면 어디에 기둥이 필요할까요?',
+        grade23: '아치와 다리 기둥 최소 1개를 바꾸세요. 초기 템플릿을 직접 수정해야 합니다.',
+        grade46: '상판과 기둥의 연결을 유지하면서 경간을 다시 만드세요. 한 가지 공학적 결정을 설명하세요.',
+        steps: {
+          riddle: '다리 상판이 강둑까지 이어지려면 어디에 기둥이 필요할까요?',
+          design: '아치와 다리 기둥 최소 1개를 바꾸세요. 브러시로 나만의 답을 그리세요.',
+          mono: '상판 한가운데에서 양쪽 강둑까지의 길을 손가락으로 따라가 보세요.',
+          improve: '상판과 기둥의 연결을 유지하면서 경간을 다시 만드세요.',
+          result: '기둥이 상판의 무게를 땅으로 어떻게 전달하는지 설명하세요.'
+        },
+        checklist: [
+          '활성화된 모든 칸이 하나의 부품으로 연결되어 있나요?',
+          '직접 바꾼 부분이 한 가지 색에서도 잘 읽히나요?',
+          '모양이 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-adventure-pack:adv_city_turbine': {
+        riddle: '세 개의 날개가 허브에 닿으면서 하나의 모델로 남으려면 어떻게 해야 할까요?',
+        grade23: '날개 하나를 옮기고 허브 주변 최소 3개 칸을 바꾸세요. 초기 템플릿을 직접 수정해야 합니다.',
+        grade46: '허브와의 모든 연결을 확인하면서 날개 방향을 바꾸세요. 한 가지 공학적 결정을 설명하세요.',
+        steps: {
+          riddle: '세 개의 날개가 허브에 닿으면서 하나의 모델로 남으려면 어떻게 해야 할까요?',
+          design: '날개 하나를 옮기고 허브 주변 최소 3개 칸을 바꾸세요. 브러시로 나만의 답을 그리세요.',
+          mono: '단색 모드에서 세 날개를 끝에서 중심까지 모두 따라가 보세요.',
+          improve: '허브와의 모든 연결을 확인하면서 날개 방향을 바꾸세요.',
+          result: '허브, 날개, 지지대를 가리키고 각각의 역할을 말해 보세요.'
+        },
+        checklist: [
+          '활성화된 모든 칸이 하나의 부품으로 연결되어 있나요?',
+          '직접 바꾼 부분이 한 가지 색에서도 잘 읽히나요?',
+          '모양이 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-adventure-pack:adv_city_sundial': {
+        riddle: '햇빛이 반대쪽에서 비추면 그림자는 어디로 떨어질까요?',
+        grade23: '그림자 방향과 눈금 칸 최소 3개를 바꾸세요. 초기 템플릿을 직접 수정해야 합니다.',
+        grade46: '해시계 바늘 주위의 눈금을 다시 그리고 다른 빛의 방향을 보여주세요. 한 가지 공학적 결정을 설명하세요.',
+        steps: {
+          riddle: '햇빛이 반대쪽에서 비추면 그림자는 어디로 떨어질까요?',
+          design: '그림자 방향과 눈금 칸 최소 3개를 바꾸세요. 브러시로 나만의 답을 그리세요.',
+          mono: '모델을 돌려 그림자가 눈금과 높이로 구별되는지 확인하세요.',
+          improve: '해시계 바늘 주위의 눈금을 다시 그리고 다른 빛의 방향을 보여주세요.',
+          result: '바늘과 그림자를 보여주고 손전등이 방향을 어떻게 바꿀지 설명하세요.'
+        },
+        checklist: [
+          '활성화된 모든 칸이 하나의 부품으로 연결되어 있나요?',
+          '직접 바꾼 부분이 한 가지 색에서도 잘 읽히나요?',
+          '모양이 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-fun-engineering:ballista-bow': {
+        riddle: '레일을 더 짧거나 길게 만들면 화면 속 발사체가 떨어지는 위치가 바뀔까요?',
+        grade23: '레일 길이를 고르고 "발사"를 누른 뒤 공이 과녁 고리에 들어가는지 지켜보세요.',
+        grade46: '두 가지 레일 길이에 대한 결과를 예측해 보세요. 화면 속 착지 지점을 비교하고 왜 이것이 실제 사거리 측정이 아닌 데모인지 설명하세요.',
+        steps: {
+          riddle: 'V자형 활, 활시위, 레일, 움직이는 캐리지를 찾으세요.',
+          design: '레일 길이를 바꾸고 먼저 화면 속 공이 어디에 멈출지 말해 보세요.',
+          mono: '단일 필라멘트 모드를 켜세요. 활, 시위, 가운데 홈이 여전히 또렷한가요?',
+          improve: '짧은 레일과 긴 레일을 비교하세요. 고리 대비 화면 속 착지 위치가 어떻게 바뀌는지 확인하세요.',
+          result: '팀에 두 버전을 보여주고 애니메이션이 출력된 발리스타의 힘, 사거리, 강도를 증명하지 않는 이유를 설명하세요.'
+        },
+        checklist: [
+          '받침, 활, 레일이 눈에 보이는 지지대나 단단한 부분으로 연결되어 있나요?',
+          '단일 필라멘트 모드에서 실루엣을 알아볼 수 있나요?',
+          '받침과 움직이는 부품을 포함한 크기가 약 91 × 47 × 20 mm에 맞나요?'
+        ]
+      },
+      'studio-fun-engineering:frog-launcher': {
+        riddle: '혀 레버를 길게 하면 화면 속 공이 어떻게 이동할까요?',
+        grade23: '개구리의 눈과 혀를 찾으세요. 공을 발사하고 과녁 고리까지의 경로를 따라가 보세요.',
+        grade46: '짧은 레버와 긴 레버의 화면 결과를 예측하고 비교하세요. 왜 실제 점프 측정이 아닌지 설명하세요.',
+        steps: {
+          riddle: '낮은 몸체, 눈, 뒷다리, 움직이는 혀를 살펴보세요.',
+          design: '레버 길이를 바꾸고 발사 전에 예상 착지 지점을 말해 보세요.',
+          mono: '단일 필라멘트로 전환하세요. 색깔 없이도 개구리 실루엣이 잘 읽히나요?',
+          improve: '두 길이 값을 비교하고 화면 속 착지 지점이 바뀌는지 확인하세요.',
+          result: '개구리 발사 애니메이션이 출력 모델의 힘, 사거리, 강도를 증명하지 않는 이유를 설명하세요.'
+        },
+        checklist: [
+          '받침, 몸체, 받침점, 레버가 눈에 보이는 지지대나 단단한 부분으로 연결되어 있나요?',
+          '단일 필라멘트 모드에서 실루엣을 알아볼 수 있나요?',
+          '받침과 움직이는 부품을 포함한 크기가 약 92 × 38 × 28 mm에 맞나요?'
+        ]
+      },
+      'studio-fun-engineering:trebuchet': {
+        riddle: '레버의 어느 쪽이 더 길까요 — 주머니 쪽일까요, 평형추 쪽일까요?',
+        grade23: '틀, 긴 팔, 주머니, 평형추를 찾으세요. 화면 속 공의 비행을 따라가 보세요.',
+        grade46: '두 가지 팔 길이에 대한 결과를 예측하세요. 애니메이션이 실제 트레뷰셋의 에너지를 측정하지 않는 이유를 설명하세요.',
+        steps: {
+          riddle: '긴 투척 팔과 짧은 평형추 팔을 비교하세요.',
+          design: '팔 길이를 바꾸고 발사 전에 주머니가 어떻게 움직일지 설명해 보세요.',
+          mono: '단일 필라멘트를 켜세요. 삼각형 틀, 축, 평형추를 구별할 수 있나요?',
+          improve: '서로 다른 팔 길이로 화면 모델을 두 번 실행하고 착지 지점을 비교하세요.',
+          result: '화면 모델에 대해서만 결론을 내리세요: 실제 사거리, 힘, 강도를 증명하지는 않습니다.'
+        },
+        checklist: [
+          '받침, 삼각형 틀, 축, 레버가 눈에 보이는 지지대나 단단한 부분으로 연결되어 있나요?',
+          '단일 필라멘트 모드에서 실루엣을 알아볼 수 있나요?',
+          '받침과 움직이는 부품을 포함한 크기가 약 102 × 32 × 52 mm에 맞나요?'
+        ]
+      },
+      'studio-fun-engineering:truss-bridge': {
+        riddle: '다리 양쪽을 따라 삼각형을 이루는 들보는 어느 것인가요?',
+        grade23: '도로 상판과 옆면 삼각형을 찾으세요. "탐침 실행"을 누르고 경로를 지켜보세요.',
+        grade46: '경간 길이를 바꾸고 트러스와 화면 경로를 비교하세요. 탐침은 다리의 하중 용량을 측정하지 않습니다.',
+        steps: {
+          riddle: '삼각형으로 연결된 상판, 수직 기둥, 대각선 부재를 찾으세요.',
+          design: '경간 길이를 바꾸고 탐침의 이동 거리가 어떻게 바뀔지 예측하세요.',
+          mono: '단일 필라멘트로 전환하세요. 양쪽 트러스와 지지대가 잘 보이나요?',
+          improve: '탐침을 실행해 상판을 따라 반대편 끝까지 이동하는지 확인하세요.',
+          result: '화면 속 경로가 출력된 다리의 하중이나 강도 테스트가 아닌 이유를 설명하세요.'
+        },
+        checklist: [
+          '상판, 기둥, 트러스 대각선이 눈에 보이는 지지대나 단단한 부분으로 연결되어 있나요?',
+          '단일 필라멘트 모드에서 실루엣을 알아볼 수 있나요?',
+          '받침과 움직이는 부품을 포함한 크기가 약 74 × 24 × 33 mm에 맞나요?'
+        ]
+      },
+      'studio-fun-engineering:arch-bridge': {
+        riddle: '수직 끈(행거)은 어떻게 아치와 평평한 상판을 연결할까요?',
+        grade23: '두 아치, 행거, 상판을 찾으세요. 화면 속 탐침을 따라가 보세요.',
+        grade46: '아치 모양을 트러스 다리와 비교하세요. 강도를 측정하지 않는다는 점을 기억하며 경간을 바꾸고 경로를 확인하세요.',
+        steps: {
+          riddle: '상판 아래 아치와 짧은 수직 행거를 살펴보세요.',
+          design: '경간 길이를 바꾸고 탐침 경로가 얼마나 길어질지 예측하세요.',
+          mono: '단일 필라멘트 모드에서 두 아치, 행거, 상판이 잘 읽히는지 확인하세요.',
+          improve: '상판을 따라 탐침을 실행하세요. 이 다리의 모양을 삼각형 트러스와 비교하세요.',
+          result: '이 애니메이션은 구조의 하중 용량이나 강도가 아니라 경로만 보여준다는 점을 설명하세요.'
+        },
+        checklist: [
+          '상판, 지지대, 아치, 행거가 눈에 보이는 지지대나 단단한 부분으로 연결되어 있나요?',
+          '단일 필라멘트 모드에서 실루엣을 알아볼 수 있나요?',
+          '받침과 움직이는 부품을 포함한 크기가 약 74 × 25 × 33 mm에 맞나요?'
+        ]
+      },
+      'studio-fun-engineering:balance-dragon': {
+        riddle: '날개 끝 무게와 날개 길이가 가상의 밀기에 대한 드래곤의 반응을 어떻게 바꿀까요?',
+        grade23: '받침점과 날개 끝을 찾으세요. 화면 테스트를 실행하고 드래곤이 어느 쪽으로 기우는지 보세요.',
+        grade46: '두 가지 무게와 날개 폭 조합에 대한 반응을 예측하세요. 실제 안정성 측정으로 여기지 말고 화면 기울기를 비교하세요.',
+        steps: {
+          riddle: '코 받침점, 몸통, 무게가 실린 두 날개 끝을 찾으세요.',
+          design: '무게나 날개 폭을 바꾸고 실행 전에 화면 기울기 정도를 예측하세요.',
+          mono: '단일 필라멘트로 전환하세요. 머리, 몸통, 날개, 받침점이 잘 읽히나요?',
+          improve: '두 가지 설정으로 가상 밀기를 실행하고 얼마나 빨리, 몇 도로 가라앉는지 비교하세요.',
+          result: '이 반응은 출력 부품의 안정성, 힘, 강도의 증거가 아니라 교육용 애니메이션임을 설명하세요.'
+        },
+        checklist: [
+          '몸통, 날개, 중앙 받침점이 눈에 보이는 지지대나 단단한 부분으로 연결되어 있나요?',
+          '단일 필라멘트 모드에서 실루엣을 알아볼 수 있나요?',
+          '받침과 움직이는 부품을 포함한 크기가 약 84 × 88 × 27 mm에 맞나요?'
+        ]
+      },
+      'studio-fun-engineering:balance-owl': {
+        riddle: '더 긴 날개 끝에 무게를 추가하면 부엉이의 화면 반응이 바뀔까요?',
+        grade23: '귀, 날개, 중앙 돌기를 찾으세요. 화면 점검을 실행하고 부엉이를 지켜보세요.',
+        grade46: '두 가지 무게와 날개 폭 설정에 대한 부엉이의 반응을 비교하세요. 이것은 실제 균형 측정이 아닌 모델 기울기입니다.',
+        steps: {
+          riddle: '귀 깃털, 넓은 머리, 날개, 발을 찾으세요.',
+          design: '끝 무게나 날개 폭을 바꾸고 실행 전에 반응을 예측하세요.',
+          mono: '단일 필라멘트로 전환하세요. 넓은 날개와 귀로 부엉이를 알아볼 수 있나요?',
+          improve: '무게나 날개 폭이 다른 두 실행을 비교하고 최종 기울기가 어떻게 바뀌었는지 말해 보세요.',
+          result: '가상의 밀기가 출력된 부엉이의 실제 안정성이나 강도를 증명하지 않는 이유를 설명하세요.'
+        },
+        checklist: [
+          '몸통, 날개, 중앙 받침점이 눈에 보이는 지지대나 단단한 부분으로 연결되어 있나요?',
+          '단일 필라멘트 모드에서 실루엣을 알아볼 수 있나요?',
+          '받침과 움직이는 부품을 포함한 크기가 약 84 × 88 × 27 mm에 맞나요?'
+        ]
+      },
+      'studio-fun-engineering:balance-turtle': {
+        riddle: '넓게 벌린 지느러미 끝과 추가 무게가 거북이의 모델 반응을 어떻게 바꿀까요?',
+        grade23: '등껍질, 지느러미, 받침점을 찾으세요. 화면 점검을 실행하고 기울기를 지켜보세요.',
+        grade46: '두 가지 무게와 폭 조합에 대한 반응을 예측하고 비교하세요. 실제 안정성을 측정하는 것은 아닙니다.',
+        steps: {
+          riddle: '낮은 등껍질, 네 개의 지느러미, 중앙 받침점을 살펴보세요.',
+          design: '끝 무게나 폭을 바꾸고 실행 전에 기울기를 예측하세요.',
+          mono: '단일 필라멘트를 켜세요. 색깔 없이도 등껍질, 지느러미, 돌기가 잘 읽히나요?',
+          improve: '두 가지 설정을 실행하고 밀기 후 모델 기울기가 어떻게 바뀌는지 비교하세요.',
+          result: '출력된 거북이의 강도나 안정성을 증명한다고 보지 말고 화면 애니메이션에 대해 결론을 내리세요.'
+        },
+        checklist: [
+          '등껍질, 지느러미, 중앙 받침점이 눈에 보이는 지지대나 단단한 부분으로 연결되어 있나요?',
+          '단일 필라멘트 모드에서 실루엣을 알아볼 수 있나요?',
+          '받침과 움직이는 부품을 포함한 크기가 약 84 × 88 × 27 mm에 맞나요?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_compass_treasure_map': {
+        riddle: '팀이 나침반, 갈림길, 보물이 그려진 오래된 지도를 찾았습니다. 탐험가를 어느 길로 안내할까요?',
+        grade23: '브러시로 경로 칸 최소 3개를 바꾸세요. 나침반은 위쪽에 두고 길은 보물 X와 연결된 상태로 두세요.',
+        grade46: '주 경로와 짧은 가짜 갈림길을 만드세요. 길이를 비교하고 부조의 모든 부분이 이웃 칸과 닿아 있음을 보이세요.',
+        steps: {
+          riddle: '탐험가가 어디에서 잘못된 길로 들어설 수 있을까요? 지도에서 나침반, 갈림길, 보물을 찾으세요.',
+          design: '나침반에서 X까지 경로를 그리고, 되돌아가거나 막다른 길로 이어지는 갈림길 하나를 추가하세요.',
+          mono: '"🪨 단일 필라멘트"를 켜세요: 부조만으로 나침반, 경로, X를 구별할 수 있나요?',
+          improve: '외따로 떨어진 칸을 지우고 위에서 읽기 좋도록 길의 꺾임을 충분히 넓게 만드세요.',
+          result: '짝에게 지도를 건네세요: 올바른 길을 따라가며 어떤 단서로 보물을 찾았는지 설명하게 하세요.'
+        },
+        checklist: [
+          '한 가지 색에서도 나침반과 보물 X를 알아볼 수 있나요?',
+          '주 경로가 나침반에서 보물까지 이어지나요?',
+          '경로, 갈림길, 모든 부조 세부 요소가 연결되어 있나요?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_fossil_fern': {
+        riddle: '이 화석이 옛날에 식물이었다는 것을 어떤 무늬가 알려줄까요?',
+        grade23: '고사리가 나만의 발굴품처럼 보이도록 작은 잎 3개를 더하거나 빼세요.',
+        grade46: '쌍을 이룬 작은 잎의 리듬을 바꾸고 고사리의 성장 방향에 어떤 영향을 주는지 비교하세요.',
+        steps: {
+          riddle: '자국에서 주 잎맥과 가지를 찾으세요.',
+          design: '잎맥 양쪽에 나만의 작은 잎을 그리세요.',
+          mono: '한 가지 색에서도 부채꼴과 잎맥이 보이는지 확인하세요.',
+          improve: '작은 잎을 잎맥과 연결하고 불필요한 돌출부를 정리하세요.',
+          result: '짝에게 고사리가 어디서 자랐고 어떤 특징으로 알아보았는지 보여주세요.'
+        },
+        checklist: [
+          '모델의 눈에 보이는 모든 부분이 단단한 바닥과 연결되어 있나요?',
+          '"🌿 고대 고사리 자국"을 한 가지 색에서도 알아볼 수 있나요?',
+          '모든 부품과 고리를 포함해 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_dinosaur_track': {
+        riddle: '이 발자국을 남긴 공룡은 빠른 공룡일까요, 무거운 공룡일까요?',
+        grade23: '발가락 하나를 길게 늘리고 발자국 칸 3개를 바꾸세요.',
+        grade46: '발 버전을 두 가지로 만들고 발가락 비율이 움직임의 느낌을 어떻게 바꾸는지 비교하세요.',
+        steps: {
+          riddle: '세 개의 발가락과 발바닥을 찾으세요.',
+          design: '빠른 걸음 또는 무거운 걸음에 맞게 자국을 다시 만드세요.',
+          mono: '한 가지 색에서도 발가락 수를 셀 수 있는지 확인하세요.',
+          improve: '각 발가락을 발바닥과 연결하세요.',
+          result: '두 발자국을 비교하고 어느 쪽이 더 넓은 보폭처럼 보이는지 설명하세요.'
+        },
+        checklist: [
+          '모델의 눈에 보이는 모든 부분이 단단한 바닥과 연결되어 있나요?',
+          '"🦖 세 발가락 공룡 발자국"을 한 가지 색에서도 알아볼 수 있나요?',
+          '모든 부품과 고리를 포함해 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_ammonite_spiral': {
+        riddle: '가장 오래된 방에서 바깥쪽 능선까지 껍데기의 길을 어떻게 따라갈 수 있을까요?',
+        grade23: '말린 부분에 칸 3개를 추가하고 어느 쪽으로 자라는지 보여주세요.',
+        grade46: '나선을 다시 만들고 회전 수와 방의 너비를 비교하세요.',
+        steps: {
+          riddle: '껍데기의 중심과 바깥쪽 가장자리를 찾으세요.',
+          design: '안쪽에서 바깥쪽으로 방을 따라 길을 이어 그리세요.',
+          mono: '색깔 없이도 나선이 보이는지 확인하세요.',
+          improve: '감긴 줄 사이의 간격을 읽기 좋게 유지하고 능선이 끊어지지 않게 하세요.',
+          result: '손가락으로 중심에서 출발해 길을 따라가며 껍데기가 어디서 넓어지는지 설명하세요.'
+        },
+        checklist: [
+          '모델의 눈에 보이는 모든 부분이 단단한 바닥과 연결되어 있나요?',
+          '"🐚 암모나이트 나선"을 한 가지 색에서도 알아볼 수 있나요?',
+          '모든 부품과 고리를 포함해 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_crystal_cave': {
+        riddle: '어느 꺾임이 탐험가를 수정으로 안내하고, 어느 꺾임이 되돌아가게 만들까요?',
+        grade23: '수정 하나를 옮기고 경로 칸 3개를 바꾸세요.',
+        grade46: '주 통로와 짧은 가짜 갈림길을 만든 뒤 길의 길이를 비교하세요.',
+        steps: {
+          riddle: '입구, 꺾임, 수정을 찾으세요.',
+          design: '입구에서 가장 높은 수정 봉우리까지 경로를 그리세요.',
+          mono: '통로와 수정의 높이가 서로 다른지 확인하세요.',
+          improve: '외따로 떨어진 칸을 지우고 길의 꺾임을 넓게 만드세요.',
+          result: '짝에게 동굴을 건네어 내 힌트를 보고 주 수정을 찾게 하세요.'
+        },
+        checklist: [
+          '모델의 눈에 보이는 모든 부분이 단단한 바닥과 연결되어 있나요?',
+          '"💎 비밀 수정 동굴"을 한 가지 색에서도 알아볼 수 있나요?',
+          '모든 부품과 고리를 포함해 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_cardboard_house': {
+        riddle: '지붕 색이 다르지 않아도 집을 알아보는 데 어떤 세부 모양이 도움이 될까요?',
+        grade23: '문과 창문 하나를 바꾸고 집에 나만의 힌트를 추가하세요.',
+        grade46: '구멍이 벽을 여러 조각으로 나누지 않도록 앞면을 다시 만드세요.',
+        steps: {
+          riddle: '지붕, 창문, 문을 찾으세요.',
+          design: '앞면을 바꾸고 누가 사는지 알 수 있는 뚜렷한 특징을 하나 추가하세요.',
+          mono: '한 가지 색에서도 앞면이 잘 읽히는지 확인하세요.',
+          improve: '창문은 또렷하게 남기면서 지붕과 벽을 연결하세요.',
+          result: '친구가 실루엣만으로 내 집을 어떻게 알아볼 수 있는지 보여주세요.'
+        },
+        checklist: [
+          '모델의 눈에 보이는 모든 부분이 단단한 바닥과 연결되어 있나요?',
+          '"🏠 비밀 창문이 있는 집"을 한 가지 색에서도 알아볼 수 있나요?',
+          '모든 부품과 고리를 포함해 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_river_bridge': {
+        riddle: '상판이 양쪽 강둑을 연결하고 뚜렷한 경간을 남기려면 기둥을 어디에 세워야 할까요?',
+        grade23: '기둥 하나를 옮기고 상판 모양을 바꾸세요.',
+        grade46: '기둥 사이 간격이 다른 두 경간을 만들고 실루엣을 비교하세요.',
+        steps: {
+          riddle: '상판, 경간, 두 기둥을 찾으세요.',
+          design: '경간 하나를 다시 만들고 한쪽 강둑에서 다른 쪽까지의 길을 보여주세요.',
+          mono: '한 가지 색에서도 기둥이 보이는지 확인하세요.',
+          improve: '상판을 양쪽 기둥 모두와 연결하세요.',
+          result: '다리 버전을 비교하고 기둥 위치가 어떻게 바뀌었는지 설명하세요.'
+        },
+        checklist: [
+          '모델의 눈에 보이는 모든 부분이 단단한 바닥과 연결되어 있나요?',
+          '"🌉 강을 건너는 다리"를 한 가지 색에서도 알아볼 수 있나요?',
+          '모든 부품과 고리를 포함해 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_lighthouse_island': {
+        riddle: '바위 사이로 배를 안내하려면 등대가 어느 쪽을 비춰야 할까요?',
+        grade23: '불빛 줄기를 반대쪽으로 옮기고 섬 해안을 바꾸세요.',
+        grade46: '두 가지 신호 방향을 만들고 탑의 어느 회전이 그것을 나타내는지 설명하세요.',
+        steps: {
+          riddle: '탑, 불빛, 섬 가장자리를 찾으세요.',
+          design: '새로운 통로를 가리키도록 불빛을 다시 만드세요.',
+          mono: '부조 덕분에 불빛이 잘 읽히는지 확인하세요.',
+          improve: '탑을 섬과 연결하고 창문을 막지 마세요.',
+          result: '짝에게 새 신호를 보여주고 배를 어디로 안내하는지 설명하세요.'
+        },
+        checklist: [
+          '모델의 눈에 보이는 모든 부분이 단단한 바닥과 연결되어 있나요?',
+          '"🗼 바위섬 위의 등대"를 한 가지 색에서도 알아볼 수 있나요?',
+          '모든 부품과 고리를 포함해 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_owl_mask': {
+        riddle: '눈을 어떻게 바꾸면 부엉이가 집중한 표정이 되고, 어떻게 바꾸면 놀란 표정이 될까요?',
+        grade23: '눈 하나를 옮기고 부리를 바꿔 새로운 기분을 그리세요.',
+        grade46: '부엉이 표정 두 가지를 만들고 어떤 부조 특징이 감정을 전하는지 비교하세요.',
+        steps: {
+          riddle: '가면의 눈, 귀 깃털, 부리를 찾으세요.',
+          design: '기분을 바꾸기 위해 눈이나 부리를 다시 만드세요.',
+          mono: '한 가지 색에서도 표정 차이가 보이는지 확인하세요.',
+          improve: '부리를 가면과 연결하고 두 눈 사이에 간격을 두세요.',
+          result: '모델 이름을 말하지 말고 짝에게 기분을 맞혀 보라고 하세요.'
+        },
+        checklist: [
+          '모델의 눈에 보이는 모든 부분이 단단한 바닥과 연결되어 있나요?',
+          '"🦉 파수꾼 부엉이 가면"을 한 가지 색에서도 알아볼 수 있나요?',
+          '모든 부품과 고리를 포함해 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_fox_mask': {
+        riddle: '볼과 눈의 모양이 여우 가면의 기분을 어떻게 바꿀까요?',
+        grade23: '눈 주변 3개 칸을 바꾸고 다른 표정을 그리세요.',
+        grade46: '넓은 주둥이와 좁은 주둥이를 비교하고 실루엣에 어떤 영향을 주는지 설명하세요.',
+        steps: {
+          riddle: '세모난 귀, 눈, 뾰족한 주둥이를 찾으세요.',
+          design: '다른 기분을 위해 눈이나 볼을 다시 그리세요.',
+          mono: '주황색이 없어도 여우를 알아볼 수 있는지 확인하세요.',
+          improve: '귀에서 코까지 끊어지지 않는 윤곽을 유지하세요.',
+          result: '두 버전을 보여주고 짝에게 각각의 성격을 설명해 달라고 하세요.'
+        },
+        checklist: [
+          '모델의 눈에 보이는 모든 부분이 단단한 바닥과 연결되어 있나요?',
+          '"🦊 영리한 여우 가면"을 한 가지 색에서도 알아볼 수 있나요?',
+          '모든 부품과 고리를 포함해 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_cat_whiskers': {
+        riddle: '수염이 고양이가 경계하는지 기뻐하는지 어떻게 알려줄까요?',
+        grade23: '수염 3개의 방향을 바꾸고 고양이에게 나만의 기분을 주세요.',
+        grade46: '대칭 수염과 비대칭 수염을 비교하며 한 쌍의 표정을 만드세요.',
+        steps: {
+          riddle: '귀, 눈, 양쪽 세 개씩의 수염을 찾으세요.',
+          design: '새로운 기분을 위해 수염과 볼을 다시 만드세요.',
+          mono: '한 가지 색에서도 수염이 계속 잘 보이는지 확인하세요.',
+          improve: '수염을 볼과 연결하고 눈을 또렷하게 남기세요.',
+          result: '대칭 표정과 비대칭 표정을 비교하세요.'
+        },
+        checklist: [
+          '모델의 눈에 보이는 모든 부분이 단단한 바닥과 연결되어 있나요?',
+          '"🐱 수염 난 고양이 가면"을 한 가지 색에서도 알아볼 수 있나요?',
+          '모든 부품과 고리를 포함해 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_robot_face': {
+        riddle: '이 로봇이 정찰병인지, 도우미인지, 장난꾸러기인지 어떤 세부 모양이 알려줄까요?',
+        grade23: '버튼을 옮기거나 미소를 바꿔 로봇의 역할을 정해 보세요.',
+        grade46: '표시등 배치가 다른 두 가지 역할을 만들고 실루엣을 비교하세요.',
+        steps: {
+          riddle: '로봇의 안테나, 표시등, 입을 찾으세요.',
+          design: '새 역할에 맞게 버튼과 표정을 다시 만드세요.',
+          mono: '한 가지 색에서도 버튼과 미소가 읽히는지 확인하세요.',
+          improve: '안테나를 머리와 연결하고 패널을 정렬하세요.',
+          result: '짝에게 로봇을 보여주고 새로운 역할을 맞혀 보라고 하세요.'
+        },
+        checklist: [
+          '모델의 눈에 보이는 모든 부분이 단단한 바닥과 연결되어 있나요?',
+          '"🤖 단추 미소 로봇"을 한 가지 색에서도 알아볼 수 있나요?',
+          '모든 부품과 고리를 포함해 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_octopus_face': {
+        riddle: '다리의 어느 굽힘이 문어가 헤엄치는 모습이고, 어느 굽힘이 손 흔드는 모습일까요?',
+        grade23: '다리 두 개를 구부리고 문어에게 즐거운 표정을 주세요.',
+        grade46: '굽힘이 다른 두 포즈를 만들고 실루엣이 어느 쪽으로 움직이는지 비교하세요.',
+        steps: {
+          riddle: '머리, 눈, 다리를 찾으세요.',
+          design: '헤엄치거나 인사하는 포즈에 맞게 다리를 다시 만드세요.',
+          mono: '부조로 다리가 머리와 구별되는지 확인하세요.',
+          improve: '모든 다리를 머리와 연결하세요.',
+          result: '짝에게 두 포즈를 보여주고 움직임을 맞혀 보라고 하세요.'
+        },
+        checklist: [
+          '모델의 눈에 보이는 모든 부분이 단단한 바닥과 연결되어 있나요?',
+          '"🐙 물결 다리 문어"를 한 가지 색에서도 알아볼 수 있나요?',
+          '모든 부품과 고리를 포함해 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_big_dipper': {
+        riddle: '별 하나를 바꾸면 익숙한 별자리 무늬가 어떻게 달라질까요?',
+        grade23: '별 하나를 옮기고 그 별까지 새로운 선을 그리세요.',
+        grade46: '별 일곱 개는 유지하되 연결을 바꾸고 만들어진 별자리를 비교하세요.',
+        steps: {
+          riddle: '국자 몸통과 긴 손잡이를 찾으세요.',
+          design: '별 사이의 연결을 다시 만들거나 별 하나를 옮기세요.',
+          mono: '각 별이 선과 높이로 구별되는지 확인하세요.',
+          improve: '끊김 없이 별을 잇고 읽기 좋은 간격을 유지하세요.',
+          result: '짝에게 예전 모양이나 새로운 별자리 모양을 찾아보라고 하세요.'
+        },
+        checklist: [
+          '모델의 눈에 보이는 모든 부분이 단단한 바닥과 연결되어 있나요?',
+          '"✨ 북두칠성 별자리"를 한 가지 색에서도 알아볼 수 있나요?',
+          '모든 부품과 고리를 포함해 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_classroom_rocket': {
+        riddle: '어떤 날개 모양이 탐험가 로켓과 구조 로켓을 구별해 줄까요?',
+        grade23: '날개 모양을 바꾸고 엔진 불꽃 자국을 옮기세요.',
+        grade46: '두 가지 로켓 옆모습을 만들고 실루엣이 어떻게 다른 임무를 보여주는지 비교하세요.',
+        steps: {
+          riddle: '코, 둥근 창, 날개, 엔진을 찾으세요.',
+          design: '상상한 새 임무에 맞게 날개를 바꾸세요.',
+          mono: '색깔 없이도 창문과 날개가 잘 읽히는지 확인하세요.',
+          improve: '날개를 동체 및 엔진과 연결하세요.',
+          result: '두 임무의 실루엣이 어떻게 다른지 설명하세요.'
+        },
+        checklist: [
+          '모델의 눈에 보이는 모든 부분이 단단한 바닥과 연결되어 있나요?',
+          '"🚀 탐험가 로켓"을 한 가지 색에서도 알아볼 수 있나요?',
+          '모든 부품과 고리를 포함해 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_comet_trail': {
+        riddle: '꼬리가 혜성이 어느 쪽으로 날아가는지 어떻게 알려줄까요?',
+        grade23: '꼬리를 반대쪽으로 돌리고 몇 칸을 바꾸세요.',
+        grade46: '긴 직선 꼬리와 짧은 굽은 꼬리를 비교하고 방향의 차이를 설명하세요.',
+        steps: {
+          riddle: '별 머리와 두 갈래 꼬리를 찾으세요.',
+          design: '혜성이 다른 방향으로 날아가도록 꼬리를 다시 만드세요.',
+          mono: '색깔 힌트 없이도 방향이 보이는지 확인하세요.',
+          improve: '꼬리를 머리와 연결하고 두 갈래를 나누세요.',
+          result: '짝에게 혜성을 보여주고 비행 방향을 맞혀 보라고 하세요.'
+        },
+        checklist: [
+          '모델의 눈에 보이는 모든 부분이 단단한 바닥과 연결되어 있나요?',
+          '"☄️ 물결 꼬리 혜성"을 한 가지 색에서도 알아볼 수 있나요?',
+          '모든 부품과 고리를 포함해 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_crescent_sky': {
+        riddle: '달 모양을 잃지 않으면서 초승달을 가늘거나 넓게 만들려면 어떻게 해야 할까요?',
+        grade23: '초승달 너비를 바꾸고 별 하나를 옮기세요.',
+        grade46: '두 달의 위상을 비교하고 달의 어느 부분이 보이게 되었는지 설명하세요.',
+        steps: {
+          riddle: '달의 바깥쪽 호와 별들을 찾으세요.',
+          design: '다른 위상에 맞게 초승달을 다시 만드세요.',
+          mono: '달이 별과 높이로 구별되는지 확인하세요.',
+          improve: '호는 이어지게 두고 별은 뚜렷한 개별 기호로 만드세요.',
+          result: '두 위상을 비교하고 초승달이 어디서 넓어졌는지 가리키세요.'
+        },
+        checklist: [
+          '모델의 눈에 보이는 모든 부분이 단단한 바닥과 연결되어 있나요?',
+          '"🌙 초승달과 별빛 창문"을 한 가지 색에서도 알아볼 수 있나요?',
+          '모든 부품과 고리를 포함해 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_switchback_mountain': {
+        riddle: '곧은 비탈과 지그재그 고갯길 중 어느 길이 더 길까요?',
+        grade23: '꺾이는 지점 하나를 옮기고 정상 부근에 표식을 추가하세요.',
+        grade46: '짧은 길과 구불구불한 길을 만들고 꺾임 횟수를 비교하세요.',
+        steps: {
+          riddle: '산기슭, 꺾이는 지점, 정상을 찾으세요.',
+          design: '산기슭에서 고개까지 이어지는 등산로를 그리세요.',
+          mono: '등산로가 비탈과 높이로 분리되는지 확인하세요.',
+          improve: '경로의 모든 구간을 연결하고 정상을 뚜렷하게 남기세요.',
+          result: '두 길을 비교하고 꺾임이 더 많은 경로를 말하세요.'
+        },
+        checklist: [
+          '모델의 눈에 보이는 모든 부분이 단단한 바닥과 연결되어 있나요?',
+          '"⛰️ 지그재그 산악 고개"를 한 가지 색에서도 알아볼 수 있나요?',
+          '모든 부품과 고리를 포함해 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_bee_flower': {
+        riddle: '꿀벌이 어느 꽃에서 꿀을 모으는지 잘 보이게 하려면 어떻게 배치해야 할까요?',
+        grade23: '꿀벌을 다른 꽃잎으로 옮기고 날개를 다시 그리세요.',
+        grade46: '꽃 옆의 꿀벌 포즈 두 가지를 만들고 연결과 실루엣을 비교하세요.',
+        steps: {
+          riddle: '꿀벌, 꽃잎, 꽃심, 줄기를 찾으세요.',
+          design: '꿀벌을 꽃의 다른 부분으로 옮기세요.',
+          mono: '색깔 없이도 날개와 꽃잎이 잘 읽히는지 확인하세요.',
+          improve: '꽃잎을 꽃심과, 줄기를 꽃과 연결하세요.',
+          result: '두 버전에서 꿀벌이 꽃과 닿는 곳을 보여주세요.'
+        },
+        checklist: [
+          '모델의 눈에 보이는 모든 부분이 단단한 바닥과 연결되어 있나요?',
+          '"🐝 여섯 잎 꽃 위의 꿀벌"을 한 가지 색에서도 알아볼 수 있나요?',
+          '모든 부품과 고리를 포함해 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-fun-reliefs:funrelief_dragon_shield': {
+        riddle: '이 방패가 드래곤 수호자의 것임을 어떤 기호가 보여줄까요?',
+        grade23: '가운데 기호를 바꾸고 방패에 나만의 기호를 추가하세요.',
+        grade46: '대칭 뿔이 있는 엠블럼을 만들고 어느 부분이 쌍으로 남아야 하는지 설명하세요.',
+        steps: {
+          riddle: '방패 테두리, 뿔, 가운데 기호를 찾으세요.',
+          design: '새 수호자를 위해 기호와 비늘을 다시 만드세요.',
+          mono: '한 가지 색에서도 기호와 뿔이 눈에 띄는지 확인하세요.',
+          improve: '방패 테두리를 이어지게 두고 뿔을 위쪽 부분과 연결하세요.',
+          result: '짝에게 엠블럼을 보여주고 새로운 성격을 설명하세요.'
+        },
+        checklist: [
+          '모델의 눈에 보이는 모든 부분이 단단한 바닥과 연결되어 있나요?',
+          '"🐉 드래곤 수호자의 방패"를 한 가지 색에서도 알아볼 수 있나요?',
+          '모든 부품과 고리를 포함해 28.8 × 28.8 × 7.2 mm 이내에 들어가나요?'
+        ]
+      },
+      'studio-fun-discoveries:character-iron-mole': {
+        riddle: '두더지가 터널을 파고 작은 돌에 닿아야 합니다. 어떤 코 모양과 넓은 앞발이 땅을 파는 데 도움이 될까요?',
+        grade23: '몸통 굵기와 머리 크기를 바꾸세요. 더 넓은 앞부분과 더 긴 코를 보여주세요.',
+        grade46: '몸통 굵기와 머리 크기가 다른 두 버전을 만드세요. 긴 몸, 코, 앞발이 좁거나 넓은 터널에 맞게 실루엣을 어떻게 바꾸는지 비교하세요.',
+        steps: {
+          riddle: '모델에서 네 발, 삽처럼 넓은 코, 납작한 꼬리를 찾으세요.',
+          design: '몸통 굵기를 바꾼 뒤 내 터널에 맞는 머리 크기를 고르세요.',
+          mono: '"🪨 단일 필라멘트"를 켜세요: 긴 몸, 코, 큰 앞발로 두더지를 알아볼 수 있나요?',
+          improve: '두 슬라이더 값을 비교하고 몸통 대비 코가 어떻게 변하는지 확인하세요.',
+          result: '짝에게 두 버전을 모두 보여주세요. 좁거나 넓은 터널용 두더지를 고르고 이유를 설명하게 하세요.'
+        },
+        checklist: [
+          '네 발이 모두 몸과 연결되어 있고 받침대에 닿아 있나요?',
+          '한 가지 색에서도 긴 몸, 코, 꼬리로 두더지를 알아볼 수 있나요?',
+          '받침대를 포함한 모델 크기가 목표 크기 54 × 28 × 48 mm에 맞나요?'
+        ]
+      },
+      'studio-fun-discoveries:optical-mountain-sailboat': {
+        riddle: '어떻게 하나의 도형이 앞에서는 두 봉우리로, 옆에서는 돛단배로 보일 수 있을까요?',
+        grade23: '"대각선"과 "한 줄"을 전환한 뒤 "앞 (0°)"과 "옆 (90°)"을 누르세요. 돛, 돛대, 선체를 찾으세요.',
+        grade46: '돛과 봉우리의 이동이 두 실루엣을 어떻게 바꿀지 예측하세요. 한 가지 색에서 확인하고 공통 지지 기둥이 어디를 지나는지 설명하세요.',
+        steps: {
+          riddle: '앞에서 무엇이 보이고 옆에서 무엇이 보일지 예측하세요.',
+          design: '배치를 전환하세요: "대각선"에서는 돛이 왼쪽, "한 줄"에서는 오른쪽에 있습니다.',
+          mono: '"🪨 단일 필라멘트"를 켜고 0°와 90° 시야를 확인하세요.',
+          improve: '배치를 한 번 더 전환하고 봉우리와 돛이 어떻게 이동했는지 확인하세요.',
+          result: '모양 이름을 말하지 말고 짝에게 옆에서 모델을 보여주세요. 짝이 돌려서 두 투영을 모두 맞히게 하세요.'
+        },
+        checklist: [
+          '복셀 부분들이 서로 그리고 받침대의 공통 지지대와 연결되어 있나요?',
+          '한 가지 색에서도 앞면의 두 봉우리와 옆면의 돛, 돛대, 선체를 알아볼 수 있나요?',
+          '모델과 받침대가 목표 크기 약 29 × 33 × 29 mm 안에 들어가나요?'
+        ]
+      },
+      'studio-fun-discoveries:character-owl_scout': {
+        riddle: '부엉이가 어떻게 좁은 동굴을 지나며 앞길을 볼 수 있을까요?',
+        grade23: '두 슬라이더를 바꾸고 실루엣이 어떻게 변했는지 보여주세요. 받침대에 닿는 모든 부분이 보이게 유지하세요.',
+        grade46: '머리 크기와 몸통 굵기가 다른 두 버전을 만드세요. 각 비율이 이야기 속 캐릭터의 역할을 어떻게 강조하는지 설명하세요.',
+        steps: {
+          riddle: '넓은 날개와 높은 머리를 찾으세요. 어떤 모양이 부엉이가 바위 사이를 날도록 도울까요?',
+          design: '몸통 굵기를 바꾼 다음 머리 크기를 바꾸세요. 모델을 앞과 옆에서 보세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 색깔 없이도 주 형태와 지지 부분이 잘 읽히는지 확인하세요.',
+          improve: '원래 비율과 새 비율을 비교하세요. 발, 날개 또는 다른 지지 부분이 바닥에 닿는지 확인하세요.',
+          result: '짝에게 두 버전을 보여주고 어느 쪽이 캐릭터 역할을 더 잘 전달하는지 골라 달라고 하세요.'
+        },
+        checklist: [
+          '모든 발, 날개 및 아래쪽 부분이 몸과 연결되어 있고 받침대에 닿아 있나요?',
+          '한 가지 색에서도 실루엣으로 의도한 캐릭터를 알아볼 수 있나요?',
+          '받침대를 포함한 모델 크기가 지정된 목표 크기에 맞나요?'
+        ]
+      },
+      'studio-fun-discoveries:character-shell_turtle': {
+        riddle: '어떤 모양이 거북이가 바위 사이를 지나가고 등을 보호하는 데 도움이 될까요?',
+        grade23: '두 슬라이더를 바꾸고 실루엣이 어떻게 변했는지 보여주세요. 받침대에 닿는 모든 부분이 보이게 유지하세요.',
+        grade46: '머리 크기와 몸통 굵기가 다른 두 버전을 만드세요. 각 비율이 이야기 속 캐릭터의 역할을 어떻게 강조하는지 설명하세요.',
+        steps: {
+          riddle: '넓은 등껍질, 네 발, 앞쪽 머리를 찾으세요. 발이 받침대 위에 서 있는지 확인하세요.',
+          design: '몸통 굵기를 바꾼 다음 머리 크기를 바꾸세요. 모델을 앞과 옆에서 보세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 색깔 없이도 주 형태와 지지 부분이 잘 읽히는지 확인하세요.',
+          improve: '원래 비율과 새 비율을 비교하세요. 발, 날개 또는 다른 지지 부분이 바닥에 닿는지 확인하세요.',
+          result: '짝에게 두 버전을 보여주고 어느 쪽이 캐릭터 역할을 더 잘 전달하는지 골라 달라고 하세요.'
+        },
+        checklist: [
+          '모든 발, 날개 및 아래쪽 부분이 몸과 연결되어 있고 받침대에 닿아 있나요?',
+          '한 가지 색에서도 실루엣으로 의도한 캐릭터를 알아볼 수 있나요?',
+          '받침대를 포함한 모델 크기가 지정된 목표 크기에 맞나요?'
+        ]
+      },
+      'studio-fun-discoveries:character-longneck_helper': {
+        riddle: '캐릭터가 균형을 잃지 않고 높은 나뭇가지의 깃발을 어떻게 꺼낼까요?',
+        grade23: '두 슬라이더를 바꾸고 실루엣이 어떻게 변했는지 보여주세요. 받침대에 닿는 모든 부분이 보이게 유지하세요.',
+        grade46: '머리 크기와 몸통 굵기가 다른 두 버전을 만드세요. 각 비율이 이야기 속 캐릭터의 역할을 어떻게 강조하는지 설명하세요.',
+        steps: {
+          riddle: '긴 목과 짧은 다리를 비교하세요. 바닥이 높은 형상을 어떻게 받쳐 주는지 보세요.',
+          design: '몸통 굵기를 바꾼 다음 머리 크기를 바꾸세요. 모델을 앞과 옆에서 보세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 색깔 없이도 주 형태와 지지 부분이 잘 읽히는지 확인하세요.',
+          improve: '원래 비율과 새 비율을 비교하세요. 발, 날개 또는 다른 지지 부분이 바닥에 닿는지 확인하세요.',
+          result: '짝에게 두 버전을 보여주고 어느 쪽이 캐릭터 역할을 더 잘 전달하는지 골라 달라고 하세요.'
+        },
+        checklist: [
+          '모든 발, 날개 및 아래쪽 부분이 몸과 연결되어 있고 받침대에 닿아 있나요?',
+          '한 가지 색에서도 실루엣으로 의도한 캐릭터를 알아볼 수 있나요?',
+          '받침대를 포함한 모델 크기가 지정된 목표 크기에 맞나요?'
+        ]
+      },
+      'studio-fun-discoveries:character-spring_frog': {
+        riddle: '어떤 넓은 다리가 개구리가 시냇물을 뛰어넘는 데 도움이 될까요?',
+        grade23: '두 슬라이더를 바꾸고 실루엣이 어떻게 변했는지 보여주세요. 받침대에 닿는 모든 부분이 보이게 유지하세요.',
+        grade46: '머리 크기와 몸통 굵기가 다른 두 버전을 만드세요. 각 비율이 이야기 속 캐릭터의 역할을 어떻게 강조하는지 설명하세요.',
+        steps: {
+          riddle: '넓은 뒷다리 허벅지와 벌린 앞발을 찾으세요. 네 발 모두 바닥에 닿는지 확인하세요.',
+          design: '몸통 굵기를 바꾼 다음 머리 크기를 바꾸세요. 모델을 앞과 옆에서 보세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 색깔 없이도 주 형태와 지지 부분이 잘 읽히는지 확인하세요.',
+          improve: '원래 비율과 새 비율을 비교하세요. 발, 날개 또는 다른 지지 부분이 바닥에 닿는지 확인하세요.',
+          result: '짝에게 두 버전을 보여주고 어느 쪽이 캐릭터 역할을 더 잘 전달하는지 골라 달라고 하세요.'
+        },
+        checklist: [
+          '모든 발, 날개 및 아래쪽 부분이 몸과 연결되어 있고 받침대에 닿아 있나요?',
+          '한 가지 색에서도 실루엣으로 의도한 캐릭터를 알아볼 수 있나요?',
+          '받침대를 포함한 모델 크기가 지정된 목표 크기에 맞나요?'
+        ]
+      },
+      'studio-fun-discoveries:character-antenna_crab': {
+        riddle: '게가 친구들에게 신호를 보내면서 동시에 좁은 틈을 어떻게 통과할까요?',
+        grade23: '두 슬라이더를 바꾸고 실루엣이 어떻게 변했는지 보여주세요. 받침대에 닿는 모든 부분이 보이게 유지하세요.',
+        grade46: '머리 크기와 몸통 굵기가 다른 두 버전을 만드세요. 각 비율이 이야기 속 캐릭터의 역할을 어떻게 강조하는지 설명하세요.',
+        steps: {
+          riddle: '여섯 개의 옆다리, 두 집게발, 높은 안테나를 찾으세요. 다리가 받침대에 어떻게 기대는지 따라가 보세요.',
+          design: '몸통 굵기를 바꾼 다음 머리 크기를 바꾸세요. 모델을 앞과 옆에서 보세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 색깔 없이도 주 형태와 지지 부분이 잘 읽히는지 확인하세요.',
+          improve: '원래 비율과 새 비율을 비교하세요. 발, 날개 또는 다른 지지 부분이 바닥에 닿는지 확인하세요.',
+          result: '짝에게 두 버전을 보여주고 어느 쪽이 캐릭터 역할을 더 잘 전달하는지 골라 달라고 하세요.'
+        },
+        checklist: [
+          '모든 발, 날개 및 아래쪽 부분이 몸과 연결되어 있고 받침대에 닿아 있나요?',
+          '한 가지 색에서도 실루엣으로 의도한 캐릭터를 알아볼 수 있나요?',
+          '받침대를 포함한 모델 크기가 지정된 목표 크기에 맞나요?'
+        ]
+      },
+      'studio-fun-discoveries:character-seed_glider': {
+        riddle: '씨앗 글라이더가 큰 나무들 사이에서 어떻게 낙하 속도를 늦출까요?',
+        grade23: '두 슬라이더를 바꾸고 실루엣이 어떻게 변했는지 보여주세요. 받침대에 닿는 모든 부분이 보이게 유지하세요.',
+        grade46: '머리 크기와 몸통 굵기가 다른 두 버전을 만드세요. 각 비율이 이야기 속 캐릭터의 역할을 어떻게 강조하는지 설명하세요.',
+        steps: {
+          riddle: '가운데 축과 넓은 계단식 날개를 찾으세요. 날개 아래쪽 가장자리가 바닥에 닿는지 확인하세요.',
+          design: '몸통 굵기를 바꾼 다음 머리 크기를 바꾸세요. 모델을 앞과 옆에서 보세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 색깔 없이도 주 형태와 지지 부분이 잘 읽히는지 확인하세요.',
+          improve: '원래 비율과 새 비율을 비교하세요. 발, 날개 또는 다른 지지 부분이 바닥에 닿는지 확인하세요.',
+          result: '짝에게 두 버전을 보여주고 어느 쪽이 캐릭터 역할을 더 잘 전달하는지 골라 달라고 하세요.'
+        },
+        checklist: [
+          '모든 발, 날개 및 아래쪽 부분이 몸과 연결되어 있고 받침대에 닿아 있나요?',
+          '한 가지 색에서도 실루엣으로 의도한 캐릭터를 알아볼 수 있나요?',
+          '받침대를 포함한 모델 크기가 지정된 목표 크기에 맞나요?'
+        ]
+      },
+      'studio-fun-discoveries:character-lantern_keeper': {
+        riddle: '등불 지기가 높은 등불을 넘어뜨리지 않고 어떻게 길을 비출까요?',
+        grade23: '두 슬라이더를 바꾸고 실루엣이 어떻게 변했는지 보여주세요. 받침대에 닿는 모든 부분이 보이게 유지하세요.',
+        grade46: '머리 크기와 몸통 굵기가 다른 두 버전을 만드세요. 각 비율이 이야기 속 캐릭터의 역할을 어떻게 강조하는지 설명하세요.',
+        steps: {
+          riddle: '수직 기둥, 가운데 등불, 넓은 지붕을 찾으세요. 틀이 바닥에 놓여 있는지 확인하세요.',
+          design: '몸통 굵기를 바꾼 다음 머리 크기를 바꾸세요. 모델을 앞과 옆에서 보세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 색깔 없이도 주 형태와 지지 부분이 잘 읽히는지 확인하세요.',
+          improve: '원래 비율과 새 비율을 비교하세요. 발, 날개 또는 다른 지지 부분이 바닥에 닿는지 확인하세요.',
+          result: '짝에게 두 버전을 보여주고 어느 쪽이 캐릭터 역할을 더 잘 전달하는지 골라 달라고 하세요.'
+        },
+        checklist: [
+          '모든 발, 날개 및 아래쪽 부분이 몸과 연결되어 있고 받침대에 닿아 있나요?',
+          '한 가지 색에서도 실루엣으로 의도한 캐릭터를 알아볼 수 있나요?',
+          '받침대를 포함한 모델 크기가 지정된 목표 크기에 맞나요?'
+        ]
+      },
+      'studio-fun-discoveries:character-cave_bat': {
+        riddle: '어떤 모양이 박쥐가 어두운 동굴 안에서 방향을 돌리는 데 도움이 될까요?',
+        grade23: '두 슬라이더를 바꾸고 실루엣이 어떻게 변했는지 보여주세요. 받침대에 닿는 모든 부분이 보이게 유지하세요.',
+        grade46: '머리 크기와 몸통 굵기가 다른 두 버전을 만드세요. 각 비율이 이야기 속 캐릭터의 역할을 어떻게 강조하는지 설명하세요.',
+        steps: {
+          riddle: '넓은 날개, 좁은 몸통, 귀를 찾으세요. 한 가지 색에서 지지 상태를 확인하세요.',
+          design: '몸통 굵기를 바꾼 다음 머리 크기를 바꾸세요. 모델을 앞과 옆에서 보세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 색깔 없이도 주 형태와 지지 부분이 잘 읽히는지 확인하세요.',
+          improve: '원래 비율과 새 비율을 비교하세요. 발, 날개 또는 다른 지지 부분이 바닥에 닿는지 확인하세요.',
+          result: '짝에게 두 버전을 보여주고 어느 쪽이 캐릭터 역할을 더 잘 전달하는지 골라 달라고 하세요.'
+        },
+        checklist: [
+          '모든 발, 날개 및 아래쪽 부분이 몸과 연결되어 있고 받침대에 닿아 있나요?',
+          '한 가지 색에서도 실루엣으로 의도한 캐릭터를 알아볼 수 있나요?',
+          '받침대를 포함한 모델 크기가 지정된 목표 크기에 맞나요?'
+        ]
+      },
+      'studio-fun-discoveries:character-pebble_goat': {
+        riddle: '산염소가 좁은 바위 턱 위에서 어떻게 버틸 수 있을까요?',
+        grade23: '두 슬라이더를 바꾸고 실루엣이 어떻게 변했는지 보여주세요. 받침대에 닿는 모든 부분이 보이게 유지하세요.',
+        grade46: '머리 크기와 몸통 굵기가 다른 두 버전을 만드세요. 각 비율이 이야기 속 캐릭터의 역할을 어떻게 강조하는지 설명하세요.',
+        steps: {
+          riddle: '네 개의 발굽, 올라간 등, 뿔을 찾으세요. 발굽이 몸과 바닥에 연결되어 있는지 확인하세요.',
+          design: '몸통 굵기를 바꾼 다음 머리 크기를 바꾸세요. 모델을 앞과 옆에서 보세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 색깔 없이도 주 형태와 지지 부분이 잘 읽히는지 확인하세요.',
+          improve: '원래 비율과 새 비율을 비교하세요. 발, 날개 또는 다른 지지 부분이 바닥에 닿는지 확인하세요.',
+          result: '짝에게 두 버전을 보여주고 어느 쪽이 캐릭터 역할을 더 잘 전달하는지 골라 달라고 하세요.'
+        },
+        checklist: [
+          '모든 발, 날개 및 아래쪽 부분이 몸과 연결되어 있고 받침대에 닿아 있나요?',
+          '한 가지 색에서도 실루엣으로 의도한 캐릭터를 알아볼 수 있나요?',
+          '받침대를 포함한 모델 크기가 지정된 목표 크기에 맞나요?'
+        ]
+      },
+      'studio-fun-discoveries:character-reef_guard': {
+        riddle: '수호자가 산호 사이를 지나 좁은 통로에서 어떻게 방향을 돌릴까요?',
+        grade23: '두 슬라이더를 바꾸고 실루엣이 어떻게 변했는지 보여주세요. 받침대에 닿는 모든 부분이 보이게 유지하세요.',
+        grade46: '머리 크기와 몸통 굵기가 다른 두 버전을 만드세요. 각 비율이 이야기 속 캐릭터의 역할을 어떻게 강조하는지 설명하세요.',
+        steps: {
+          riddle: '옆지느러미와 꼬리를 찾으세요. 모든 지느러미가 몸과 연결되어 있고 지지를 받는지 확인하세요.',
+          design: '몸통 굵기를 바꾼 다음 머리 크기를 바꾸세요. 모델을 앞과 옆에서 보세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 색깔 없이도 주 형태와 지지 부분이 잘 읽히는지 확인하세요.',
+          improve: '원래 비율과 새 비율을 비교하세요. 발, 날개 또는 다른 지지 부분이 바닥에 닿는지 확인하세요.',
+          result: '짝에게 두 버전을 보여주고 어느 쪽이 캐릭터 역할을 더 잘 전달하는지 골라 달라고 하세요.'
+        },
+        checklist: [
+          '모든 발, 날개 및 아래쪽 부분이 몸과 연결되어 있고 받침대에 닿아 있나요?',
+          '한 가지 색에서도 실루엣으로 의도한 캐릭터를 알아볼 수 있나요?',
+          '받침대를 포함한 모델 크기가 지정된 목표 크기에 맞나요?'
+        ]
+      },
+      'studio-fun-discoveries:character-drillbot': {
+        riddle: '어떤 앞쪽 드릴이 로봇이 부드러운 흙을 뚫고 길을 내는 데 도움이 될까요?',
+        grade23: '두 슬라이더를 바꾸고 실루엣이 어떻게 변했는지 보여주세요. 받침대에 닿는 모든 부분이 보이게 유지하세요.',
+        grade46: '머리 크기와 몸통 굵기가 다른 두 버전을 만드세요. 각 비율이 이야기 속 캐릭터의 역할을 어떻게 강조하는지 설명하세요.',
+        steps: {
+          riddle: '두 개의 무한궤도, 조종실, 앞으로 나온 드릴을 찾으세요. 바닥과 연결되어 있는지 확인하세요.',
+          design: '몸통 굵기를 바꾼 다음 머리 크기를 바꾸세요. 모델을 앞과 옆에서 보세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 색깔 없이도 주 형태와 지지 부분이 잘 읽히는지 확인하세요.',
+          improve: '원래 비율과 새 비율을 비교하세요. 발, 날개 또는 다른 지지 부분이 바닥에 닿는지 확인하세요.',
+          result: '짝에게 두 버전을 보여주고 어느 쪽이 캐릭터 역할을 더 잘 전달하는지 골라 달라고 하세요.'
+        },
+        checklist: [
+          '모든 발, 날개 및 아래쪽 부분이 몸과 연결되어 있고 받침대에 닿아 있나요?',
+          '한 가지 색에서도 실루엣으로 의도한 캐릭터를 알아볼 수 있나요?',
+          '받침대를 포함한 모델 크기가 지정된 목표 크기에 맞나요?'
+        ]
+      },
+      'studio-fun-discoveries:optical-pine_candle': {
+        riddle: '하나의 도형이 소나무이자 촛불일 수 있을까요?',
+        grade23: '배치를 전환한 뒤 한 가지 색에서 두 정투영 시야를 모두 확인하세요. 알아볼 수 있는 부분을 말해 보세요.',
+        grade46: '배치를 전환한 뒤 두 투영에서 무엇이 바뀔지 예측하세요. 형태를 확인하고 공통 지지대를 따라가며 실루엣이 다른 이유를 설명하세요.',
+        steps: {
+          riddle: '앞에서 소나무 가지를, 옆에서 촛불 불꽃을 찾으세요. 그런 다음 배치를 전환하세요.',
+          design: '"대각선"과 "한 줄"을 전환하세요. 입체 부분의 위치가 어떻게 바뀌었는지 찾으세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 앞과 옆 시야를 확인하세요.',
+          improve: '스위치를 두 번째 위치에 두고 두 실루엣과 공통 지지대를 다시 확인하세요.',
+          result: '짝에게 두 각도에서 모델을 보여주세요. 두 모양을 모두 말하고 받침대 연결부를 찾게 하세요.'
+        },
+        checklist: [
+          '모양 부분과 공통 지지대가 떨어진 섬 없이 바닥과 연결되어 있나요?',
+          '한 가지 색에서 원하는 각도로 의도한 두 실루엣을 모두 알아볼 수 있나요?',
+          '받침대를 포함한 모델 크기가 지정된 목표 크기에 맞나요?'
+        ]
+      },
+      'studio-fun-discoveries:optical-mushroom_kite': {
+        riddle: '이 도형에서 버섯 기둥은 어디에 숨어 있고, 연은 어디에 있을까요?',
+        grade23: '배치를 전환한 뒤 한 가지 색에서 두 정투영 시야를 모두 확인하세요. 알아볼 수 있는 부분을 말해 보세요.',
+        grade46: '배치를 전환한 뒤 두 투영에서 무엇이 바뀔지 예측하세요. 형태를 확인하고 공통 지지대를 따라가며 실루엣이 다른 이유를 설명하세요.',
+        steps: {
+          riddle: '버섯 갓과 좁아진 기둥을 찾은 뒤, 옆에서 마름모꼴 실루엣을 확인하세요.',
+          design: '"대각선"과 "한 줄"을 전환하세요. 입체 부분의 위치가 어떻게 바뀌었는지 찾으세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 앞과 옆 시야를 확인하세요.',
+          improve: '스위치를 두 번째 위치에 두고 두 실루엣과 공통 지지대를 다시 확인하세요.',
+          result: '짝에게 두 각도에서 모델을 보여주세요. 두 모양을 모두 말하고 받침대 연결부를 찾게 하세요.'
+        },
+        checklist: [
+          '모양 부분과 공통 지지대가 떨어진 섬 없이 바닥과 연결되어 있나요?',
+          '한 가지 색에서 원하는 각도로 의도한 두 실루엣을 모두 알아볼 수 있나요?',
+          '받침대를 포함한 모델 크기가 지정된 목표 크기에 맞나요?'
+        ]
+      },
+      'studio-fun-discoveries:optical-rocket_key': {
+        riddle: '로켓의 어느 부분이 열쇠의 머리와 긴 막대로 변할까요?',
+        grade23: '배치를 전환한 뒤 한 가지 색에서 두 정투영 시야를 모두 확인하세요. 알아볼 수 있는 부분을 말해 보세요.',
+        grade46: '배치를 전환한 뒤 두 투영에서 무엇이 바뀔지 예측하세요. 형태를 확인하고 공통 지지대를 따라가며 실루엣이 다른 이유를 설명하세요.',
+        steps: {
+          riddle: '로켓의 앞코 원뿔과 안정 날개를 찾은 뒤, 옆에서 열쇠 머리와 막대를 보세요.',
+          design: '"대각선"과 "한 줄"을 전환하세요. 입체 부분의 위치가 어떻게 바뀌었는지 찾으세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 앞과 옆 시야를 확인하세요.',
+          improve: '스위치를 두 번째 위치에 두고 두 실루엣과 공통 지지대를 다시 확인하세요.',
+          result: '짝에게 두 각도에서 모델을 보여주세요. 두 모양을 모두 말하고 받침대 연결부를 찾게 하세요.'
+        },
+        checklist: [
+          '모양 부분과 공통 지지대가 떨어진 섬 없이 바닥과 연결되어 있나요?',
+          '한 가지 색에서 원하는 각도로 의도한 두 실루엣을 모두 알아볼 수 있나요?',
+          '받침대를 포함한 모델 크기가 지정된 목표 크기에 맞나요?'
+        ]
+      },
+      'studio-fun-discoveries:optical-coral_lighthouse': {
+        riddle: '하나의 도형이 어떻게 산호 가지와 감시탑을 보여줄 수 있을까요?',
+        grade23: '배치를 전환한 뒤 한 가지 색에서 두 정투영 시야를 모두 확인하세요. 알아볼 수 있는 부분을 말해 보세요.',
+        grade46: '배치를 전환한 뒤 두 투영에서 무엇이 바뀔지 예측하세요. 형태를 확인하고 공통 지지대를 따라가며 실루엣이 다른 이유를 설명하세요.',
+        steps: {
+          riddle: '앞에서 여러 산호 가지를 찾고, 옆에서 등대의 좁은 꼭대기를 찾으세요.',
+          design: '"대각선"과 "한 줄"을 전환하세요. 입체 부분의 위치가 어떻게 바뀌었는지 찾으세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 앞과 옆 시야를 확인하세요.',
+          improve: '스위치를 두 번째 위치에 두고 두 실루엣과 공통 지지대를 다시 확인하세요.',
+          result: '짝에게 두 각도에서 모델을 보여주세요. 두 모양을 모두 말하고 받침대 연결부를 찾게 하세요.'
+        },
+        checklist: [
+          '모양 부분과 공통 지지대가 떨어진 섬 없이 바닥과 연결되어 있나요?',
+          '한 가지 색에서 원하는 각도로 의도한 두 실루엣을 모두 알아볼 수 있나요?',
+          '받침대를 포함한 모델 크기가 지정된 목표 크기에 맞나요?'
+        ]
+      },
+      'studio-fun-discoveries:optical-moon_arch': {
+        riddle: '모델을 옆에서 볼 때 아치의 뚫린 구멍은 어디에 숨어 있을까요?',
+        grade23: '배치를 전환한 뒤 한 가지 색에서 두 정투영 시야를 모두 확인하세요. 알아볼 수 있는 부분을 말해 보세요.',
+        grade46: '배치를 전환한 뒤 두 투영에서 무엇이 바뀔지 예측하세요. 형태를 확인하고 공통 지지대를 따라가며 실루엣이 다른 이유를 설명하세요.',
+        steps: {
+          riddle: '앞에서 위쪽 기둥 사이의 두 틈을 확인하고, 옆에서 꽉 찬 형태를 확인하세요.',
+          design: '"대각선"과 "한 줄"을 전환하세요. 입체 부분의 위치가 어떻게 바뀌었는지 찾으세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 앞과 옆 시야를 확인하세요.',
+          improve: '스위치를 두 번째 위치에 두고 두 실루엣과 공통 지지대를 다시 확인하세요.',
+          result: '짝에게 두 각도에서 모델을 보여주세요. 두 모양을 모두 말하고 받침대 연결부를 찾게 하세요.'
+        },
+        checklist: [
+          '모양 부분과 공통 지지대가 떨어진 섬 없이 바닥과 연결되어 있나요?',
+          '한 가지 색에서 원하는 각도로 의도한 두 실루엣을 모두 알아볼 수 있나요?',
+          '받침대를 포함한 모델 크기가 지정된 목표 크기에 맞나요?'
+        ]
+      },
+      'studio-fun-discoveries:optical-leaf_vane': {
+        riddle: '나뭇잎을 옆으로 돌리면 어떻게 바람을 잡을까요?',
+        grade23: '배치를 전환한 뒤 한 가지 색에서 두 정투영 시야를 모두 확인하세요. 알아볼 수 있는 부분을 말해 보세요.',
+        grade46: '배치를 전환한 뒤 두 투영에서 무엇이 바뀔지 예측하세요. 형태를 확인하고 공통 지지대를 따라가며 실루엣이 다른 이유를 설명하세요.',
+        steps: {
+          riddle: '앞에서 비켜선 나뭇잎 잎맥을 찾고, 옆에서 기울어진 돛을 찾으세요.',
+          design: '"대각선"과 "한 줄"을 전환하세요. 입체 부분의 위치가 어떻게 바뀌었는지 찾으세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 앞과 옆 시야를 확인하세요.',
+          improve: '스위치를 두 번째 위치에 두고 두 실루엣과 공통 지지대를 다시 확인하세요.',
+          result: '짝에게 두 각도에서 모델을 보여주세요. 두 모양을 모두 말하고 받침대 연결부를 찾게 하세요.'
+        },
+        checklist: [
+          '모양 부분과 공통 지지대가 떨어진 섬 없이 바닥과 연결되어 있나요?',
+          '한 가지 색에서 원하는 각도로 의도한 두 실루엣을 모두 알아볼 수 있나요?',
+          '받침대를 포함한 모델 크기가 지정된 목표 크기에 맞나요?'
+        ]
+      },
+      'studio-fun-discoveries:optical-wave_tower': {
+        riddle: '왜 앞에서는 두 개의 파도 마루가 보이고, 옆에서는 탑처럼 보일까요?',
+        grade23: '배치를 전환한 뒤 한 가지 색에서 두 정투영 시야를 모두 확인하세요. 알아볼 수 있는 부분을 말해 보세요.',
+        grade46: '배치를 전환한 뒤 두 투영에서 무엇이 바뀔지 예측하세요. 형태를 확인하고 공통 지지대를 따라가며 실루엣이 다른 이유를 설명하세요.',
+        steps: {
+          riddle: '앞에서 한 쌍의 마루를 찾고, 옆에서 물결 탑의 변하는 너비를 찾으세요.',
+          design: '"대각선"과 "한 줄"을 전환하세요. 입체 부분의 위치가 어떻게 바뀌었는지 찾으세요.',
+          mono: '"🪨 단일 필라멘트"를 켜고 앞과 옆 시야를 확인하세요.',
+          improve: '스위치를 두 번째 위치에 두고 두 실루엣과 공통 지지대를 다시 확인하세요.',
+          result: '짝에게 두 각도에서 모델을 보여주세요. 두 모양을 모두 말하고 받침대 연결부를 찾게 하세요.'
+        },
+        checklist: [
+          '모양 부분과 공통 지지대가 떨어진 섬 없이 바닥과 연결되어 있나요?',
+          '한 가지 색에서 원하는 각도로 의도한 두 실루엣을 모두 알아볼 수 있나요?',
+          '받침대를 포함한 모델 크기가 지정된 목표 크기에 맞나요?'
+        ]
+      }
+    }
+  };
+
   const DICT = { uk, en, pl, ru, ko };
 
   function readSavedLang() {
     try {
       if (typeof window !== 'undefined') {
         const params = new URLSearchParams(window.location.search);
-        const qLang = (params.get('lang') || '').toLowerCase();
-        if (SUPPORTED.includes(qLang)) {
-          saveLang(qLang);
-          return qLang;
+        const rawQ = params.get('lang');
+        if (rawQ) {
+          const qLang = rawQ.trim().toLowerCase().split(/[-_]/)[0];
+          if (SUPPORTED.includes(qLang)) {
+            saveLang(qLang);
+            return qLang;
+          }
         }
         if (window.SafeStorage && typeof window.SafeStorage.getItem === 'function') {
           const saved = window.SafeStorage.getItem(STORAGE_KEY);
@@ -4056,6 +8992,20 @@
         if (window.localStorage) {
           const saved = window.localStorage.getItem(STORAGE_KEY);
           if (SUPPORTED.includes(saved)) return saved;
+        }
+        const nav = typeof navigator !== 'undefined' ? navigator : null;
+        const ua = (nav && nav.userAgent) ? nav.userAgent : '';
+        const isBot = !!(nav && nav.webdriver) || /bot|crawl|spider|slurp|bingpreview|lighthouse|pagespeed|headless/i.test(ua);
+        if (isBot) return 'uk';
+        if (nav) {
+          const langs = Array.isArray(nav.languages) && nav.languages.length > 0
+            ? nav.languages
+            : (nav.language ? [nav.language] : []);
+          for (let i = 0; i < langs.length; i++) {
+            const code = String(langs[i] || '').trim().toLowerCase().split(/[-_]/)[0];
+            if (SUPPORTED.includes(code)) return code;
+          }
+          return 'en';
         }
       }
     } catch (_) {}
@@ -4108,22 +9058,50 @@
     let s = String(sizeStr);
     if (currentLang === 'en') {
       s = s.replace(/^до\s+/i, 'up to ')
-        .replace(/\bмм\b/g, 'mm')
+        .replace(/^приблизно\s+/i, 'approx. ')
+        .replace(/(^|[\s\d])мм(?=$|[\s),.;:])/g, '$1mm')
         .replace(/\(1–2 символи\)/g, '(1–2 chars)')
-        .replace(/разом із основою та кареткою \(напрямна 68 мм\)/g, 'incl. base & carriage (68 mm rail)');
+        .replace(/разом із основою та кареткою \(напрямна 68 mm\)/g, 'incl. base & carriage (68 mm rail)')
+        .replace(/з основою та важелем \(довжина важеля 68 mm\)/g, 'with base & arm (68 mm arm)')
+        .replace(/разом із основою та противагою \(важіль 68 mm\)/g, 'incl. base & counterweight (68 mm arm)')
+        .replace(/разом з основою та фермами \(прогін 68 mm\)/g, 'incl. base & trusses (68 mm span)')
+        .replace(/разом з основою та арками \(прогін 68 mm\)/g, 'incl. base & arches (68 mm span)')
+        .replace(/з основою та кінчиками крил \(розмах 68 mm\)/g, 'with base & wingtips (68 mm span)')
+        .replace(/з основою та кінчиками лап \(розмах 68 mm\)/g, 'with base & flippers (68 mm span)');
     } else if (currentLang === 'pl') {
       s = s.replace(/^до\s+/i, 'do ')
-        .replace(/\bмм\b/g, 'mm')
+        .replace(/^приблизно\s+/i, 'ok. ')
+        .replace(/(^|[\s\d])мм(?=$|[\s),.;:])/g, '$1mm')
         .replace(/\(1–2 символи\)/g, '(1–2 znaki)')
-        .replace(/разом із основою та кареткою \(напрямна 68 мм\)/g, 'z podstawą i wózkiem (prowadnica 68 mm)');
+        .replace(/разом із основою та кареткою \(напрямна 68 mm\)/g, 'z podstawą i wózkiem (prowadnica 68 mm)')
+        .replace(/з основою та важелем \(довжина важеля 68 mm\)/g, 'z podstawą i ramieniem (ramię 68 mm)')
+        .replace(/разом із основою та противагою \(важіль 68 mm\)/g, 'z podstawą i przeciwwagą (ramię 68 mm)')
+        .replace(/разом з основою та фермами \(прогін 68 mm\)/g, 'z podstawą i kratownicą (rozpiętość 68 mm)')
+        .replace(/разом з основою та арками \(прогін 68 mm\)/g, 'z podstawą i łukami (rozpiętość 68 mm)')
+        .replace(/з основою та кінчиками крил \(розмах 68 mm\)/g, 'z podstawą i końcami skrzydeł (rozpiętość 68 mm)')
+        .replace(/з основою та кінчиками лап \(розмах 68 mm\)/g, 'z podstawą i płetwami (rozpiętość 68 mm)');
     } else if (currentLang === 'ru') {
-      s = s.replace(/\(1–2 символи\)/g, '(1–2 символа)')
-        .replace(/разом із основою та кареткою \(напрямна 68 мм\)/g, 'вместе с основой и кареткой (направляющая 68 мм)');
+      s = s.replace(/^приблизно\s+/i, 'примерно ')
+        .replace(/\(1–2 символи\)/g, '(1–2 символа)')
+        .replace(/разом із основою та кареткою \(напрямна 68 мм\)/g, 'вместе с основой и кареткой (направляющая 68 мм)')
+        .replace(/з основою та важелем \(довжина важеля 68 мм\)/g, 'с основой и рычагом (длина рычага 68 мм)')
+        .replace(/разом із основою та противагою \(важіль 68 мм\)/g, 'вместе с основой и противовесом (рычаг 68 мм)')
+        .replace(/разом з основою та фермами \(прогін 68 мм\)/g, 'вместе с основой и фермами (пролёт 68 мм)')
+        .replace(/разом з основою та арками \(прогін 68 мм\)/g, 'вместе с основой и арками (пролёт 68 мм)')
+        .replace(/з основою та кінчиками крил \(розмах 68 мм\)/g, 'с основой и кончиками крыльев (размах 68 мм)')
+        .replace(/з основою та кінчиками лап \(розмах 68 мм\)/g, 'с основой и кончиками лап (размах 68 мм)');
     } else if (currentLang === 'ko') {
       s = s.replace(/^до\s+/i, '최대 ')
-        .replace(/\bмм\b/g, 'mm')
+        .replace(/^приблизно\s+/i, '약 ')
+        .replace(/(^|[\s\d])мм(?=$|[\s),.;:])/g, '$1mm')
         .replace(/\(1–2 символи\)/g, '(1–2자)')
-        .replace(/разом із основою та кареткою \(напрямна 68 мм\)/g, '받침 및 캐리지 포함 (68 mm 레일)');
+        .replace(/разом із основою та кареткою \(напрямна 68 mm\)/g, '받침 및 캐리지 포함 (68 mm 레일)')
+        .replace(/з основою та важелем \(довжина важеля 68 mm\)/g, '받침 및 레버 포함 (68 mm 레버)')
+        .replace(/разом із основою та противагою \(важіль 68 mm\)/g, '받침 및 평형추 포함 (68 mm 레버)')
+        .replace(/разом з основою та фермами \(прогін 68 mm\)/g, '받침 및 트러스 포함 (68 mm 경간)')
+        .replace(/разом з основою та арками \(прогін 68 mm\)/g, '받침 및 아치 포함 (68 mm 경간)')
+        .replace(/з основою та кінчиками крил \(розмах 68 mm\)/g, '받침 및 날개 끝 포함 (68 mm 날개 폭)')
+        .replace(/з основою та кінчиками лап \(розмах 68 mm\)/g, '받침 및 지느러미 끝 포함 (68 mm 폭)');
     }
     return s;
   }
@@ -4132,13 +9110,21 @@
     if (!m) return m;
     if (currentLang === 'uk') return m;
     const titles = MISSION_TITLES[currentLang] || {};
+    const bodies = MISSION_BODIES[currentLang] || {};
+    const body = bodies[m.key];
     return Object.assign({}, m, {
       title: titles[m.key] || m.title,
       categoryLabel: localizePackLabel(m.categoryLabel),
       generatorLabel: localizePackLabel(m.generatorLabel),
       theme: m.theme ? localizePackLabel(m.theme) : m.theme,
       targetSize: localizeTargetSize(m.targetSize)
-    });
+    }, body ? {
+      riddle: body.riddle,
+      grade23: body.grade23,
+      grade46: body.grade46,
+      steps: Object.assign({}, body.steps),
+      checklist: body.checklist.slice()
+    } : null);
   }
 
   function applyI18n(root) {
@@ -4164,6 +9150,9 @@
     scope.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
       el.setAttribute('placeholder', t(el.getAttribute('data-i18n-placeholder')));
     });
+    scope.querySelectorAll('[data-i18n-alt]').forEach((el) => {
+      el.setAttribute('alt', t(el.getAttribute('data-i18n-alt')));
+    });
 
     const activeCode = scope.getElementById ? scope.getElementById('lang-active-code') : document.getElementById('lang-active-code');
     if (activeCode) {
@@ -4186,7 +9175,9 @@
     if (!SUPPORTED.includes(next)) return false;
     currentLang = next;
     saveLang(next);
-    applyI18n(document);
+    if (typeof document !== 'undefined') {
+      applyI18n(document);
+    }
     if (!options.silent && typeof window !== 'undefined' && typeof window.dispatchEvent === 'function') {
       window.dispatchEvent(new CustomEvent('studio:langchange', { detail: { lang: next } }));
     }
@@ -4198,6 +9189,7 @@
     DICT,
     PACK_LABELS,
     MISSION_TITLES,
+    MISSION_BODIES,
     t,
     getLang,
     setLang,
