@@ -1253,6 +1253,13 @@
         const isHidden = slicerPanel.style.display === 'none' || !slicerPanel.style.display;
         btnToggleSlicer.textContent = isHidden ? t('js.slicer_notes_hide') : t('js.slicer_notes_show');
       }
+      const phSub = this._domCache?.phSubmode || document.getElementById('ph-submode');
+      const phFireBtn = document.getElementById('btn-physics-demo');
+      if (phFireBtn && phSub) {
+        phFireBtn.textContent = phSub.value === 'balancer'
+          ? t('js.ph_btn_balance_big')
+          : t('js.ph_btn_catapult_big');
+      }
       if (this.pixelTools && document.getElementById('pixel-editor-tools')) {
         this.pixelTools.mount(document.getElementById('pixel-editor-tools'));
       }
@@ -2034,8 +2041,8 @@
           const fireBtn = document.getElementById('btn-physics-demo');
           if (fireBtn) {
             fireBtn.textContent = isBalancer
-              ? '👆 Протестувати Магічний Баланс!'
-              : '🚀 ВИСТРІЛИТИ З КАТАПУЛЬТИ!';
+              ? t('js.ph_btn_balance_big')
+              : t('js.ph_btn_catapult_big');
           }
           this.markModelModified();
           this.rebuildCurrentModel(true);

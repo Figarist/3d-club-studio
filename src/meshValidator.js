@@ -20,7 +20,9 @@
           flippedEdges: 0,
           signedVolume: 0,
           shells: 0,
-          error: 'Об\'єкт порожній'
+          error: (typeof window !== 'undefined' && typeof window.t === 'function')
+            ? window.t('js.mv.empty_obj')
+            : 'Object is empty'
         };
       }
 
@@ -69,7 +71,9 @@
           flippedEdges: 0,
           signedVolume: 0,
           shells: 0,
-          error: 'Геометрія відсутня'
+          error: (typeof window !== 'undefined' && typeof window.t === 'function')
+            ? window.t('js.mv.no_geometry')
+            : 'No geometry'
         };
       }
 
