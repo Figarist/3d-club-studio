@@ -14,7 +14,7 @@
 
   const uk = {
     'meta.title': '3D Кузня Чудес — безкоштовний 3D-генератор для школи',
-    'meta.description': 'Безкоштовний 3D-генератор у браузері для шкільних 3D-принтерів: STL для моделей у стилі Minecraft, експорт бінарного STL для популярних слайсерів (перевіряйте у слайсері). Без реєстрації. 3D Кузня Чудес.',
+    'meta.description': 'Безкоштовний 3D-генератор у браузері для шкільного гуртка: моделі в стилі Minecraft, механізми й оптичні ілюзії з експортом STL. Без реєстрації.',
     'skip_link': 'Перейти до редактора',
     'noscript_notice': 'Для роботи студії потрібні JavaScript і WebGL. Увімкніть JavaScript у браузері та оновіть сторінку.',
 
@@ -724,7 +724,7 @@
 
   const en = {
     'meta.title': '3D Forge of Wonders — Free 3D Generator for School',
-    'meta.description': 'Free browser-based 3D generator for school 3D printers: Minecraft-style STL models, binary STL export for popular slicers (verify in slicer). No sign-up. 3D Forge of Wonders.',
+    'meta.description': 'Free browser 3D generator for school clubs: Minecraft-style models, mechanisms and optical illusions with STL export for 3D printing. No sign-up.',
     'skip_link': 'Skip to editor',
     'noscript_notice': 'This studio requires JavaScript and WebGL. Enable JavaScript in your browser and reload the page.',
 
@@ -1426,7 +1426,7 @@
 
   const pl = {
     'meta.title': '3D Kuźnia Cudów — darmowy generator 3D dla szkoły',
-    'meta.description': 'Darmowy generator 3D w przeglądarce dla szkolnych drukarek 3D: modele STL w stylu Minecraft, eksport binarnego STL do popularnych slicerów (sprawdź w slicerze). Bez rejestracji. 3D Kuźnia Cudów.',
+    'meta.description': 'Darmowy generator 3D w przeglądarce dla szkolnych kółek: modele w stylu Minecraft, mechanizmy i iluzje optyczne z eksportem STL. Bez rejestracji.',
     'skip_link': 'Przejdź do edytora',
     'noscript_notice': 'Studio wymaga JavaScript i WebGL. Włącz JavaScript w przeglądarce i odśwież stronę.',
 
@@ -2128,7 +2128,7 @@
 
   const ru = {
     'meta.title': '3D Кузница Чудес — бесплатный 3D-генератор для школы',
-    'meta.description': 'Бесплатный 3D-генератор в браузере для школьных 3D-принтеров: STL для моделей в стиле Minecraft, экспорт бинарного STL для популярных слайсеров (проверяйте в слайсере). Без регистрации. 3D Кузница Чудес.',
+    'meta.description': 'Бесплатный 3D-генератор в браузере для школьного кружка: модели в стиле Minecraft, механизмы и оптические иллюзии с экспортом STL. Без регистрации.',
     'skip_link': 'Перейти к редактору',
     'noscript_notice': 'Для работы студии нужны JavaScript и WebGL. Включите JavaScript в браузере и обновите страницу.',
 
@@ -2830,7 +2830,7 @@
 
   const ko = {
     'meta.title': '3D 경이의 대장간 — 학교용 무료 3D 생성기',
-    'meta.description': '학교 3D 프린터용 무료 브라우저 3D 생성기: 마인크래프트 스타일 STL 모델, 인기 슬라이서용 바이너리 STL 내보내기(슬라이서에서 확인하세요). 회원가입 없음. 3D 경이의 대장간.',
+    'meta.description': '학교 동아리용 무료 브라우저 3D 생성기: 마인크래프트 스타일 모델, 기계 장치, 착시 모델을 STL로 내보내기. 회원가입 없음.',
     'skip_link': '편집기로 건너뛰기',
     'noscript_notice': '이 스튜디오를 사용하려면 JavaScript와 WebGL이 필요합니다. 브라우저에서 JavaScript를 활성화하고 페이지를 새로고침하세요.',
 
