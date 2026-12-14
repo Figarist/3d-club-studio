@@ -2877,10 +2877,10 @@ select:focus, input[type="text"]:focus {
   }
 }
 
-/* 1a. 1181–1799px: five labelled generator tabs do not fit next to the action buttons
+/* 1a. 1341–1799px: five labelled generator tabs do not fit next to the action buttons
    and were squeezed until icons overlapped the text. Only the active tab keeps its label;
    the others show the icon (label stays for screen readers, title gives the hover hint). */
-@media (min-width: 1181px) and (max-width: 1799px) {
+@media (min-width: 1341px) and (max-width: 1799px) {
   .gen-tab-btn {
     flex-shrink: 0;
   }
@@ -3779,9 +3779,9 @@ select:focus, input[type="text"]:focus {
   color: var(--text-secondary);
 }
 
-/* 1024–1180px: the header is crowded, so generator tabs show icons only.
+/* 961–1340px: the header is crowded, so generator tabs show icons only.
    The label stays in the accessibility tree (visually hidden), and title gives the hover hint. */
-@media (min-width: 961px) and (max-width: 1180px) {
+@media (min-width: 961px) and (max-width: 1340px) {
   .gen-tab-btn {
     padding: 5px 8px;
   }
