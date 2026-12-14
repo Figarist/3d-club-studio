@@ -96,7 +96,23 @@
       this.camera = this.perspCamera;
       this.updateOrthoProjection(w, h);
 
-      this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false });
+      try {
+        this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false });
+      } catch (err) {
+        // No WebGL (old GPU driver, hardware acceleration off, locked-down school PC):
+        // keep the scene graph so generators and .STL export still work, and explain the empty viewport.
+        this.renderer = null;
+        this.webglUnavailable = true;
+        this.showWebglUnavailable();
+        this.setupLights();
+        this.setupPrintBed();
+        this.modelGroup = new THREE.Group();
+        this.scene.add(this.modelGroup);
+        this.effectsGroup = new THREE.Group();
+        this.scene.add(this.effectsGroup);
+        this.setupNozzle();
+        return;
+      }
       this.renderer.setSize(w, h);
       this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
       this.renderer.shadowMap.enabled = true;
@@ -135,6 +151,26 @@
         this._resizeObserver.observe(this.container);
       }
       this.animate();
+    }
+
+    showWebglUnavailable() {
+      if (!this.container) return;
+      const t = (window.StudioI18n && typeof window.StudioI18n.t === 'function')
+        ? window.StudioI18n.t('vp.webgl_unavailable')
+        : '3D view could not start: this browser does not support WebGL.';
+      let box = this.container.querySelector('.webgl-unavailable');
+      if (!box) {
+        this.container.innerHTML = '';
+        box = document.createElement('div');
+        box.className = 'webgl-unavailable';
+        box.setAttribute('role', 'status');
+        this.container.appendChild(box);
+        if (!this._webglLangListener) {
+          this._webglLangListener = () => this.showWebglUnavailable();
+          window.addEventListener('studio:langchange', this._webglLangListener);
+        }
+      }
+      box.textContent = '⚠️ ' + t;
     }
 
     setupLights() {
@@ -1127,7 +1163,7 @@
         this.physicsUpdateFn(dt);
       }
 
-      this.renderer.render(this.scene, this.camera);
+      if (this.renderer) this.renderer.render(this.scene, this.camera);
     }
   }
 
