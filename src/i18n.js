@@ -344,6 +344,7 @@
     'hm.geom_title': 'Топологічна перевірка 3D-моделі на водонепроникність (watertight)',
 
     'vp.region_aria': 'Інтерактивна 3D-сцена столу принтера',
+    'vp.webgl_unavailable': '3D-перегляд не запустився: цей браузер не підтримує WebGL. Моделі все одно можна створювати й зберігати в .STL. Спробуйте інший браузер або увімкніть апаратне прискорення.',
     'vp.geom_checking': '🔍 Перевірка геометрії...',
     'vp.status_aria': 'Статус перевірки моделі для друку',
     'vp.status_generated': '🧪 Статус: Згенеровано (не перевірено)',
@@ -1054,6 +1055,7 @@
     'hm.geom_title': 'Topological watertightness check of 3D model',
 
     'vp.region_aria': 'Interactive 3D printer bed scene',
+    'vp.webgl_unavailable': '3D view could not start: this browser does not support WebGL. You can still build models and save them as .STL. Try another browser or turn on hardware acceleration.',
     'vp.geom_checking': '🔍 Checking geometry...',
     'vp.status_aria': 'Print verification status',
     'vp.status_generated': '🧪 Status: Generated (unverified)',
@@ -1756,6 +1758,7 @@
     'hm.geom_title': 'Topologiczna kontrola szczelności modelu 3D (watertight)',
 
     'vp.region_aria': 'Interaktywna scena 3D stołu drukarki',
+    'vp.webgl_unavailable': 'Widok 3D nie uruchomił się: ta przeglądarka nie obsługuje WebGL. Nadal możesz tworzyć modele i zapisywać je jako .STL. Spróbuj innej przeglądarki lub włącz akcelerację sprzętową.',
     'vp.geom_checking': '🔍 Sprawdzanie geometrii...',
     'vp.status_aria': 'Status weryfikacji modelu do druku',
     'vp.status_generated': '🧪 Status: Wygenerowano (niesprawdzone)',
@@ -2458,6 +2461,7 @@
     'hm.geom_title': 'Топологическая проверка 3D-модели на водонепроницаемость (watertight)',
 
     'vp.region_aria': 'Интерактивная 3D-сцена стола принтера',
+    'vp.webgl_unavailable': '3D-просмотр не запустился: этот браузер не поддерживает WebGL. Модели всё равно можно создавать и сохранять в .STL. Попробуйте другой браузер или включите аппаратное ускорение.',
     'vp.geom_checking': '🔍 Проверка геометрии...',
     'vp.status_aria': 'Статус проверки модели для печати',
     'vp.status_generated': '🧪 Статус: Сгенерировано (не проверено)',
@@ -3160,6 +3164,7 @@
     'hm.geom_title': '3D 모델 위상 밀폐(Watertight) 검사',
 
     'vp.region_aria': '대화형 3D 프린터 베드 장면',
+    'vp.webgl_unavailable': '3D 보기를 시작할 수 없습니다. 이 브라우저는 WebGL을 지원하지 않습니다. 모델을 만들고 .STL로 저장하는 것은 계속할 수 있습니다. 다른 브라우저를 사용하거나 하드웨어 가속을 켜 보세요.',
     'vp.geom_checking': '🔍 형상 검사 중...',
     'vp.status_aria': '인쇄 검증 상태',
     'vp.status_generated': '🧪 상태: 생성됨 (미검증)',
@@ -8973,6 +8978,37 @@
 
   const DICT = { uk, en, pl, ru, ko };
 
+  // Locale entry pages live at /3d-club-studio/{en,pl,ru,ko}/; Ukrainian is the root page.
+  const PATH_LOCALES = ['en', 'pl', 'ru', 'ko'];
+  const PATH_LOCALE_RE = /\/(en|pl|ru|ko)\/(?:index\.html)?$/;
+
+  function isWebPage() {
+    return typeof window !== 'undefined' && window.location && /^https?:$/.test(window.location.protocol);
+  }
+
+  function getPathLocale() {
+    if (typeof window === 'undefined' || !window.location) return null;
+    const m = String(window.location.pathname || '').match(PATH_LOCALE_RE);
+    return m ? m[1] : null;
+  }
+
+  // App root path with any locale segment and index.html stripped (loop-proof, always absolute).
+  function getBasePath() {
+    let p = String(window.location.pathname || '/').replace(/index\.html$/, '');
+    if (!p.endsWith('/')) p += '/';
+    p = p.replace(/(?:(?:en|pl|ru|ko)\/)+$/, '');
+    return p.startsWith('/') ? p : '/' + p;
+  }
+
+  function localePath(lang) {
+    return getBasePath() + (lang === 'uk' ? '' : lang + '/');
+  }
+
+  function isAppEntryPath() {
+    const p = String(window.location.pathname || '');
+    return p === getBasePath() || p === getBasePath() + 'index.html' || PATH_LOCALE_RE.test(p);
+  }
+
   function readSavedLang() {
     try {
       if (typeof window !== 'undefined') {
@@ -8982,8 +9018,25 @@
           const qLang = rawQ.trim().toLowerCase().split(/[-_]/)[0];
           if (SUPPORTED.includes(qLang)) {
             saveLang(qLang);
+            // Old ?lang=xx links go to that locale's own page, so search engines see one URL per language.
+            if (isWebPage() && isAppEntryPath()) {
+              params.delete('lang');
+              const rest = params.toString();
+              const target = localePath(qLang);
+              const targetUrl = target + (rest ? '?' + rest : '') + (window.location.hash || '');
+              if (window.location.pathname !== target) {
+                window.location.replace(targetUrl);
+              } else if (window.history && window.history.replaceState) {
+                window.history.replaceState(null, '', targetUrl);
+              }
+            }
             return qLang;
           }
+        }
+        const pathLang = getPathLocale();
+        if (pathLang) {
+          saveLang(pathLang);
+          return pathLang;
         }
         if (window.SafeStorage && typeof window.SafeStorage.getItem === 'function') {
           const saved = window.SafeStorage.getItem(STORAGE_KEY);
@@ -9175,6 +9228,15 @@
     if (!SUPPORTED.includes(next)) return false;
     currentLang = next;
     saveLang(next);
+    // Keep the address bar on the chosen language's page (no reload, so the project stays open).
+    try {
+      if (isWebPage() && isAppEntryPath() && window.history && window.history.replaceState) {
+        const target = localePath(next);
+        if (window.location.pathname !== target) {
+          window.history.replaceState(null, '', target + window.location.search + window.location.hash);
+        }
+      }
+    } catch (_) {}
     if (typeof document !== 'undefined') {
       applyI18n(document);
     }
