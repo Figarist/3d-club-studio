@@ -3782,8 +3782,13 @@ select:focus, input[type="text"]:focus {
 /* 961–1340px: the header is crowded, so generator tabs show icons only.
    The label stays in the accessibility tree (visually hidden), and title gives the hover hint. */
 @media (min-width: 961px) and (max-width: 1340px) {
+  .gen-tabs {
+    flex-shrink: 0;
+    gap: 2px;
+  }
   .gen-tab-btn {
-    padding: 5px 8px;
+    padding: 5px 7px;
+    gap: 0;
   }
   .gen-tab-btn .gen-tab-ico {
     font-size: 16px;
